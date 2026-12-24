@@ -31,7 +31,7 @@ The motives behind what we do. We aim to let go of craving, to wish others and o
 Saying what is true, kind, and useful, at the right time. We avoid lies, cruelty, pointless chatter, and talk that turns people against each other.
 
 **Right Action** ([Week 4](eightfold-path/4-right-action/01-do-no-harm.md))  
-Doing no harm, and doing some good. We don't kill, steal, or cause harm through sex, and we act in ways that help others.
+Doing no harm, and doing some good. We avoid killing, taking what isn't given, and sensual behavior that hurts ourselves or others. We also look for ways to help people and care for the planet.
 
 **Right Livelihood** ([Week 5](eightfold-path/5-right-livelihood/01-economic-ethics.md))  
 Earning a living without harming others. This covers the work we do and also how we spend our money, because both affect other people.
