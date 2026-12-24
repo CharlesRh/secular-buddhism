@@ -6,6 +6,8 @@ If you remember one thing, make it this:
 
 > "Nothing whatsoever is to be clung to as I or mine. Whoever hears this has heard all the teachings, whoever practices it has practiced all the teachings, whoever realizes it has realized all the teachings." — Joseph Goldstein, quoting the Buddha[^1]
 
+Everything changes, so anything you hold on to as who you are, or as yours to keep, will eventually cause you suffering. You can love people and care about your work without holding on that way. Every part of the path below is practice in loosening your grip.
+
 ## The Four Noble Truths
 
 1. **Suffering is part of life** (*dukkha*). Pain, loss, and stress happen to everyone, and even good things change.
