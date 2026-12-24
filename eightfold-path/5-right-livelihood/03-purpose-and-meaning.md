@@ -36,9 +36,9 @@ Many spiritual teachers suggest that bringing our full vitality and presence to 
 
 ### Work as Meditation: The Practice of Mindful Engagement
 
-When approached with awareness, work offers unique opportunities for meditation in action. Thich Nhat Hanh emphasized this integration through his teaching on "work meditation" at Plum Village, where everyday tasks are approached as meditation practices. In "The Miracle of Mindfulness," he writes:
+When approached with awareness, work offers unique opportunities for meditation in action. Thich Nhat Hanh emphasized this integration through his teaching on "work meditation" at Plum Village, where everyday tasks are approached as meditation practices. In *At Home in the World*, he writes:
 
->"Washing the dishes is at the same time a means and an end—that is, not only do we do the dishes in order to have clean dishes, we also do the dishes just to do the dishes, to live fully in each moment while washing them."
+>"Washing the dishes is at the same time a means and an end. We do the dishes not only in order to have clean dishes, we also do the dishes just to do the dishes, to live fully in each moment while washing them, and to be truly in touch with life."[^3]
 
 This approach transforms even mundane work into a practice of presence. We can bring several mindful qualities to any workplace:
 
@@ -56,7 +56,7 @@ These practices don't require additional time but rather a shift in how we engag
 
 The deepest sense of purpose often comes from connecting our work to something beyond ourselves. The Buddhist understanding of interdependence (paticca-samuppada) reminds us that our actions always exist within a web of relationships and consequences.
 
-Developmental psychologist Erik Erikson identified "generativity"—contributing to the well-being of future generations—as a key element of adult psychological health.[^3] Work that allows us to express this generative impulse often brings profound satisfaction, whether through teaching, creating lasting value, mentoring others, or contributing to causes that will bear fruit beyond our lifetime.
+Developmental psychologist Erik Erikson identified "generativity"—contributing to the well-being of future generations—as a key element of adult psychological health.[^4] Work that allows us to express this generative impulse often brings profound satisfaction, whether through teaching, creating lasting value, mentoring others, or contributing to causes that will bear fruit beyond our lifetime.
 
 This orientation toward contribution can transform even difficult work circumstances. A healthcare worker enduring a broken system finds meaning in each patient treated with dignity. A teacher working with limited resources draws purpose from students whose lives are changed. A person in a seemingly mundane job discovers significance in maintaining systems that others depend upon.
 
@@ -109,4 +109,6 @@ Afterward, reflect: Did bringing mindfulness change your experience of this task
 
 [^2]: Andrés Zuzunaga created the original diagram of purpose in 2011, and Marc Winn relabelled it "ikigai" in 2014. See "Ikigai Misunderstood and the Origin of the Ikigai Venn Diagram," Ikigai Tribe: [https://ikigaitribe.com/ikigai/ikigai-misunderstood/](https://ikigaitribe.com/ikigai/ikigai-misunderstood/).
 
-[^3]: Erik H. Erikson, *Childhood and Society* (Norton, 1950). See also: [https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html](https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html).
+[^3]: Thich Nhat Hanh, *At Home in the World: Stories and Essential Teachings from a Monk's Life* (Parallax Press, 2016), excerpted by Plum Village: [https://plumvillage.org/news/memories-from-the-root-temple-washing-dishes/](https://plumvillage.org/news/memories-from-the-root-temple-washing-dishes/).
+
+[^4]: Erik H. Erikson, *Childhood and Society* (Norton, 1950). See also: [https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html](https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html).
