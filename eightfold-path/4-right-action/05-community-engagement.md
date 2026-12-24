@@ -5,9 +5,7 @@
 
 Today we explore how Right Action manifests through community engagement and service to others. While Buddhist practice is often perceived as a solitary pursuit focused on individual transformation, the Buddha consistently emphasized that genuine spiritual development happens within community (*sangha*) and naturally expresses itself through service.
 
-The principle of **interdependence** (*paticca-samuppada*) reminds us that we exist only in relationship with countless others. Our well-being is inseparable from the well-being of our communities. This understanding naturally leads to engagement—not as an additional obligation but as a natural expression of wisdom and compassion. As the 14th Dalai Lama expressed: 
-
->"Our prime purpose in this life is to help others. And if you can't help them, at least don't hurt them."
+The principle of **interdependence** (*paticca-samuppada*) reminds us that we exist only in relationship with countless others. Our well-being is inseparable from the well-being of our communities. This understanding naturally leads to engagement—not as an additional obligation but as a natural expression of wisdom and compassion. In a 2017 message, the 14th Dalai Lama asked people to "help others whenever you can and if for some reason you can't do that, at least to refrain from doing anyone any harm."[^1]
 
 ### Service as Spiritual Practice
 
@@ -87,7 +85,7 @@ This balanced approach helps us engage in sustainable ways that honor both the u
 
 The path of community engagement often begins with this simple principle: 
 
->**"Do what you can, with what you've got, where you are."**[^1] 
+>**"Do what you can, with what you've got, where you are."**[^2] 
 
 This wisdom, which Theodore Roosevelt credited to Squire Bill Widener, captures the essence of the Middle Way in service. Rather than being paralyzed by the gap between our ideals and our capacity, this approach invites us to begin with what's actually possible in our current circumstances. It acknowledges limitations without using them as excuses for inaction. When we embrace this mindset, service becomes neither an overwhelming burden nor a token gesture, but a sustainable practice that grows naturally from our present reality. The most effective change-makers throughout history haven't waited for perfect conditions or unlimited resources—they've started where they were, using whatever tools were at hand, taking one meaningful step after another.
 
@@ -143,4 +141,6 @@ As you perform this service, bring full attention to the experience:
 
 Remember that like all aspects of the path, community engagement is a practice—something we develop gradually through consistent attention and intention, learning and adjusting as we go.
 
-[^1]: Theodore Roosevelt, *An Autobiography* (1913), chapter 9. Quote Investigator traces the history of the saying: [https://quoteinvestigator.com/2022/12/17/what-you-can/](https://quoteinvestigator.com/2022/12/17/what-you-can/).
+[^1]: The 14th Dalai Lama, "Thank You from His Holiness the Dalai Lama," July 9, 2017: [https://www.dalailama.com/news/2017/thank-you-from-his-holiness-the-dalai-lama](https://www.dalailama.com/news/2017/thank-you-from-his-holiness-the-dalai-lama).
+
+[^2]: Theodore Roosevelt, *An Autobiography* (1913), chapter 9. Quote Investigator traces the history of the saying: [https://quoteinvestigator.com/2022/12/17/what-you-can/](https://quoteinvestigator.com/2022/12/17/what-you-can/).
