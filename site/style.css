@@ -1,9 +1,12 @@
-/* Helvetica Neue comes with Macs, iPhones and iPads; Inter is the free match everywhere else */
-@font-face{font-family:Inter;font-weight:300;font-style:normal;src:url(fonts/inter-latin-300-normal.woff2);font-display:swap}
-@font-face{font-family:Inter;font-weight:400;font-style:normal;src:url(fonts/inter-latin-400-normal.woff2);font-display:swap}
-@font-face{font-family:Inter;font-weight:400;font-style:italic;src:url(fonts/inter-latin-400-italic.woff2);font-display:swap}
-@font-face{font-family:Inter;font-weight:700;font-style:normal;src:url(fonts/inter-latin-700-normal.woff2);font-display:swap}
-@font-face{font-family:Inter;font-weight:700;font-style:italic;src:url(fonts/inter-latin-700-italic.woff2);font-display:swap}
+/* Lora, a free font. The latin-ext files hold accented letters such as those in Śāntarakṣita */
+@font-face{font-family:Lora;font-weight:400;font-style:normal;src:url(fonts/lora-latin-ext-400-normal.woff2);font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:Lora;font-weight:400;font-style:italic;src:url(fonts/lora-latin-ext-400-italic.woff2);font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:Lora;font-weight:700;font-style:normal;src:url(fonts/lora-latin-ext-700-normal.woff2);font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:Lora;font-weight:700;font-style:italic;src:url(fonts/lora-latin-ext-700-italic.woff2);font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:Lora;font-weight:400;font-style:normal;src:url(fonts/lora-latin-400-normal.woff2);font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Lora;font-weight:400;font-style:italic;src:url(fonts/lora-latin-400-italic.woff2);font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Lora;font-weight:700;font-style:normal;src:url(fonts/lora-latin-700-normal.woff2);font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Lora;font-weight:700;font-style:italic;src:url(fonts/lora-latin-700-italic.woff2);font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 
 :root{
   color-scheme:light dark;
@@ -14,19 +17,27 @@
   --accent:light-dark(var(--c),color-mix(in srgb,var(--c) 45%,#fff));
   --tint:light-dark(color-mix(in srgb,var(--c) 11%,#fff),color-mix(in srgb,var(--c) 28%,#14181c));
   --line:light-dark(color-mix(in srgb,var(--c) 34%,#fff),color-mix(in srgb,var(--c) 60%,#14181c));
-  --deep:light-dark(var(--c),color-mix(in srgb,var(--c) 70%,#000));
-  --font:"Helvetica Neue",Inter,Arial,sans-serif;
+  --on:light-dark(#2b4a67,#bcd1e1);
+  --on-soft:light-dark(#3d4e5a,#b6c5cf);
+  --pale:color-mix(in srgb,var(--c) 14%,var(--bg));
+  --pale-end:color-mix(in srgb,var(--c) 32%,var(--bg));
+  --font:Lora,Georgia,serif;
   --side:max(20px,5vw);
 }
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+html{font-size:102%;overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--font);overflow-x:clip}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
-/* Top band */
-.top{background:var(--deep);color:#fff;position:relative}
-.bar>details>summary{color:#fff}
+/* Header and footer: a pale fade that ends in a soft curve.
+   The curved shape is wider than the page, so it meets the edges without a corner. */
+.top,.end{position:relative;isolation:isolate;color:var(--on)}
+.top{z-index:2}
+.top::before,.end::before{content:"";position:absolute;z-index:-1;inset:0 -20%}
+.top::before{background:linear-gradient(var(--pale),var(--pale-end));border-radius:0 0 50% 50%/0 0 80px 80px}
+.end::before{background:linear-gradient(var(--pale-end),var(--pale));border-radius:50% 50% 0 0/80px 80px 0 0}
+.bar>details>summary{color:var(--on)}
 .bar{position:relative;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px max(var(--side),50% - 510px);font:400 .875rem/1.3 var(--font)}
 .bar>details>summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:8px}
 .bar>details>summary::-webkit-details-marker{display:none}
@@ -53,12 +64,12 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em}
 
 .course{font-size:1.125rem}
 .bar>details{flex:none}
-.bar::after{content:"";position:absolute;left:max(var(--side),50% - 510px);right:max(var(--side),50% - 510px);bottom:0;border-bottom:1px solid #ffffff4d}
-.hero{padding:16px max(var(--side),50% - 510px) 24px;display:flex;align-items:center;gap:18px}
-.hero p{margin:0 0 4px;font:400 .875rem/1.3 var(--font);color:#ffffffd0}
-h1{margin:0;font:300 clamp(1.375rem,3vw,1.75rem)/1.2 var(--font);text-wrap:balance}
-.wheel{flex:none;width:64px;fill:none;stroke:#fff;stroke-width:9}
-.wheel .on{fill:#ffffff80}
+.bar::after{content:"";position:absolute;left:max(var(--side),50% - 510px);right:max(var(--side),50% - 510px);bottom:0;border-bottom:1px solid color-mix(in srgb,var(--on) 28%,transparent)}
+.hero{padding:16px max(var(--side),50% - 510px) 40px;display:flex;align-items:center;gap:18px}
+.hero p{margin:0 0 4px;font:400 .875rem/1.3 var(--font);color:var(--on-soft)}
+h1{margin:0;font:400 clamp(1.375rem,3vw,1.75rem)/1.2 var(--font);text-wrap:balance}
+.wheel{flex:none;width:64px;fill:none;stroke:var(--on);stroke-width:9}
+.wheel .on{fill:color-mix(in srgb,var(--on) 45%,transparent)}
 
 /* Lesson */
 .page{padding:clamp(28px,4vw,48px) max(var(--side),50% - 510px) 0}
@@ -72,7 +83,7 @@ main{max-width:720px;margin:auto}
   .bar{min-height:52px}
 }
 p{margin:0 0 1.05em;text-wrap:pretty}
-h2{margin:2.1em 0 .55em;color:var(--accent);font:300 1.375rem/1.3 var(--font);text-wrap:balance}
+h2{margin:2.1em 0 .55em;color:var(--accent);font:400 1.375rem/1.3 var(--font);text-wrap:balance}
 main>h2:first-child{margin-top:0}
 main ul,main ol{padding-left:1.3em;margin-bottom:1.15em}
 main li{margin:0 0 .35em;padding-left:.2em}
@@ -109,24 +120,24 @@ main a{overflow-wrap:anywhere}
 .footnote-backref{text-decoration:none;padding:.3em}
 
 /* Next lesson and the week */
-.end{margin-top:clamp(48px,7vw,80px);background:var(--deep);color:#fff;padding:clamp(32px,5vw,56px) var(--side);font-family:var(--font)}
+.end{margin-top:clamp(48px,7vw,80px);padding:68px var(--side) clamp(32px,5vw,56px);font-family:var(--font)}
 .end>div{max-width:1020px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
-.end a{color:#fff;text-decoration:none}
+.end a{color:var(--on);text-decoration:none}
 .end a:hover{text-decoration:underline}
-.end p{margin:0 0 6px;color:#ffffffd0;font-size:.9375rem;line-height:1.35}
-.end strong{display:block;font:300 clamp(1.375rem,2.6vw,1.625rem)/1.25 var(--font);text-wrap:balance}
+.end p{margin:0 0 6px;color:var(--on-soft);font-size:.9375rem;line-height:1.35}
+.end strong{display:block;font:400 clamp(1.375rem,2.6vw,1.625rem)/1.25 var(--font);text-wrap:balance}
 .end ol{margin:0;padding:0;list-style:none;font-size:.9375rem;line-height:1.35}
-.end li{display:grid;grid-template-columns:3.6em 1fr;padding:9px 0;border-top:1px solid #ffffff38}
-.end li span{color:#ffffffd0}
-.end .prev{display:inline-block;margin-top:24px;font-size:.9375rem;color:#ffffffd0}
+.end li{display:grid;grid-template-columns:3.6em 1fr;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--on) 25%,transparent)}
+.end li span{color:var(--on-soft)}
+.end .prev{display:inline-block;margin-top:24px;font-size:.9375rem;color:var(--on-soft)}
 .end [aria-current]{font-weight:700}
 
 @media(min-width:1000px){.end ol{display:none}}
 @media(max-width:700px){
   .bar{gap:10px}
   .course{font-size:clamp(.8125rem,3.7vw,1.0625rem);text-wrap:balance}
-  .hero{gap:14px;padding-bottom:18px}
+  .hero{gap:14px}
   .wheel{width:52px}
   .end>div{grid-template-columns:minmax(0,1fr)}
 }
-@media print{.bar,.side,.end,.wheel{display:none}.page{display:block}.top{background:none;color:#000}.hero p{color:#000}}
+@media print{.bar,.side,.end,.wheel,.top::before{display:none}.page{display:block}}
