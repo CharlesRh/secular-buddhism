@@ -36,7 +36,7 @@ for (const f of pages) {
   let got = visible(h.match(/<hgroup>[\s\S]*?<\/hgroup>/)[0] + h.match(/<main>[\s\S]*<\/main>/)[0])
   if (source.startsWith('eightfold-path/')) {
     // The course name sits in the top bar, and the "Week N, Day N: Factor - Title" line is split in two
-    const course = visible(h.match(/<nav class="bar"[^>]*>(<a [\s\S]*?<\/a>)/)[1])
+    const course = visible(h.match(/<nav class="bar"[^>]*>(<span [\s\S]*?<\/span>)/)[1])
     got = course + ' ' + got
     want = want.replace(/^(.*?Week \d, Day \d: .+?) - /, '$1 ')
   }

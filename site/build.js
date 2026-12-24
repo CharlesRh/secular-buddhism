@@ -115,7 +115,7 @@ function page(file) {
 <link rel="icon" type="image/svg+xml" href="${up}icon.svg">
 <link rel="stylesheet" href="${up}style.css"></head><body>
 <header class="top">
-<nav class="bar" aria-label="Course"><a href="${link(file, 'README.md')}">${COURSE}</a><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
+<nav class="bar" aria-label="Course"><span class="course">${COURSE}</span><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
 <div class="hero">${wheel(lesson ? lesson.week.n : 0)}<hgroup>${eyebrow ? `<p>${md.renderInline(eyebrow)}</p>` : ''}<h1>${md.renderInline(title)}</h1></hgroup></div>
 </header>
 <div class="page"><nav class="side" aria-label="Lessons">${tree(file)}</nav>
@@ -133,7 +133,7 @@ for (const f of pages) write(target(f), page(f))
 write('style.css', fs.readFileSync(path.join(__dirname, 'style.css')))
 write('icon.svg', wheel(8).replace('<svg class="wheel"', '<svg xmlns="http://www.w3.org/2000/svg" fill="#fff" stroke="#456b8c" stroke-width="24"').replace('<path', '<circle cx="200" cy="200" r="200" fill="#456b8c" stroke="none"/><path'))
 fs.cpSync(path.join(root, 'eightfold-path/images'), path.join(out, 'eightfold-path/images'), { recursive: true, filter: f => !f.endsWith('.DS_Store') })
-for (const e of extras) if (!e.file.endsWith('.md')) fs.copyFileSync(path.join(root, e.file), path.join(out, e.file))
+for (const f of fs.readdirSync(root)) if (f.endsWith('.pdf')) fs.copyFileSync(path.join(root, f), path.join(out, f))
 const inter = path.dirname(require.resolve('@fontsource/inter/package.json'))
 fs.mkdirSync(path.join(out, 'fonts'))
 for (const f of ['300-normal', '400-normal', '400-italic', '700-normal', '700-italic']) fs.copyFileSync(path.join(inter, `files/inter-latin-${f}.woff2`), path.join(out, `fonts/inter-latin-${f}.woff2`))
