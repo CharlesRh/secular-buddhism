@@ -53,5 +53,14 @@ for (const f of pages) {
     else if (hash && !html[to].includes(`id="${decodeURIComponent(hash)}"`)) problems.push(`${source}: ${url} points to a section that doesn't exist`)
   }
 }
+// Search must hold the same text as the pages, and point to places that exist
+const search = JSON.parse(fs.readFileSync(path.join(out, 'search.json'), 'utf8'))
+for (const f of pages) {
+  const entry = search.find(e => e.url === f)
+  if (!entry) { problems.push(`${f} is missing from search`); continue }
+  const main = visible(html[f].match(/<main>[\s\S]*<\/main>/)[0].replace(/<sup class="footnote-ref">.*?<\/sup>/g, ''))
+  if (squash(entry.sections.map(s => s.heading + ' ' + s.text).join(' ')) !== main) problems.push(`${f}: search holds different text from the page`)
+  for (const s of entry.sections) if (s.id && !html[f].includes(`id="${s.id}"`)) problems.push(`${f}: search points to a section that doesn't exist, ${s.id}`)
+}
 if (problems.length) { console.error(problems.join('\n')); process.exit(1) }
-console.log(`Checked ${pages.length} pages: text matches the Markdown and links work`)
+console.log(`Checked ${pages.length} pages: text matches the Markdown, links work, and search covers every page`)
