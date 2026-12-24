@@ -101,6 +101,14 @@ As we conclude these eight weeks together, take time to appreciate the journey y
 
 The concentration you've developed, the ethical sensitivity you've cultivated, and the wisdom you've begun to embody will continue growing through years of practice. Trust the process, be patient with yourself, and remember that every step on this ancient path contributes to the liberation of all beings.
 
+If you remember one thing from these eight weeks, make it this. Joseph Goldstein calls it "one famous teaching of the Buddha":
+
+> "Nothing whatsoever is to be clung to as I or mine. Whoever hears this has heard all the teachings, whoever practices it has practiced all the teachings, whoever realizes it has realized all the teachings."[^3]
+
+A shorter version appears in the early discourses. A monk asks the Buddha how to abandon ignorance, and his answer begins with the line "All things are unworthy of attachment."[^4]
+
+Clinging to something as "I or mine" means treating it as who you are, or as something you get to keep. You can love people and care about your work without doing that. When you notice yourself holding on tightly to a plan or a grudge, see if you can loosen your grip a little. Everything you've practiced in this course helps you do that.
+
 ### Today's Practice
 
 For your final formal practice in this course, design an integrated session that includes elements from across the entire path:
@@ -117,10 +125,14 @@ For your final formal practice in this course, design an integrated session that
 
 Remember: this is not the end of your journey but the real beginning. The path stretches ahead, vast and rewarding, calling you forward into ever-greater wisdom, compassion, and freedom. Walk it with confidence, knowing you have everything you need to continue growing in understanding and service.
 
-The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^3] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
+The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^5] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
 
 [^1]: Dhammacakkappavattana Sutta (Samyutta Nikaya 56.11), the first teaching: [https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html](https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html). Dighajanu Sutta (Anguttara Nikaya 8.54), advice to a layman: [https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html](https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html).
 
 [^2]: Upaddha Sutta (Samyutta Nikaya 45.2), where the Buddha calls admirable friendship "the whole of the holy life": [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html).
 
-[^3]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+[^3]: "Interview with Joseph Goldstein: One Dharma, The Emerging Western Buddhism," *Inquiring Mind* 18, no. 2 (Spring 2002): [https://inquiringmind.com/article/1802_37_goldstein_one-dharma/](https://inquiringmind.com/article/1802_37_goldstein_one-dharma/).
+
+[^4]: Samyutta Nikaya 35.80, translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/sn/sn35/sn35.080.than.html](https://accesstoinsight.org/tipitaka/sn/sn35/sn35.080.than.html). The same teaching appears in Majjhima Nikaya 37. Neither discourse includes the lines about hearing, practicing, and realizing all the teachings.
+
+[^5]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
