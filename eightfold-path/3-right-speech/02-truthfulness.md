@@ -62,9 +62,8 @@ Each of these undermines trust and creates disconnection, even when they seem ha
 The Buddha taught that truthfulness must be balanced with skillfulness. In the Abhaya Sutta, he outlined a nuanced approach to determining when and how to speak truth:
 
 1. He would not speak what he knew to be untrue, even if it might be pleasant to hear
-2. He would not always speak what was true if it was merely harmful without benefit
+2. He would not speak what was true but of no benefit, whether or not it was pleasant to hear
 3. He would speak what was true and beneficial, but would choose the right time
-4. He would find gentle ways to speak difficult truths
 
 This framework allows us to be committed to truth while also being sensitive to impact and context.
 
