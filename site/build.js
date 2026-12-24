@@ -115,11 +115,11 @@ function page(file) {
 <link rel="icon" type="image/svg+xml" href="${up}icon.svg">
 <link rel="stylesheet" href="${up}style.css"></head><body>
 <header class="top">
-<nav class="bar" aria-label="Course"><a href="${link(file, 'README.md')}">${wheel(lesson ? lesson.week.n : 0)}<span>${COURSE}</span></a><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
+<nav class="bar" aria-label="Course"><a href="${link(file, 'README.md')}">${COURSE}</a><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
+<div class="hero">${wheel(lesson ? lesson.week.n : 0)}<hgroup>${eyebrow ? `<p>${md.renderInline(eyebrow)}</p>` : ''}<h1>${md.renderInline(title)}</h1></hgroup></div>
 </header>
 <div class="page"><nav class="side" aria-label="Lessons">${tree(file)}</nav>
 <main>
-<hgroup>${eyebrow ? `<p>${md.renderInline(eyebrow)}</p>` : ''}<h1>${md.renderInline(title)}</h1></hgroup>
 ${body}</main></div>
 ${footer(file)}
 </body></html>
