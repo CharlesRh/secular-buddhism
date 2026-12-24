@@ -100,7 +100,7 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 - **Middle Way**: Avoid extremes of indulgence or harsh self-denial. Find the sustainable path.
 - **Interconnection**: Your wellbeing is inseparable from others' wellbeing. We rise together.
 - **Present moment**: The only place practice happens is here and now. Always return to this breath.
-- **Non-self**: You are not your thoughts, emotions, or circumstances. You are the awareness experiencing them.
+- **Non-self**: You are not your thoughts, emotions, or circumstances. They come and go, and so does your awareness of them.
 
 > *"The curious paradox is that when I accept myself just as I am, then I can change."* — Carl Rogers (aligned with Buddhist thought)[^2]
 

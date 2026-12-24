@@ -69,7 +69,7 @@ Noting creates crucial space between you and your experience—instead of "I AM 
 
 **With feeling tones specifically**: You catch the reactive process at its very beginning—before pleasant experiences trigger craving or unpleasant ones trigger aversion. This prevents the chain reaction that leads to suffering.
 
-Over time, you develop an "observer self" that can witness all mental states, while directly seeing how everything arises and passes away naturally.
+Over time, you get better at noticing mental states as they happen, and you see for yourself how everything arises and passes away.
 
 ## The Goal
 Not perfect labeling, but **clear seeing** and freedom from being hijacked by thoughts, emotions, and reactive patterns.
