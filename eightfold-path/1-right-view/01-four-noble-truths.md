@@ -102,6 +102,8 @@ The Buddha sometimes described Right View as having two aspects:
 
 **Transcendent Right View**: Direct insight into the Four Noble Truths, not as concepts but as lived understanding.
 
+Meditation is how that direct insight develops. You can understand that craving causes suffering and still get caught in it ten minutes later. When you sit quietly and watch your own mind, you see the craving as it happens, and over time it gets easier to let go. Week 7 explains [why we meditate](../7-right-mindfulness/01-the-foundation.md#why-we-meditate). If you'd like to start sitting now, the [Meditation Cheat Sheet](../../meditation.md) has the basics.
+
 This first week focuses on establishing the conceptual foundation. The weeks ahead will deepen this understanding through direct practice and experience.
 
 ### Practical Reflection

@@ -96,13 +96,17 @@
  
  The key is gentle, brief acknowledgment rather than elaborate analysis. As [yesterday's lesson](03-five-hindrances.md) explains, noting should be "more like quietly acknowledging a friend's presence than making a dramatic announcement." The goal is creating space between you and your automatic reactions to pleasant and unpleasant experiences.
  
+ You can note thoughts and feelings in the same way. First ask whether you're noticing thinking or feeling, where "feeling" covers both body sensations and emotions. Then add the tone. Worry might be "unpleasant thinking," and warm sunlight might be "pleasant feeling." When something is very strong, use a more specific word, such as "planning," "remembering," or "judging."
+ 
+ Say the label quietly in your mind, then return to the breath. Note whatever is most obvious and let the rest go by, because trying to label everything only keeps the mind busy. The exact word doesn't matter much. If you catch yourself analyzing, note "thinking" and come back.
+ 
  This practice is particularly powerful with feeling tones because it catches the reactive process at its very beginning—before craving and aversion fully develop into complex emotional patterns.
  
  ### Today's Practice
  
  Today, develop sensitivity to feeling tones by bringing attention to the immediate pleasant, unpleasant, or neutral quality of your experiences.
  
- **Formal practice** (15-20 minutes): Sit quietly and observe whatever arises in your awareness—sounds, physical sensations, thoughts, or memories. For each experience, practice gentle noting of its feeling tone before any elaborate mental reaction develops. Use the simple labels from our [Noting Practice Guide](https://github.com/CharlesRh/secular-buddhism/blob/main/noting.md): "pleasant," "unpleasant," or "neutral."
+ **Formal practice** (15-20 minutes): Sit quietly and observe whatever arises in your awareness—sounds, physical sensations, thoughts, or memories. For each experience, practice gentle noting of its feeling tone before any elaborate mental reaction develops. Use the simple labels from our [Meditation Cheat Sheet](../../meditation.md): "pleasant," "unpleasant," or "neutral."
  
  **Throughout the day**: Choose three routine activities and pay particular attention to their feeling tones. This might be drinking your morning coffee (often pleasant), dealing with traffic (often unpleasant), or folding laundry (often neutral). Notice how recognizing feeling tones affects your relationship with these activities.
  

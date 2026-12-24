@@ -35,7 +35,7 @@ One of the most effective ways to work with any hindrance or distraction is the 
 
 This process often takes only a few seconds, but it's the heart of concentration practice. Each time you notice distraction and return to your chosen object, you strengthen your capacity for sustained attention.
 
-For more detailed guidance on noting practice, including how to work with feeling tones and specific mental states, see our [Noting Practice Guide](../../noting.md).
+For a one-page reminder of how to note, including feeling tones and the hindrances, see the [Meditation Cheat Sheet](../../meditation.md).
 
 ### Working with Physical Discomfort
 

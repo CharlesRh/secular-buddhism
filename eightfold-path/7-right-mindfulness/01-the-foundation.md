@@ -9,6 +9,28 @@ Right Mindfulness is perhaps the most misunderstood aspect of the Eightfold Path
 
 At its core, Right Mindfulness is the capacity to maintain clear, non-judgmental awareness of what's happening in your experience right now. It's not about achieving a particular state of mind but about seeing clearly whatever state is present.
 
+### Why We Meditate
+
+In Week 1 we looked at the Four Noble Truths and the Three Marks of Existence as ideas. You can agree with all of them and still lie awake replaying an argument. Clinging is a habit, and it usually starts before you've had time to think, so knowing better doesn't stop it.
+
+Meditation lets you see those teachings at work in your own mind. You sit still, give your attention something simple to do, and watch. A worry shows up, gets stronger, and fades. An itch turns into an urge to scratch. After you've watched this many times, you start to recognize clinging while it's happening, and then you have a chance to let go.
+
+This is why meditation is part of the Buddha's path. He told his students to develop concentration because a concentrated mind sees things as they are, and what he told them to look at was the Four Noble Truths.[^1] He also taught that calm (*samatha*) and insight (*vipassana*) work together: calm helps us let go of craving, and insight clears up our confusion about how things are.[^2]
+
+**Concentration builds calm.** You pick one thing, such as the breath, and come back to it each time you wander. A scattered mind jumps to the next thing before it has seen much. A steadier mind can stay with a feeling long enough to watch it change.
+
+**Noting builds insight.** You give what you notice a quiet label, such as "thinking" or "unpleasant." To name anger you first have to notice it, and once you're looking at it, you're less likely to act on it.
+
+**What you learn to see** is what Week 1 described:
+
+- **Things change** (*anicca*). The thoughts and sensations you watch keep shifting, even the ones that felt permanent.
+- **Clinging hurts** (*dukkha*). You can feel yourself tense up when you want a pleasant moment to stay or an unpleasant one to end.
+- **There's no fixed self** (*anatta*). Thoughts turn up without being invited. If you look for the person in charge of them, you find more thoughts and feelings, and those are changing too.
+
+You don't have to search for any of this while you sit. Some days all you'll see is how busy your mind is, and that's worth knowing too.
+
+The [Meditation Cheat Sheet](../../meditation.md) puts the basics on one page you can print and keep nearby.
+
 ### What Mindfulness Actually Is
 
 The Pali word *sati* is often translated as mindfulness, but it carries connotations of remembering, awareness, and clear comprehension. It's the quality of mind that stays present with experience rather than getting lost in stories, fantasies, or reactions about experience.
@@ -37,7 +59,7 @@ Joseph Goldstein often points out that we usually only notice feeling tones when
 
 This foundation reveals how much of our suffering comes not from what's actually happening but from our immediate like or dislike of what's happening. As Goldstein teaches, the goal isn't to eliminate feeling tones—they're natural—but to respond to them with wisdom rather than automatic reactivity.
 
-One of the most effective practices for developing sensitivity to feeling tones is gentle mental noting—briefly labeling experiences as "pleasant," "unpleasant," or "neutral" as they arise. This creates crucial space between experience and reaction. For a comprehensive guide to this practice, see our [Noting Practice reference](../../noting.md).
+One of the most effective practices for developing sensitivity to feeling tones is gentle mental noting—briefly labeling experiences as "pleasant," "unpleasant," or "neutral" as they arise. This creates crucial space between experience and reaction. [Day 4](04-emotions-and-feeling-tones.md) covers how to do it.
 
 **Third Foundation: Mindfulness of Mind States** (*cittānupassanā*)
 
@@ -61,7 +83,7 @@ As Joseph Goldstein teaches, these four foundations aren't separate meditation t
 
 The foundations support and deepen each other. Body awareness grounds us in the present moment. Feeling tone awareness reveals the immediate triggers of reactivity. Mind state awareness develops equanimity with all mental weather. Mental object awareness shows us the impermanent nature of all experience.
 
-Together, they support what Goldstein describes as "a more choiceless awareness, simply being aware of whatever arises moment to moment."[^1] We can be present without agenda, preference, or the need to manipulate our experience.
+Together, they support what Goldstein describes as "a more choiceless awareness, simply being aware of whatever arises moment to moment."[^3] We can be present without agenda, preference, or the need to manipulate our experience.
 
 ### Common Misconceptions About Mindfulness
 
@@ -124,4 +146,8 @@ Remember that noticing when your mind has wandered and gently returning attentio
 
 This simple practice begins developing the foundation for all mindfulness meditation: the ability to maintain present-moment awareness with whatever arises, neither pushing away difficult experiences nor grasping after pleasant ones.
 
-[^1]: Joseph Goldstein, "The Four Foundations of Mindfulness: A Direct Path to Liberation," *Lion's Roar*: [https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/](https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/).
+[^1]: Samadhi Sutta (Samyutta Nikaya 56.1): [https://www.dhammatalks.org/suttas/SN/SN56_1.html](https://www.dhammatalks.org/suttas/SN/SN56_1.html).
+
+[^2]: Vijja-bhagiya Sutta (Anguttara Nikaya 2.30): [https://accesstoinsight.org/tipitaka/an/an02/an02.030.than.html](https://accesstoinsight.org/tipitaka/an/an02/an02.030.than.html).
+
+[^3]: Joseph Goldstein, "The Four Foundations of Mindfulness: A Direct Path to Liberation," *Lion's Roar*: [https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/](https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/).

@@ -13,7 +13,7 @@ A written course, not software: an eight-week secular guide to the Buddha's Eigh
 - `eightfold-path/<week>-right-<factor>/<day>-<slug>.md`: 56 lessons, eight weeks of seven days. Commit messages refer to lessons as `w3d1` (week 3, day 1), which is `3-right-speech/01-*.md`.
 - `README.md`: the introduction and the only table of contents. Adding, renaming, or retitling a lesson means updating its link here by hand. Link text is often shorter than the lesson's own title.
 - `overview-tldr.md`: a condensed version of the whole path. Check it when a lesson's core teaching changes.
-- `noting.md`: a noting-practice cheat sheet that several week 7 and 8 lessons link to. `noting-practice-cheat-sheet.pdf` is the same text on one printed page, so it needs remaking when this file changes.
+- `meditation.md`: a meditation cheat sheet (why, how, and noting) that lessons in weeks 1, 7 and 8 link to. It only sums up what the lessons teach, so add new teaching to a lesson first. `meditation-cheat-sheet.pdf` is the same text on one printed page, so it needs remaking when this file changes.
 - `eightfold-path/images/`: images, linked from lessons as `../images/<file>`.
 - `site/`: the website generator. `.github/workflows/site.yml` rebuilds and publishes the site on every push to `main`. To test locally: `cd site && npm ci && npm run build && npm run check`. The build fails if a lesson is missing from `README.md` or its two heading lines don't follow the format below, and the check fails if a page's text differs from its Markdown or an internal link is broken.
 
