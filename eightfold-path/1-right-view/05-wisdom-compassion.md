@@ -27,7 +27,7 @@ Compassion in Buddhism isn't just an emotional response to suffering but arises 
 
 This compassion extends to all beings without exception, including those we find difficult and ourselves in our moments of struggle.
 
-The physician and anthropologist Paul Farmer, who dedicated his life to providing healthcare to the poor, captured the heart of this understanding: **"The idea that some lives matter less is the root of all that is wrong with the world."** This wrong view, that some beings are less deserving of care and compassion, underlies countless forms of suffering, from personal indifference to systemic injustice. Right View recognizes the equal worth of all beings and responds accordingly.
+The physician and anthropologist Paul Farmer, who dedicated his life to providing healthcare to the poor, captured the heart of this understanding: **"The idea that some lives matter less is the root of all that is wrong with the world."**[^1] This wrong view, that some beings are less deserving of care and compassion, underlies countless forms of suffering, from personal indifference to systemic injustice. Right View recognizes the equal worth of all beings and responds accordingly.
 
 ### Self-Compassion as Foundation
 
@@ -59,3 +59,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, notice moments when you feel confused or reactive. Pause and ask yourself two questions: "What would wisdom see here?" and "What would compassion offer here?" Notice how these questions might shift your perspective and response.
+
+[^1]: Paul Farmer, quoted in Tracy Kidder, *Mountains Beyond Mountains* (Random House, 2003). *America* magazine discusses the line: [https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/](https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/).

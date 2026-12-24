@@ -5,7 +5,7 @@
 
 Today we explore how Right Action extends beyond personal conduct to address collective harm and social justice. While Buddhist practice is often presented as primarily individual, the Buddha himself was a social revolutionary who challenged the caste system, created an egalitarian community, and addressed structural suffering.
 
-As physician and humanitarian Paul Farmer observed: "The idea that some lives matter less is the root of all that is wrong with the world." This insight captures exactly what Buddhist ethics asks us to examine—how systems of hierarchy and exclusion create suffering on a massive scale, and how our participation in these systems contradicts the fundamental principle of non-harm (ahimsa). This principle must be understood not only in terms of direct, personal actions but also in relation to the social systems we participate in and support. This teaching invites us to consider not only the harm we might cause directly but also the harm we might enable through our participation in unjust systems.
+As physician and humanitarian Paul Farmer observed: "The idea that some lives matter less is the root of all that is wrong with the world."[^1] This insight captures exactly what Buddhist ethics asks us to examine—how systems of hierarchy and exclusion create suffering on a massive scale, and how our participation in these systems contradicts the fundamental principle of non-harm (ahimsa). This principle must be understood not only in terms of direct, personal actions but also in relation to the social systems we participate in and support. This teaching invites us to consider not only the harm we might cause directly but also the harm we might enable through our participation in unjust systems.
 
 ### Understanding Structural Violence and Systemic Harm
 
@@ -88,7 +88,7 @@ In a [conversation with Rachel Martin](https://www.npr.org/2026/01/01/nx-s1-5341
 
 Thich Nhat Hanh coined the term "Engaged Buddhism" during the Vietnam War to describe a practice that addresses social suffering directly:
 
->"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^1]
+>"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^2]
 
 Engaged Buddhism recognizes that:
 - Individual transformation and social transformation are interdependent
@@ -107,7 +107,7 @@ Effective action requires understanding the complex causes of social suffering r
 This includes those who suffer from injustice and those whose actions contribute to harmful systems, recognizing that all are caught in conditions they didn't create alone.
 
 **Non-Violent Means**
-The Buddha taught that hatred cannot end hatred.[^2] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
+The Buddha taught that hatred cannot end hatred.[^3] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
 
 **The Middle Way Between Passivity and Aggression**
 Buddhist ethics rejects both complacent acceptance of injustice and reactive aggression that creates new forms of harm.
@@ -212,6 +212,8 @@ Choose one social issue you care about and spend 15 minutes learning more about 
 
 Remember that like all aspects of the path, socially engaged Right Action is a practice—not perfect action all at once, but a continual process of learning, growing, and aligning our lives more fully with our deepest values of compassion and non-harm.
 
-[^1]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+[^1]: Paul Farmer, quoted in Tracy Kidder, *Mountains Beyond Mountains* (Random House, 2003). *America* magazine discusses the line: [https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/](https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/).
 
-[^2]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).
+[^2]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+
+[^3]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).
