@@ -3,9 +3,9 @@
 
 ### Beyond Individual Ethics: The Social Dimension of Right Action
 
-Today we explore how Right Action extends beyond personal conduct to address collective harm and social justice. While Buddhist practice is often presented as primarily individual, the Buddha himself was a social revolutionary who challenged the caste system, created an egalitarian community, and addressed structural suffering.
+Today we explore how Right Action extends beyond personal conduct to address collective harm and social justice. While Buddhist practice is often presented as primarily individual, it has always had a social side. In the Buddha's own community, caste no longer counted. He compared people of different castes joining it to great rivers reaching the ocean: they give up their old names and become one.[^1]
 
-As physician and humanitarian Paul Farmer observed: "The idea that some lives matter less is the root of all that is wrong with the world."[^1] This insight captures exactly what Buddhist ethics asks us to examine—how systems of hierarchy and exclusion create suffering on a massive scale, and how our participation in these systems contradicts the fundamental principle of non-harm (ahimsa). This principle must be understood not only in terms of direct, personal actions but also in relation to the social systems we participate in and support. This teaching invites us to consider not only the harm we might cause directly but also the harm we might enable through our participation in unjust systems.
+As physician and humanitarian Paul Farmer observed: "The idea that some lives matter less is the root of all that is wrong with the world."[^2] This insight captures exactly what Buddhist ethics asks us to examine—how systems of hierarchy and exclusion create suffering on a massive scale, and how our participation in these systems contradicts the fundamental principle of non-harm (ahimsa). This principle must be understood not only in terms of direct, personal actions but also in relation to the social systems we participate in and support. This teaching invites us to consider not only the harm we might cause directly but also the harm we might enable through our participation in unjust systems.
 
 ### Understanding Structural Violence and Systemic Harm
 
@@ -19,7 +19,7 @@ This term describes how social arrangements harm people by preventing them from 
 - Systems that privilege certain groups while marginalizing others
 
 **Matthew Desmond's Research on Poverty and Housing**
-Sociologist Matthew Desmond's groundbreaking work, particularly in his Pulitzer Prize-winning book "Evicted," provides powerful documentation of structural violence in action. Through immersive research in Milwaukee, Desmond revealed:[^2]
+Sociologist Matthew Desmond's groundbreaking work, particularly in his Pulitzer Prize-winning book "Evicted," provides powerful documentation of structural violence in action. Through immersive research in Milwaukee, Desmond revealed:[^3]
 
 - How housing insecurity creates a cascade of suffering that affects every aspect of life
 - The exploitative relationships between landlords and tenants in impoverished neighborhoods
@@ -27,7 +27,7 @@ Sociologist Matthew Desmond's groundbreaking work, particularly in his Pulitzer 
 - The disproportionate impact of housing instability on women, especially Black women
 - How profit-driven housing systems extract wealth from the poorest communities
 
-In his more recent work "Poverty, by America," Desmond extends this analysis to show how poverty persists not because of a lack of resources but because of policy choices that benefit the affluent at the expense of the poor. He argues that poverty is not a failure of the economic system but rather a feature of it—one that requires active maintenance through policy decisions.[^3]
+In his more recent work "Poverty, by America," Desmond extends this analysis to show how poverty persists not because of a lack of resources but because of policy choices that benefit the affluent at the expense of the poor. He argues that poverty is not a failure of the economic system but rather a feature of it—one that requires active maintenance through policy decisions.[^4]
 
 This research illuminates a core insight for Buddhist practice: suffering is not random or inevitable but arises from specific conditions, many of which are socially constructed. Just as the Buddha analyzed the causes of personal suffering to find the path to liberation, Desmond's work helps us understand the causes of structural suffering as a necessary step toward creating more just social arrangements.
 
@@ -43,8 +43,8 @@ Understanding these dimensions of harm expands our understanding of Right Action
 
 While contemporary social justice language wasn't available to the Buddha, his teachings and actions directly challenged oppressive social structures of his time:
 
-- He rejected the caste system, declaring that worth comes from actions rather than birth
-- He created a community governed by meetings and majority votes rather than autocratic rule[^4]
+- He set caste aside in his community, declaring that worth comes from actions rather than birth
+- He created a community governed by meetings and majority votes rather than autocratic rule[^5]
 - He invited participation from all social classes, breaking down barriers between groups
 - He challenged wealth hoarding through teachings on generosity and simplicity
 
@@ -67,7 +67,7 @@ This addresses how power dynamics in society can enable abuse and exploitation, 
 In social contexts, this includes speaking truth about injustice and challenging narratives that normalize harm or blame victims.
 
 **Mindful Consumption**
-Traditionally, this precept is about avoiding intoxicants. Thich Nhat Hanh widened it to everything we consume.[^5] In social contexts, that means examining how our collective consumption patterns create suffering through exploitation of workers, communities, and ecosystems.
+Traditionally, this precept is about avoiding intoxicants. Thich Nhat Hanh widened it to everything we consume.[^6] In social contexts, that means examining how our collective consumption patterns create suffering through exploitation of workers, communities, and ecosystems.
 
 ### The Drowning Child: Extending Our Moral Circle
 
@@ -75,7 +75,7 @@ The philosopher Peter Singer, though not Buddhist, offers a thought experiment t
 
 Imagine you're walking past a shallow pond and notice a child drowning. You could easily wade in and save them, though it would ruin your clothes and shoes. Most people agree they would have a moral obligation to save the child, regardless of the cost to their clothing.
 
-Singer then asks: If we accept this moral intuition, why wouldn't we make similar sacrifices to save children dying from preventable causes around the world?[^6]
+Singer then asks: If we accept this moral intuition, why wouldn't we make similar sacrifices to save children dying from preventable causes around the world?[^7]
 
 This thought experiment challenges us to examine the moral boundaries we draw between those we feel responsible for and those whose suffering we consider distant or separate from us. Buddhist ethics, with its emphasis on universal compassion, invites us to continually expand our circle of moral concern.
 
@@ -87,7 +87,7 @@ In a [conversation with Rachel Martin](https://www.npr.org/2026/01/01/nx-s1-5341
 
 Thich Nhat Hanh coined the term "Engaged Buddhism" during the Vietnam War to describe a practice that addresses social suffering directly:
 
->"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^7]
+>"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^8]
 
 Engaged Buddhism recognizes that:
 - Individual transformation and social transformation are interdependent
@@ -106,7 +106,7 @@ Effective action requires understanding the complex causes of social suffering r
 This includes those who suffer from injustice and those whose actions contribute to harmful systems, recognizing that all are caught in conditions they didn't create alone.
 
 **Non-Violent Means**
-The Buddha taught that hatred cannot end hatred.[^8] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
+The Buddha taught that hatred cannot end hatred.[^9] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
 
 **The Middle Way Between Passivity and Aggression**
 Buddhist ethics rejects both complacent acceptance of injustice and reactive aggression that creates new forms of harm.
@@ -211,18 +211,20 @@ Choose one social issue you care about and spend 15 minutes learning more about 
 
 Remember that like all aspects of the path, socially engaged Right Action is a practice—not perfect action all at once, but a continual process of learning, growing, and aligning our lives more fully with our deepest values of compassion and non-harm.
 
-[^1]: Paul Farmer, quoted in Tracy Kidder, *Mountains Beyond Mountains* (Random House, 2003). *America* magazine discusses the line: [https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/](https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/).
+[^1]: Uposatha Sutta (Udana 5.5): [https://accesstoinsight.org/tipitaka/kn/ud/ud.5.05.than.html](https://accesstoinsight.org/tipitaka/kn/ud/ud.5.05.than.html).
 
-[^2]: Matthew Desmond, *Evicted: Poverty and Profit in the American City* (Crown, 2016).
+[^2]: Paul Farmer, quoted in Tracy Kidder, *Mountains Beyond Mountains* (Random House, 2003). *America* magazine discusses the line: [https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/](https://www.americamagazine.org/arts-culture/2022/03/01/cbc-paul-farmer-graham-greene-242490/).
 
-[^3]: Matthew Desmond, *Poverty, by America* (Crown, 2023).
+[^3]: Matthew Desmond, *Evicted: Poverty and Profit in the American City* (Crown, 2016).
 
-[^4]: "Buddhism: Democratic from the Start," *Tricycle*: [https://tricycle.org/magazine/buddhism-democratic-from-the-start/](https://tricycle.org/magazine/buddhism-democratic-from-the-start/).
+[^4]: Matthew Desmond, *Poverty, by America* (Crown, 2023).
 
-[^5]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
+[^5]: "Buddhism: Democratic from the Start," *Tricycle*: [https://tricycle.org/magazine/buddhism-democratic-from-the-start/](https://tricycle.org/magazine/buddhism-democratic-from-the-start/).
 
-[^6]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+[^6]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
 
-[^7]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+[^7]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
 
-[^8]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).
+[^8]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+
+[^9]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).
