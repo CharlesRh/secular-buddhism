@@ -1,5 +1,7 @@
 # Noting Practice Cheat Sheet
 
+Want something to print? Download the [Noting Practice Cheat Sheet](noting-practice-cheat-sheet.pdf) (PDF).
+
 ## What Is Noting?
 A mindfulness technique where you gently label experiences as they arise. Instead of getting lost in thoughts or emotions, you simply recognize and name what's happening. This creates space between you and your experience.
 

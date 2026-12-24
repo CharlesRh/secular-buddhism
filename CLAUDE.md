@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A written course, not software: an eight-week secular guide to the Buddha's Eightfold Path, in plain Markdown read on GitHub. There is no build, lint, or test step.
+A written course, not software: an eight-week secular guide to the Buddha's Eightfold Path, in plain Markdown. It is read on GitHub and as a website built from the same files. The Markdown is the source of truth: never edit words anywhere else.
 
 "Secular" is an editorial constraint. The course leaves out supernatural elements and stays with what can be observed in experience. For example, karma is presented as intention and cause and effect, and samsara as the observable cycle of craving.
 
@@ -13,8 +13,9 @@ A written course, not software: an eight-week secular guide to the Buddha's Eigh
 - `eightfold-path/<week>-right-<factor>/<day>-<slug>.md`: 56 lessons, eight weeks of seven days. Commit messages refer to lessons as `w3d1` (week 3, day 1), which is `3-right-speech/01-*.md`.
 - `README.md`: the introduction and the only table of contents. Adding, renaming, or retitling a lesson means updating its link here by hand. Link text is often shorter than the lesson's own title.
 - `overview-tldr.md`: a condensed version of the whole path. Check it when a lesson's core teaching changes.
-- `noting.md`: a noting-practice cheat sheet that several week 7 and 8 lessons link to.
+- `noting.md`: a noting-practice cheat sheet that several week 7 and 8 lessons link to. `noting-practice-cheat-sheet.pdf` is the same text on one printed page, so it needs remaking when this file changes.
 - `eightfold-path/images/`: images, linked from lessons as `../images/<file>`.
+- `site/`: the website generator. `.github/workflows/site.yml` rebuilds and publishes the site on every push to `main`. To test locally: `cd site && npm ci && npm run build && npm run check`. The build fails if a lesson is missing from `README.md` or its two heading lines don't follow the format below, and the check fails if a page's text differs from its Markdown or an internal link is broken.
 
 Lessons are written to be read in order. They refer back ("Yesterday we introduced...", "which we explored in Week 2") and hand off to the next factor, so moving or substantially rewriting one can break references in its neighbors. Day 1 of a week introduces the factor, and day 7 integrates the week and leads into the next.
 
