@@ -13,7 +13,7 @@ As you continue practicing breath meditation, you may begin noticing subtle chan
 
 **Effortless attention** begins to appear—moments where maintaining focus on the breath requires little conscious effort. The mind settles into awareness naturally rather than through willful concentration.
 
-These signs indicate that your practice is maturing, but they're not goals to chase. As one wise saying puts it: "The hardest thing to cure is the patient's attempt to self-cure." The more we try to force these experiences of calm and clarity, the more elusive they become. They arise naturally from patient, consistent practice rather than from striving after special states.
+These signs indicate that your practice is maturing, but they're not goals to chase. The more we try to force these experiences of calm and clarity, the more elusive they become. They arise naturally from patient, consistent practice rather than from striving after special states.
 
 ### Lovingkindness as Concentration Practice
 
