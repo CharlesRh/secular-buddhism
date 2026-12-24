@@ -20,32 +20,32 @@ Everything changes, so anything you hold on to as who you are, or as yours to ke
 ### Wisdom
 
 **Right View** ([Week 1](eightfold-path/1-right-view/01-four-noble-truths.md))  
-Seeing life as it is. Everything changes, everything depends on other things, and what we do has consequences. We suffer when we want life to be different than it is.
+Seeing life as it is. Everything changes, everything depends on other things, and actions have consequences. Suffering comes from wanting life to be different than it is.
 
 **Right Intention** ([Week 2](eightfold-path/2-right-intention/01-heart-of-motivation.md))  
-The motives behind what we do. We aim to let go of craving, to wish others and ourselves well, and to avoid causing harm.
+The motivation behind words and actions: to let go of craving, to wish everyone well, including oneself, and to cause no harm.
 
 ### Ethics
 
 **Right Speech** ([Week 3](eightfold-path/3-right-speech/01-foundation-of-right-speech.md))  
-Saying what is true, kind, and useful, at the right time. We avoid lies, cruelty, pointless chatter, and talk that turns people against each other.
+Saying what is true, kind, and useful, at the right time. It rules out lies, cruelty, pointless chatter, and talk that turns people against each other.
 
 **Right Action** ([Week 4](eightfold-path/4-right-action/01-do-no-harm.md))  
-Doing no harm, and doing some good. We avoid killing, taking what isn't given, and sensual behavior that hurts ourselves or others. We also look for ways to help people and care for the planet.
+Doing no harm, and doing some good. It rules out killing, taking what isn't given, and sensual behavior that causes suffering. It includes helping people and caring for the planet.
 
 **Right Livelihood** ([Week 5](eightfold-path/5-right-livelihood/01-economic-ethics.md))  
-Earning a living without harming others. This covers the work we do and also how we spend our money, because both affect other people.
+Earning a living without harming others. It covers both work and spending, because both affect other people.
 
 ### Mental Training
 
 **Right Effort** ([Week 6](eightfold-path/6-right-effort/01-four-applications.md))  
-Working with our habits of mind. We encourage helpful states such as kindness and patience, and let harmful ones such as anger and craving fade. The effort is steady, without forcing.
+Encouraging helpful states of mind, such as kindness and patience, and letting harmful ones, such as anger and craving, fade. The effort is steady, without forcing.
 
 **Right Mindfulness** ([Week 7](eightfold-path/7-right-mindfulness/01-the-foundation.md))  
-Knowing what is happening in us right now, without judging it. We notice the body, whether something feels pleasant or unpleasant, our mood, and our thoughts.
+Knowing what is happening right now, without judging it. This includes the body, whether something feels pleasant or unpleasant, moods, and thoughts.
 
 **Right Concentration** ([Week 8](eightfold-path/8-right-concentration/01-foundation.md))  
-Keeping the mind steady on one thing, such as the breath. The mind grows calm, and we see more clearly.
+Keeping the mind steady on one thing, such as the breath. A steady mind is calm and sees more clearly.
 
 ## When Things Are Hard
 
