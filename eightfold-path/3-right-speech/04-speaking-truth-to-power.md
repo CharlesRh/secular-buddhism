@@ -71,9 +71,7 @@ In the Mahayana Buddhist tradition, which informs much of Engaged Buddhism, the 
 
 As we saw in the Abhaya Sutta, the Buddha would say things people didn't want to hear when they were true, helpful, and well timed.[^2] Strong words like these come from compassion, not from hatred or self-aggrandizement.
 
-Thich Nhat Hanh expressed this balance beautifully:
-
->"When you speak truth to power, speak in such a way that others can hear you. If your speech contains anger, the other person will hear only your anger, not the truth you are trying to communicate."
+Anger at injustice is often what moves us to speak. But if anger is all that people hear, they can miss the truth we're trying to tell them. Speaking truth to power means saying it in a way that can be heard.
 
 ### The Power of Collective Speech
 
