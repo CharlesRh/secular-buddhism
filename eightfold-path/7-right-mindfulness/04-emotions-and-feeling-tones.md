@@ -3,7 +3,7 @@
  
  ### The Second Foundation: Understanding What Drives Our Reactions
  
- Today we explore the second of the traditional Four Foundations of Mindfulness: awareness of feeling tones (*vedanāgatāsati*). This aspect of mindfulness involves recognizing the pleasant, unpleasant, or neutral quality that accompanies every moment of experience—and understanding how these feeling tones drive most of our reactive patterns.
+ Today we explore the second of the traditional Four Foundations of Mindfulness: awareness of feeling tones (*vedanānupassanā*). This aspect of mindfulness involves recognizing the pleasant, unpleasant, or neutral quality that accompanies every moment of experience—and understanding how these feeling tones drive most of our reactive patterns.
  
  Feeling tones are more subtle than emotions but more fundamental to our experience. They're the immediate pleasant, unpleasant, or neutral quality that colors each moment, often operating below conscious awareness. A sound might have an unpleasant feeling tone, a memory might carry a pleasant one, and routine activities often have neutral feeling tones.
  

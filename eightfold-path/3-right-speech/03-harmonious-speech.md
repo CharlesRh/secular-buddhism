@@ -43,7 +43,7 @@ Passing along speech that creates discord, even if we didn't originate it.
 **Passive Exclusion**
 Speaking in ways that subtly exclude certain individuals or groups.
 
-The Buddha noted that divisive speech is particularly harmful because it damages not just the speaker and listener but entire communities:
+Divisive speech damages not just the speaker and listener but entire communities. The Buddha described people who have given it up:
 
 >"Having heard something here, they do not repeat it elsewhere to divide those people from these... Thus they unite those who are divided; and those who are united, they encourage."[^1]
 

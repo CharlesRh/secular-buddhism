@@ -27,15 +27,15 @@ Buddhist practice offers several approaches to working more skillfully with tech
 
 **Intentional engagement** means using technology with clear purpose rather than reflexively. Before checking email or social media, pause and ask: "What am I hoping to accomplish? Is this the right time for this activity?" This reduces mindless scrolling and reactive responses.
 
-**Single-tasking** challenges the myth of multitasking. Neuroscience confirms what contemplatives have long known: divided attention reduces both quality and efficiency.[^1] Choose one primary focus and give it your full attention, whether it's a conversation, a document, or a problem-solving task.
+**Single-tasking** challenges the myth of multitasking. Research confirms what contemplatives have long known: divided attention reduces both quality and efficiency.[^1] Choose one primary focus and give it your full attention, whether it's a conversation, a document, or a problem-solving task.
 
-In Buddhist teachings, giving others our full attention is considered one of the most precious gifts we can offer. When we bring mindfulness to our interactions, whether digital or in-person, we create space for genuine connection and understanding.
+Thich Nhat Hanh called our presence the most precious gift we can offer others.[^2] When we bring mindfulness to our interactions, whether digital or in-person, we create space for genuine connection and understanding.
 
 ### Creating Healthier Digital Boundaries
 
 Establishing clear boundaries around technology use is essential for sustainable work practices. This isn't about being anti-technology but about creating conditions that support both productivity and well-being.
 
-**Time boundaries** might include designated periods for checking email, turning off notifications during focused work time, or establishing a "digital sunset" before bed. Many find that checking email only two or three times daily actually improves responsiveness while reducing stress.
+**Time boundaries** might include designated periods for checking email, turning off notifications during focused work time, or establishing a "digital sunset" before bed. In one study, people felt less stressed in the week they checked email only three times a day than in the week they checked it as often as they liked.[^3]
 
 **Spatial boundaries** involve creating physical spaces associated with different activities. If working from home, designating specific areas for work versus relaxation helps maintain psychological boundaries. Even small rituals like closing the laptop or putting the phone in another room can mark transitions between work and personal time.
 
@@ -80,3 +80,7 @@ Notice how this small adjustment affects your stress level, focus quality, and o
 Remember that technology serves its proper function when it supports rather than dominates our values and intentions. By bringing Buddhist principles of mindfulness, moderation, and compassion to our digital work life, we can use these powerful tools more skillfully and sustainably.
 
 [^1]: American Psychological Association, "Multitasking: Switching Costs": [https://www.apa.org/topics/research/multitasking](https://www.apa.org/topics/research/multitasking).
+
+[^2]: Thich Nhat Hanh, *Living Buddha, Living Christ* (Riverhead, 1995), quoted by Spirituality & Practice: [https://www.spiritualityandpractice.com/quotes/quotations/view/7443/spiritual-quotation](https://www.spiritualityandpractice.com/quotes/quotations/view/7443/spiritual-quotation).
+
+[^3]: Kostadin Kushlev and Elizabeth W. Dunn, "Checking Email Less Frequently Reduces Stress," *Computers in Human Behavior*, 2015: [https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/](https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/).

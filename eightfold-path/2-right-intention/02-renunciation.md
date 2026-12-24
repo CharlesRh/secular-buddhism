@@ -31,7 +31,7 @@ Renunciation involves:
 
 ### The Near Enemy of Renunciation
 
-Every wholesome quality has what Buddhist psychology calls a "near enemy"—a state that mimics the quality but actually undermines it. For renunciation, the near enemy is aversion.
+Buddhist psychology warns of the "near enemy"—a state that mimics a wholesome quality but actually undermines it. The idea was first applied to loving-kindness, compassion, joy, and equanimity,[^2] but it's useful for other qualities too. For renunciation, the near enemy is aversion.
 
 Genuine renunciation comes from wisdom and leads to joy. When we're actually practicing aversion—rejecting experiences out of fear, judgment, or self-punishment—we create more suffering, not less.
 
@@ -45,7 +45,7 @@ Signs that you might be practicing aversion rather than renunciation:
 
 The positive expression of renunciation is contentment (*santutthi*)—the capacity to feel that what we have is enough. This doesn't mean never seeking improvement, but rather not basing our happiness on obtaining something we don't currently have.
 
-Contentment isn't passive resignation but an active appreciation of what is present. Research in positive psychology confirms what contemplative traditions have long known: practicing gratitude and appreciation significantly increases well-being. [^2]
+Contentment isn't passive resignation but an active appreciation of what is present. Research in positive psychology confirms what contemplative traditions have long known: practicing gratitude and appreciation significantly increases well-being. [^3]
 
 ### Practical Applications of Renunciation
 
@@ -80,4 +80,6 @@ Choose one small act of renunciation today—perhaps a social media fast, a meal
 
 [^1]: Dhammapada, verse 290: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.21.than.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.21.than.html).
 
-[^2]: For more on how gratitude practices improve well-being, see: "The Science of Gratitude" by the Greater Good Science Center at UC Berkeley: [https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain](https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain)
+[^2]: Buddhaghosa, *Visuddhimagga* (*The Path of Purification*), fifth century, chapter IX: [https://www.wisdomlib.org/buddhism/book/visuddhimagga-the-pah-of-purification/d/doc1085082.html](https://www.wisdomlib.org/buddhism/book/visuddhimagga-the-pah-of-purification/d/doc1085082.html).
+
+[^3]: For more on how gratitude practices improve well-being, see: "The Science of Gratitude" by the Greater Good Science Center at UC Berkeley: [https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain](https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain)

@@ -23,7 +23,7 @@ In the sequence of the Eightfold Path, Right Speech is the first factor that dir
 - Communication shapes collective understanding and social realities
 - The patterns we establish in speech become the foundation for other actions
 
-The Buddha emphasized this understanding when he placed speech as the first element of ethical conduct (*sīla*), recognizing that how we communicate both reflects and influences how we understand ourselves and engage with others.
+Speech is the first element of ethical conduct (*sīla*) on the path. How we communicate both reflects and influences how we understand ourselves and engage with others.
 
 ### Beyond "Personal" Practice
 

@@ -20,7 +20,7 @@ In its traditional formulation, Right Livelihood involved avoiding occupations t
 
 1. Trading in weapons and instruments of killing
 2. Trading in living beings
-3. Trading in meat production and butchery
+3. Trading in meat
 4. Trading in poisons
 5. Trading in intoxicants
 

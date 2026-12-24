@@ -5,7 +5,7 @@
 
 Today we explore a vital application of Right Speech: speaking truth to power in the face of injustice. While Right Speech encompasses truthfulness, harmony, gentleness, and meaning, it does not mean remaining silent when confronted with suffering caused by systems of oppression or abuse of power.
 
-As Thich Nhat Hanh, the father of Engaged Buddhism, wrote:
+As Thich Nhat Hanh, who gave Engaged Buddhism its name, wrote:
 
 >"Have the courage to speak out about situations of injustice, even when doing so may threaten your own safety."[^1]
 
@@ -19,7 +19,7 @@ The principles of Engaged Buddhism invite us to:
 - Take action to address these causes with compassion
 - Speak with both courage and care
 
-Thich Nhat Hanh embodied these principles during the Vietnam War, when he led a nonviolent peace movement and spoke out against the violence despite facing exile from his homeland. His approach demonstrates that Right Speech can be both fiercely truthful and deeply compassionate.
+Thich Nhat Hanh embodied these principles during the Vietnam War, when he helped lead a nonviolent peace movement and spoke out against the violence. It cost him 39 years of exile from his homeland.[^2] His approach demonstrates that Right Speech can be both fiercely truthful and deeply compassionate.
 
 ### The Middle Way in Activism
 
@@ -69,13 +69,13 @@ The traditional aspects of Right Speech provide a framework for speaking truth t
 
 In the Mahayana Buddhist tradition, which informs much of Engaged Buddhism, the Bodhisattva vows to liberate all beings from suffering. This commitment sometimes requires the courage to speak uncomfortable truths with what's called "fierce compassion."
 
-As we saw in the Abhaya Sutta, the Buddha would say things people didn't want to hear when they were true, helpful, and well timed.[^2] Strong words like these come from compassion, not from hatred or self-aggrandizement.
+As we saw in the Abhaya Sutta, the Buddha would say things people didn't want to hear when they were true, helpful, and well timed.[^3] Strong words like these come from compassion, not from hatred or self-aggrandizement.
 
 Anger at injustice is often what moves us to speak. But if anger is all that people hear, they can miss the truth we're trying to tell them. Speaking truth to power means saying it in a way that can be heard.
 
 ### The Power of Collective Speech
 
-While individual speech can be powerful, collective speech often has greater impact on systems of power. The Buddha himself created a democratic sangha (community) where important matters were decided through group discussion and consensus.
+While individual speech can be powerful, collective speech often has greater impact on systems of power. The Buddha himself created a democratic sangha (community) where important matters were decided in meetings, by unanimous agreement or by majority vote.[^4]
 
 In the spirit of this tradition, Right Speech in activism often involves:
 - Creating spaces where marginalized voices can be heard
@@ -119,4 +119,8 @@ Then, take one small action—perhaps sharing information, signing a petition, o
 
 [^1]: Thich Nhat Hanh, *Interbeing: Fourteen Guidelines for Engaged Buddhism* (Parallax Press, 1993), ninth precept: [https://www.lionsroar.com/the-fourteen-precepts-of-engaged-buddhism](https://www.lionsroar.com/the-fourteen-precepts-of-engaged-buddhism).
 
-[^2]: Abhaya Sutta (Majjhima Nikaya 58): [https://accesstoinsight.org/tipitaka/mn/mn.058.than.html](https://accesstoinsight.org/tipitaka/mn/mn.058.than.html).
+[^2]: "Thich Nhat Hanh: Extended Biography," Plum Village: [https://plumvillage.org/about/thich-nhat-hanh/thich-nhat-hanh-full-biography/](https://plumvillage.org/about/thich-nhat-hanh/thich-nhat-hanh-full-biography/).
+
+[^3]: Abhaya Sutta (Majjhima Nikaya 58): [https://accesstoinsight.org/tipitaka/mn/mn.058.than.html](https://accesstoinsight.org/tipitaka/mn/mn.058.than.html).
+
+[^4]: "Buddhism: Democratic from the Start," *Tricycle*: [https://tricycle.org/magazine/buddhism-democratic-from-the-start/](https://tricycle.org/magazine/buddhism-democratic-from-the-start/).

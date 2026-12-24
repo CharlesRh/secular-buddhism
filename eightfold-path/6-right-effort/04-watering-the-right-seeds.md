@@ -51,9 +51,9 @@ We can water seeds of positive qualities through conscious reflection. To nurtur
 When positive states naturally arise during the day—perhaps a spontaneous moment of joy or compassion—take time to notice and appreciate them. As Thich Nhat Hanh teaches, this recognition helps water these seeds so they grow stronger and sprout more easily in the future.
 
 **Formal Meditation**
-The Buddha taught specific meditations for cultivating positive qualities. The most well-known is metta bhavana (loving-kindness meditation), where we systematically direct goodwill toward ourselves, benefactors, friends, neutral people, difficult people, and all beings. Similar practices exist for other positive qualities.
+The Buddha taught specific meditations for cultivating positive qualities. The most well-known is metta bhavana (loving-kindness meditation), where we direct goodwill toward all beings. The step-by-step version many people learn today moves from ourselves to benefactors, friends, neutral people, and difficult people. It was set down by the commentator Buddhaghosa about nine hundred years after the Buddha.[^1] Similar practices exist for other positive qualities.
 
-Sharon Salzberg recommends repeating the following phrase during meditation, focusing on yourself, friends and family, and others, for the benefit of all beings.[^1]
+Sharon Salzberg recommends repeating the following phrase during meditation, focusing on yourself, friends and family, and others, for the benefit of all beings.[^2]
 
 > May you be safe.\
 > May you be happy.\
@@ -94,4 +94,6 @@ Notice what helps this positive seed grow stronger and what tends to diminish it
 
 Remember that watering positive seeds isn't about forcing yourself to feel something you don't. Rather, it's about creating conditions where beneficial qualities can naturally emerge and grow stronger. With regular practice, these seeds receive enough nourishment to become sturdy plants that bear fruit in your daily life.
 
-[^1]: "A Guided Loving-Kindness Meditation with Sharon Salzberg," *Mindful*: [https://www.mindful.org/a-guided-loving-kindness-meditation-with-sharon-salzberg/](https://www.mindful.org/a-guided-loving-kindness-meditation-with-sharon-salzberg/).
+[^1]: Buddhaghosa, *Visuddhimagga* (*The Path of Purification*), fifth century, chapter IX: [https://www.wisdomlib.org/buddhism/book/visuddhimagga-the-pah-of-purification/d/doc1085079.html](https://www.wisdomlib.org/buddhism/book/visuddhimagga-the-pah-of-purification/d/doc1085079.html).
+
+[^2]: "A Guided Loving-Kindness Meditation with Sharon Salzberg," *Mindful*: [https://www.mindful.org/a-guided-loving-kindness-meditation-with-sharon-salzberg/](https://www.mindful.org/a-guided-loving-kindness-meditation-with-sharon-salzberg/).

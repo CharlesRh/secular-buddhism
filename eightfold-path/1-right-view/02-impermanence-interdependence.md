@@ -21,7 +21,7 @@ Yet despite this obvious truth, we often live as though things were permanent. W
 
 In a [conversation](https://dynamic.wakingup.com/pack/PKC4680?source=content%20share&share_id=BF183365&code=SC04C8A7A) with Dan Harris and Sam Harris regarding The Eightfold Path, Joseph Goldstein offers a particularly vivid way to understand impermanence through an unusual English phrase: "things always becoming otherwise." This captures the active, continuous nature of change that the word "impermanence" sometimes misses—recognizing that in every moment, everything is actively becoming something different.
 
-This insight reflects ancient wisdom found across traditions. Persian Sufi poets in the 12th century captured this same truth in the phrase "this too shall pass,"[^1] telling the story of a king who sought a ring inscription that would make him happy when sad and humble when proud. The simple phrase reminded him that all states—whether joyful or painful—are temporary, flow like water through our hands. What these teachings point to isn't just philosophical abstraction but a practical understanding of how life unfolds moment by moment. You can't step into the same river twice.
+This insight reflects ancient wisdom found across traditions. Persian Sufi poets in the 12th century captured this same truth in the phrase "this too shall pass,"[^1] telling the story of a king who sought a ring inscription that would make him happy when sad and humble when proud. The simple phrase reminded him that all states—whether joyful or painful—are temporary, flow like water through our hands. What these teachings point to isn't just philosophical abstraction but a practical understanding of how life unfolds moment by moment. A saying credited to the Greek philosopher Heraclitus makes the same point: you can't step into the same river twice.[^2]
 
 Building on this understanding of constant change, Goldstein connects impermanence to a more practical understanding of suffering. Rather than translating dukkha simply as "suffering," he offers: "the inevitability of unwanted experiences." We suffer not because painful things happen, but because we resist the constant "otherwise-ness" of experience.
 
@@ -40,7 +40,7 @@ Impermanence can initially seem like a source of anxiety. If everything is chang
 
 ### Interdependence
 
-The second aspect of Right View we explore today is interdependence—the understanding that nothing exists in isolation. Everything arises in dependence upon multiple causes and conditions. The Buddha expressed this as "dependent origination" (*paticca-samuppada*).[^2]
+The second aspect of Right View we explore today is interdependence—the understanding that nothing exists in isolation. Everything arises in dependence upon multiple causes and conditions. The Buddha expressed this as "dependent origination" (*paticca-samuppada*).[^3]
 
 Consider a simple cup of tea:
 - It exists because of the tea plant, water, and heat
@@ -62,7 +62,7 @@ This cartoon captures a profound philosophical difference that relates directly 
 
 ![Socrates and Buddha cartoon](../images/no-thyself.jpg)
 
-While Socrates's famous dictum "Know thyself" suggests there is a fixed, essential self to discover, the Buddha's teaching points to *anatta* (non-self) - the third mark of existence. This isn't nihilism but an invitation to investigate what we call "self" and discover that it lacks independent, permanent existence.
+The Greek maxim "Know thyself," which Socrates often discussed, was carved at the temple of Apollo at Delphi.[^4] It can sound as if there is a fixed, essential self to discover. The Buddha's teaching points instead to *anatta* (non-self) - the third mark of existence. This isn't nihilism but an invitation to investigate what we call "self" and discover that it lacks independent, permanent existence.
 
 When we look closely at what we consider to be "me" or "mine," we find only changing processes (physical sensations, emotions, perceptions, mental formations, and consciousness) none of which remain stable or independent. What we call "self" is more like a river than a rock, a flowing process rather than a fixed entity.
 
@@ -98,4 +98,8 @@ Throughout today, notice moments of change—subtle shifts in your body, emotion
 
 [^1]: The phrase and the ring story are traced to the poets Sanai and Attar of Nishapur in "This too shall pass," Wikipedia: [https://en.wikipedia.org/wiki/This_too_shall_pass](https://en.wikipedia.org/wiki/This_too_shall_pass).
 
-[^2]: Paticca-samuppada-vibhanga Sutta (Samyutta Nikaya 12.2): [https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).
+[^2]: Plato reports the saying in his *Cratylus*. The surviving line closest to Heraclitus's own words says that other and still other waters flow over those who step into the same rivers. Stanford Encyclopedia of Philosophy, "Heraclitus": [https://plato.stanford.edu/entries/heraclitus/](https://plato.stanford.edu/entries/heraclitus/).
+
+[^3]: Paticca-samuppada-vibhanga Sutta (Samyutta Nikaya 12.2): [https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).
+
+[^4]: "Know thyself," Wikipedia: [https://en.wikipedia.org/wiki/Know_thyself](https://en.wikipedia.org/wiki/Know_thyself).

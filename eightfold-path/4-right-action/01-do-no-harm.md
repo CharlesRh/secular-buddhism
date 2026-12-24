@@ -107,7 +107,7 @@ While ethical guidelines might initially seem constraining, the Buddha taught th
 - We develop inner peace that comes from alignment with our values
 - We create conditions for deeper meditation and insight
 
-As one practitioner described it: "Following ethical principles isn't about imposing limitations, but about removing the obstacles to genuine happiness."
+Following ethical principles isn't about imposing limitations, but about removing the obstacles to genuine happiness.
 
 ### Bringing Awareness to Action
 

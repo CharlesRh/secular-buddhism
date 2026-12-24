@@ -15,7 +15,7 @@ The Buddha's ethical teachings translate remarkably well to professional setting
 
 • **Truthfulness** (*sacca*) becomes especially important in professional communications, where pressures to exaggerate or conceal can be strong—honest representation of products, transparency about problems, and accurate reporting.
 
-• **Non-stealing** (*adinnadana*) extends beyond obvious theft to fair compensation, proper attribution of ideas, and appropriate use of company resources.
+• **Non-stealing** (*adinnādānā veramaṇī*) extends beyond obvious theft to fair compensation, proper attribution of ideas, and appropriate use of company resources.
 
 • **Responsible speech** means communicating constructively rather than divisively—avoiding gossip, speaking thoughtfully in meetings, and giving feedback that is both honest and kind.
 

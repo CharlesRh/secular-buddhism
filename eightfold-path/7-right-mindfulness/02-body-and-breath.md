@@ -3,7 +3,7 @@
 
 ### The Body as Your Anchor
 
-Today we explore the first of the traditional Four Foundations of Mindfulness: awareness of the body (*kāyagatāsati*). The body serves as a perfect anchor for present-moment awareness because it exists only in the here and now—your body is never in the past or future, only in this present moment.
+Today we explore the first of the traditional Four Foundations of Mindfulness: awareness of the body (*kāyānupassanā*). The body serves as a perfect anchor for present-moment awareness because it exists only in the here and now—your body is never in the past or future, only in this present moment.
 
 Unlike thoughts, which can spiral into endless stories about past and future, or emotions, which can feel overwhelming when they're intense, the body provides a stable, accessible foundation for mindfulness practice. Your breath, physical sensations, and bodily awareness are always available as doorways back to the present moment.
 
@@ -11,7 +11,7 @@ The Buddha placed body awareness at the beginning of mindfulness training becaus
 
 ### Breath as the Primary Foundation
 
-Among all bodily experiences, the breath holds special significance in Buddhist practice. Mindfulness of breathing (*ānāpānasati*) was the Buddha's own primary meditation practice and the one he most frequently taught to others.
+Among all bodily experiences, the breath holds special significance in Buddhist practice. Mindfulness of breathing (*ānāpānasati*) was a practice the Buddha returned to often, both before his awakening and after it.[^1]
 
 The breath is ideal for developing mindfulness for several reasons. It's always present and available—as long as you're alive, you're breathing. It's neither exciting enough to create attachment nor unpleasant enough to cause aversion, making it a neutral object that doesn't trigger strong emotional reactions. The breath naturally calms both body and mind when observed with gentle attention. Most importantly, it connects you directly to the present moment—each breath happens only now.
 
@@ -66,3 +66,5 @@ After working with the breath, spend a few minutes doing a simple body scan. Sta
 **Throughout the day**: Choose two or three routine activities and commit to doing them with full body awareness. This might be walking from your car to a building, eating a meal, or taking a shower. Notice the difference between these mindful moments and times when you're operating on autopilot.
 
 Remember that developing body awareness is like learning any new skill—it takes time and practice. Be patient with yourself as you build this foundation, knowing that each moment of returning to bodily presence strengthens your capacity for mindfulness in all areas of life.
+
+[^1]: Before his awakening: Dipa Sutta (Samyutta Nikaya 54.8), [https://accesstoinsight.org/tipitaka/sn/sn54/sn54.008.than.html](https://accesstoinsight.org/tipitaka/sn/sn54/sn54.008.than.html). After it: Icchanangala Sutta (Samyutta Nikaya 54.11), [https://dhammatalks.org/suttas/SN/SN54_11.html](https://dhammatalks.org/suttas/SN/SN54_11.html).
