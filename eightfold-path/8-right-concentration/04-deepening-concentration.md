@@ -72,7 +72,7 @@ The practice develops through repetition and sincerity rather than through parti
 
 ### Positive Mind States and Concentration
 
-Lovingkindness practice naturally cultivates what the Buddha called "positive mind states"—joy, tranquility, equanimity, and compassion. These states both support and arise from concentration, creating a beneficial cycle.
+Lovingkindness practice naturally cultivates wholesome states such as joy, tranquility, equanimity, and compassion. These states both support and arise from concentration, creating a beneficial cycle. The Buddha taught that this happens on its own: joy leads to calm, and calm leads to concentration, with "no need for an act of will."[^1]
 
 - **Joy** (*pīti*) might arise as appreciation for the practice itself or delight in extending care to others. 
 - **Tranquility** (*passaddhi*) often emerges as the mind settles into sustained goodwill. 
@@ -102,3 +102,5 @@ Today, experiment with lovingkindness meditation as an alternative concentration
 **Reflection**: Which approach felt more sustainable for developing sustained attention? Did you notice any resistance or particular ease with either practice? Remember that both are valid paths to the same goal: unified, stable awareness that supports wisdom and compassion.
 
 Both breath meditation and lovingkindness practice lead to the same destination—a mind that is calm, clear, and capable of sustained attention. The path you choose matters less than walking it with patience, consistency, and trust in the process.
+
+[^1]: Cetana Sutta (Anguttara Nikaya 11.2), translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/an/an11/an11.002.than.html](https://accesstoinsight.org/tipitaka/an/an11/an11.002.than.html).
