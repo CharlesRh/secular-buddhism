@@ -5,9 +5,9 @@
 
 Today we explore a vital application of Right Speech: speaking truth to power in the face of injustice. While Right Speech encompasses truthfulness, harmony, gentleness, and meaning, it does not mean remaining silent when confronted with suffering caused by systems of oppression or abuse of power.
 
-As Thich Nhat Hanh, the father of Engaged Buddhism, reminds us:
+As Thich Nhat Hanh, the father of Engaged Buddhism, wrote:
 
->"Speaking truth is not only a matter of personal integrity but also a gift to the community. When we speak out about injustice with compassion and clarity, we help awaken others to reality."
+>"Have the courage to speak out about situations of injustice, even when doing so may threaten your own safety."[^1]
 
 ### Engaged Buddhism and Right Speech
 
@@ -118,3 +118,5 @@ Take a moment to consider:
 Identify one issue of injustice that matters to you. Practice articulating your position on this issue, either in writing or with a trusted friend, while consciously applying the principles of Right Speech. Notice where you tend to fall into either silent complicity or reactive aggression, and experiment with finding the Middle Way in your expression.
 
 Then, take one small action—perhaps sharing information, signing a petition, or having a difficult conversation—that represents speaking truth to power with both courage and compassion.
+
+[^1]: Thich Nhat Hanh, *Interbeing: Fourteen Guidelines for Engaged Buddhism* (Parallax Press, 1993), ninth precept: [https://www.lionsroar.com/the-fourteen-precepts-of-engaged-buddhism](https://www.lionsroar.com/the-fourteen-precepts-of-engaged-buddhism).
