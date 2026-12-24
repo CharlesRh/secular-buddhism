@@ -57,7 +57,7 @@ These practices help create digital spaces characterized by understanding rather
 
 Many social media platforms are designed to maximize engagement through provoking strong emotions, particularly outrage and indignation. While righteous anger has its place, constant outrage undermines both personal well-being and effective action. 
 
-Social psychologist Jonathan Haidt describes this dynamic powerfully in his research on social media's effects: "Social media has given a megaphone to anyone who can express moral outrage. The algorithms that determine what we see reward the expression of anger and outrage because these emotions generate the most engagement. The result is that the angriest, most polarizing voices dominate our collective attention."[^2] His work shows how these platforms can transform mild disagreements into apparent moral chasms, creating an environment where nuance is lost and the most extreme voices gain prominence.
+Social psychologist Jonathan Haidt describes this dynamic in an article on social media's effects: "Later research showed that posts that trigger emotions––especially anger at out-groups––are the most likely to be shared."[^2] He argues that these platforms give more power to trolls and provocateurs and more influence to the political extremes, while the moderate majority loses its voice.
 
 A more balanced approach includes noticing emotional reactions without immediately amplifying or acting on them. It seeks understanding before judgment and focuses on issues rather than demonizing individuals or groups. This perspective chooses constructive engagement over performative virtue signaling, and it balances awareness of problems with recognition of positive developments.
 
