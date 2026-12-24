@@ -10,7 +10,7 @@ But this course doesn't need to be completed in eight weeks. If a particular les
 
 The course is organized into eight main sections, following the traditional elements of the path:
 
-1. **Right View** - Seek to understand the nature of reality, impermanence, and the impact of your actions. Recognize how suffering arises from craving and attachment. Engage in study, reflection, and open-mindedness.  
+1. **Right View** - Seeing life as it is. Everything changes, everything depends on other things, and actions have consequences. Suffering comes from wanting life to be different than it is.
 
 - [Four Noble Truths](eightfold-path/1-right-view/01-four-noble-truths.md)
 - [Impermanence and Interdependence](eightfold-path/1-right-view/02-impermanence-interdependence.md)
@@ -20,7 +20,7 @@ The course is organized into eight main sections, following the traditional elem
 - [The Five Hindrances](eightfold-path/1-right-view/06-five-hindrances.md)
 - [Integration and Daily Life](eightfold-path/1-right-view/07-integration-and-daily-life.md)
 
-2. **Right Intention** - Set positive intentions daily. Focus on kindness, generosity, and compassion. Practice letting go of ill-will and harmful thoughts. Before reacting, pause to align your actions with these values.
+2. **Right Intention** - The motivation behind words and actions: to let go of craving, to wish everyone well, including oneself, and to cause no harm.
 - [The Heart of Motivation](eightfold-path/2-right-intention/01-heart-of-motivation.md)
 - [Renunciation](eightfold-path/2-right-intention/02-renunciation.md)
 - [Goodwill](eightfold-path/2-right-intention/03-goodwill.md)
@@ -29,7 +29,7 @@ The course is organized into eight main sections, following the traditional elem
 - [Relationships](eightfold-path/2-right-intention/06-relationships.md)
 - [Integration and Moving Forward](eightfold-path/2-right-intention/07-intention-integration.md)
 
-3. **Right Speech** - Use speech constructively. Speak truthfully, avoid gossip, and communicate in ways that foster peacefulness and understanding. Listen deeply before responding.
+3. **Right Speech** - Saying what is true, kind, and useful, at the right time. It rules out lies, cruelty, pointless chatter, and talk that turns people against each other.
 - [The Foundation of Ethical Communication](eightfold-path/3-right-speech/01-foundation-of-right-speech.md)
 - [Truthfulness](eightfold-path/3-right-speech/02-truthfulness.md)
 - [Harmonious Speech](eightfold-path/3-right-speech/03-harmonious-speech.md)
@@ -38,7 +38,7 @@ The course is organized into eight main sections, following the traditional elem
 - [Difficult Conversations](eightfold-path/3-right-speech/06-difficult-conversations.md)
 - [Integration and Moving Forward](eightfold-path/3-right-speech/07-speech-integration.md)
 
-4. **Right Action** - Act ethically and responsibly by making choices that do not harm other beings, engaging in social justice, and practicing environmental stewardship.  
+4. **Right Action** - Doing no harm, and doing some good. It rules out killing, taking what isn't given, and sensual behavior that causes suffering. It includes helping people and caring for the planet.
 - [Do No Harm](eightfold-path/4-right-action/01-do-no-harm.md)
 - [Environmental Ethics](eightfold-path/4-right-action/02-environmental-ethics.md)
 - [Social Justice and Collective Harm](eightfold-path/4-right-action/03-social-justice.md)
@@ -47,7 +47,7 @@ The course is organized into eight main sections, following the traditional elem
 - [Digital Ethics and Mindful Technology Use](eightfold-path/4-right-action/06-digital-ethics.md)
 - [Integration and Moving Forward](eightfold-path/4-right-action/07-action-integration.md)
 
-5. **Right Livelihood** - Choose work that contributes positively to your well-being and that of others. Approach work mindfully and with integrity. Avoid jobs that cause harm or exploit others.
+5. **Right Livelihood** - Earning a living without harming others. It covers both work and spending, because both affect other people.
 - [The Foundation of Economic Ethics](eightfold-path/5-right-livelihood/01-economic-ethics.md)
 - [Harmful and Beneficial Livelihoods](eightfold-path/5-right-livelihood/02-livelihoods.md)
 - [Purpose and Meaning in Work](eightfold-path/5-right-livelihood/03-purpose-and-meaning.md)
@@ -56,7 +56,7 @@ The course is organized into eight main sections, following the traditional elem
 - [Work-Life Balance and Sustainable Engagement](eightfold-path/5-right-livelihood/06-work-life-balance.md)
 - [Integration and Moving Forward](eightfold-path/5-right-livelihood/07-integration-and-moving-forward.md)
 
-6. **Right Effort** - Cultivate positive states of mind and work to reduce negative thoughts and actions. Balance energy between excessive striving and complacency. Engage in regular self-reflection and mental discipline.  
+6. **Right Effort** - Encouraging helpful states of mind, such as kindness and patience, and letting harmful ones, such as anger and craving, fade. The effort is steady, without forcing.
 - [The Four Applications of Right Effort](eightfold-path/6-right-effort/01-four-applications.md)
 - [Energy Management](eightfold-path/6-right-effort/02-energy-management.md)
 - [Working with Difficult Emotions](eightfold-path/6-right-effort/03-difficult-emotions.md)
@@ -65,7 +65,7 @@ The course is organized into eight main sections, following the traditional elem
 - [Avoiding Spiritual Perfectionism](eightfold-path/6-right-effort/06-avoiding-spiritual-perfectionism.md)
 - [Integration and Moving Forward](eightfold-path/6-right-effort/07-right-effort-integration.md)
 
-7. **Right Mindfulness** - Practice mindfulness in daily activities: eating, walking, working. Be fully present and aware, observing your thoughts and emotions without judgment.  
+7. **Right Mindfulness** - Knowing what is happening right now, without judging it. This includes the body, whether something feels pleasant or unpleasant, moods, and thoughts.
 - [The Foundation of Present-Moment Awareness](eightfold-path/7-right-mindfulness/01-the-foundation.md)
 - [Body and Breath Awareness](eightfold-path/7-right-mindfulness/02-body-and-breath.md)
 - [Working with the Five Hindrances in Practice](eightfold-path/7-right-mindfulness/03-five-hindrances.md)
@@ -74,7 +74,7 @@ The course is organized into eight main sections, following the traditional elem
 - [Mindfulness in Daily Life](eightfold-path/7-right-mindfulness/06-daily-life.md)
 - [Integration and Moving Forward](eightfold-path/7-right-mindfulness/07-right-mindfulness-integration.md)
 
-8. **Right Concentration** - Develop sustained, focused attention through meditation. Practice directing and maintaining awareness with clarity, stability, and tranquility.
+8. **Right Concentration** - Keeping the mind steady on one thing, such as the breath. A steady mind is calm and sees more clearly.
 - [The Foundation of Right Concentration](eightfold-path/8-right-concentration/01-foundation.md)
 - [Working with the Breath](eightfold-path/8-right-concentration/02-breath.md)
 - [Handling Distractions and Obstacles](eightfold-path/8-right-concentration/03-handling-distractions.md)

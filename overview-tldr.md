@@ -20,40 +20,32 @@ Everything changes, so anything you hold on to as who you are, or as yours to ke
 ### Wisdom
 
 **Right View** ([Week 1](eightfold-path/1-right-view/01-four-noble-truths.md))  
-See that everything changes, that everything depends on other things, and that actions have consequences.  
-*Try:* When you're upset, ask, "What am I clinging to?"
+Seeing life as it is. Everything changes, everything depends on other things, and actions have consequences. Suffering comes from wanting life to be different than it is.
 
 **Right Intention** ([Week 2](eightfold-path/2-right-intention/01-heart-of-motivation.md))  
-Choose letting go, goodwill, and harmlessness.  
-*Try:* Set one intention each morning.
+The motivation behind words and actions: to let go of craving, to wish everyone well, including oneself, and to cause no harm.
 
 ### Ethics
 
 **Right Speech** ([Week 3](eightfold-path/3-right-speech/01-foundation-of-right-speech.md))  
-Say what is true, kind, and useful, at the right time.  
-*Try:* Pause before you speak.
+Saying what is true, kind, and useful, at the right time. It rules out lies, cruelty, pointless chatter, and talk that turns people against each other.
 
 **Right Action** ([Week 4](eightfold-path/4-right-action/01-do-no-harm.md))  
-Do no harm, and do some good.  
-*Try:* Do one kind thing today.
+Doing no harm, and doing some good. It rules out killing, taking what isn't given, and sensual behavior that causes suffering. It includes helping people and caring for the planet.
 
 **Right Livelihood** ([Week 5](eightfold-path/5-right-livelihood/01-economic-ethics.md))  
-Earn and spend in ways that don't harm others.  
-*Try:* Give one work task your full attention.
+Earning a living without harming others. It covers both work and spending, because both affect other people.
 
 ### Mental Training
 
 **Right Effort** ([Week 6](eightfold-path/6-right-effort/01-four-applications.md))  
-Encourage helpful states of mind and let harmful ones fade. Don't force it, and don't give up.  
-*Try:* Name one good thing from your day, and stay with it for a moment.
+Encouraging helpful states of mind, such as kindness and patience, and letting harmful ones, such as anger and craving, fade. The effort is steady, without forcing.
 
 **Right Mindfulness** ([Week 7](eightfold-path/7-right-mindfulness/01-the-foundation.md))  
-Notice your body, feelings, and thoughts as they are right now.  
-*Try:* Take three slow breaths before a meal.
+Knowing what is happening right now, without judging it. This includes the body, whether something feels pleasant or unpleasant, moods, and thoughts.
 
 **Right Concentration** ([Week 8](eightfold-path/8-right-concentration/01-foundation.md))  
-Let the mind settle on one thing.  
-*Try:* Sit for five minutes and follow your breath.
+Keeping the mind steady on one thing, such as the breath. A steady mind is calm and sees more clearly.
 
 ## When Things Are Hard
 
