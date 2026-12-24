@@ -19,9 +19,9 @@ When approached mindfully, community service becomes not just something we do bu
 
 **Overcoming Separation**: Genuine service dissolves the illusion of separation between "helper" and "helped." We recognize our shared humanity and the ways we receive even as we give.
 
-The Thai forest monk Ajahn Chah described this integration: 
+Service isn't always easy, but the difficulties are part of the practice. As the Thai forest monk Ajahn Chah put it:
 
->"If you want to practice dharma, practice as if everything is supporting your journey—because it is."
+>"Everything is a hassle, everything is presenting obstacles—and everything is teaching you."[^2]
 
 ### The Near and Far Enemies of Service
 
@@ -85,7 +85,7 @@ This balanced approach helps us engage in sustainable ways that honor both the u
 
 The path of community engagement often begins with this simple principle: 
 
->**"Do what you can, with what you've got, where you are."**[^2] 
+>**"Do what you can, with what you've got, where you are."**[^3] 
 
 This wisdom, which Theodore Roosevelt credited to Squire Bill Widener, captures the essence of the Middle Way in service. Rather than being paralyzed by the gap between our ideals and our capacity, this approach invites us to begin with what's actually possible in our current circumstances. It acknowledges limitations without using them as excuses for inaction. When we embrace this mindset, service becomes neither an overwhelming burden nor a token gesture, but a sustainable practice that grows naturally from our present reality. The most effective change-makers throughout history haven't waited for perfect conditions or unlimited resources—they've started where they were, using whatever tools were at hand, taking one meaningful step after another.
 
@@ -143,4 +143,6 @@ Remember that like all aspects of the path, community engagement is a practice�
 
 [^1]: The 14th Dalai Lama, "Thank You from His Holiness the Dalai Lama," July 9, 2017: [https://www.dalailama.com/news/2017/thank-you-from-his-holiness-the-dalai-lama](https://www.dalailama.com/news/2017/thank-you-from-his-holiness-the-dalai-lama).
 
-[^2]: Theodore Roosevelt, *An Autobiography* (1913), chapter 9. Quote Investigator traces the history of the saying: [https://quoteinvestigator.com/2022/12/17/what-you-can/](https://quoteinvestigator.com/2022/12/17/what-you-can/).
+[^2]: Ajahn Chah, "About Being Careful," in *Everything Is Teaching Us*, translated by Paul Breiter: [https://files.tisarana.ca/wordpress_static/books/chah_everything_is_teaching_us.pdf](https://files.tisarana.ca/wordpress_static/books/chah_everything_is_teaching_us.pdf).
+
+[^3]: Theodore Roosevelt, *An Autobiography* (1913), chapter 9. Quote Investigator traces the history of the saying: [https://quoteinvestigator.com/2022/12/17/what-you-can/](https://quoteinvestigator.com/2022/12/17/what-you-can/).
