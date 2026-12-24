@@ -96,13 +96,17 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 
 ## Core Principles to Remember
 
+If you remember one thing, make it this:
+
+> *"Nothing whatsoever is to be clung to as I or mine."* — Joseph Goldstein, quoting "one famous teaching of the Buddha"[^2]
+
 - **Progress, not perfection**: Small, consistent steps create lasting change. Every moment offers a fresh start.
 - **Middle Way**: Avoid extremes of indulgence or harsh self-denial. Find the sustainable path.
 - **Interconnection**: Your wellbeing is inseparable from others' wellbeing. We rise together.
 - **Present moment**: The only place practice happens is here and now. Always return to this breath.
 - **Non-self**: You are not your thoughts, emotions, or circumstances. They come and go, and so does your awareness of them.
 
-> *"The curious paradox is that when I accept myself just as I am, then I can change."* — Carl Rogers (aligned with Buddhist thought)[^2]
+> *"The curious paradox is that when I accept myself just as I am, then I can change."* — Carl Rogers (aligned with Buddhist thought)[^3]
 
 ## Getting Started Today
 
@@ -112,7 +116,7 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 4. **Find a community** or friend to practice with, even virtually
 5. **Read one page** from a dharma book or this guide daily
 
-> *"A journey of a thousand miles begins with a single step."* — Lao Tzu[^3]
+> *"A journey of a thousand miles begins with a single step."* — Lao Tzu[^4]
 
 ## The Ultimate Promise
 
@@ -120,12 +124,14 @@ This path doesn't promise a life without pain, but it offers something better: a
 
 *"The path isn't about becoming someone else—it's about being more fully who you already are, with greater wisdom and kindness."*
 
-> *"All conditioned things are impermanent. Strive on with diligence."* — The Buddha's final words[^4]
+> *"All conditioned things are impermanent. Strive on with diligence."* — The Buddha's final words[^5]
 
 [^1]: The earliest use found in print is by a 12-step sponsor quoted in James G. Jensen's *Step Two: A Promise of Hope* (Hazelden, 1980). See Barry Popik's research on the saying: [https://barrypopik.com/blog/pain_is_inevitable](https://barrypopik.com/blog/pain_is_inevitable).
 
-[^2]: Carl R. Rogers, *On Becoming a Person* (1961).
+[^2]: "Interview with Joseph Goldstein: One Dharma, The Emerging Western Buddhism," *Inquiring Mind* 18, no. 2 (Spring 2002): [https://inquiringmind.com/article/1802_37_goldstein_one-dharma/](https://inquiringmind.com/article/1802_37_goldstein_one-dharma/). A shorter version, "All things are unworthy of attachment," is in Samyutta Nikaya 35.80, translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/sn/sn35/sn35.080.than.html](https://accesstoinsight.org/tipitaka/sn/sn35/sn35.080.than.html).
 
-[^3]: *Tao Te Ching*, chapter 64. The Chinese says, more literally, that the journey starts beneath one's feet: [https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step](https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step).
+[^3]: Carl R. Rogers, *On Becoming a Person* (1961).
 
-[^4]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+[^4]: *Tao Te Ching*, chapter 64. The Chinese says, more literally, that the journey starts beneath one's feet: [https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step](https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step).
+
+[^5]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
