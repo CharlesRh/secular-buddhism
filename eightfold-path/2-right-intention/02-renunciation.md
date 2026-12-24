@@ -5,9 +5,9 @@
 
 Yesterday we introduced the three aspects of Right Intention: renunciation, goodwill, and harmlessness. Today we'll explore the first of these—renunciation (*nekkhamma*)—in more depth.
 
-The word "renunciation" can sound austere or negative, especially in our consumer culture that emphasizes acquiring and experiencing more. But in Buddhist practice, renunciation isn't about deprivation. It's about freedom. The Buddha described renunciation as leading not to loss but to happiness:
+The word "renunciation" can sound austere or negative, especially in our consumer culture that emphasizes acquiring and experiencing more. But in Buddhist practice, renunciation isn't about deprivation. It's about freedom. The Buddha described renunciation as leading not to loss but to happiness. In the Dhammapada, he says that a wise person will give up a smaller happiness for the sake of a greater one.[^1]
 
->"Think of it as simplicity rather than renunciation. When the mind becomes simple, it becomes clear; when the mind becomes clear, it becomes free."
+It may help to think of renunciation as simplicity. When we hold on to less, the mind has more room to be clear and free.
 
 ### Beyond Traditional Understandings
 
@@ -45,9 +45,7 @@ Signs that you might be practicing aversion rather than renunciation:
 
 The positive expression of renunciation is contentment (*santutthi*)—the capacity to feel that what we have is enough. This doesn't mean never seeking improvement, but rather not basing our happiness on obtaining something we don't currently have.
 
-Contentment isn't passive resignation but an active appreciation of what is present. Research in positive psychology confirms what contemplative traditions have long known: practicing gratitude and appreciation significantly increases well-being. [^1]
-
-[^1]: For more on how gratitude practices improve well-being, see: "The Science of Gratitude" by the Greater Good Science Center at UC Berkeley: [https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain](https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain)
+Contentment isn't passive resignation but an active appreciation of what is present. Research in positive psychology confirms what contemplative traditions have long known: practicing gratitude and appreciation significantly increases well-being. [^2]
 
 ### Practical Applications of Renunciation
 
@@ -79,3 +77,7 @@ Take a moment to consider:
 ### Today's Practice
 
 Choose one small act of renunciation today—perhaps a social media fast, a meal without distractions, or an hour without your phone. Notice the impulses that arise and how it feels to create space around them rather than immediately responding. What do you discover in this space?
+
+[^1]: Dhammapada, verse 290: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.21.than.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.21.than.html).
+
+[^2]: For more on how gratitude practices improve well-being, see: "The Science of Gratitude" by the Greater Good Science Center at UC Berkeley: [https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain](https://greatergood.berkeley.edu/article/item/how_gratitude_changes_you_and_your_brain)
