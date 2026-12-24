@@ -69,7 +69,7 @@ The traditional aspects of Right Speech provide a framework for speaking truth t
 
 In the Mahayana Buddhist tradition, which informs much of Engaged Buddhism, the Bodhisattva vows to liberate all beings from suffering. This commitment sometimes requires the courage to speak uncomfortable truths with what's called "fierce compassion."
 
-As the Lotus Sutra suggests, a Bodhisattva must sometimes use "stern speech" when gentler methods fail to awaken others to suffering. However, this sternness always emerges from compassion, not from hatred or self-aggrandizement.
+As we saw in the Abhaya Sutta, the Buddha would say things people didn't want to hear when they were true, helpful, and well timed.[^2] Strong words like these come from compassion, not from hatred or self-aggrandizement.
 
 Thich Nhat Hanh expressed this balance beautifully:
 
@@ -120,3 +120,5 @@ Identify one issue of injustice that matters to you. Practice articulating your 
 Then, take one small action—perhaps sharing information, signing a petition, or having a difficult conversation—that represents speaking truth to power with both courage and compassion.
 
 [^1]: Thich Nhat Hanh, *Interbeing: Fourteen Guidelines for Engaged Buddhism* (Parallax Press, 1993), ninth precept: [https://www.lionsroar.com/the-fourteen-precepts-of-engaged-buddhism](https://www.lionsroar.com/the-fourteen-precepts-of-engaged-buddhism).
+
+[^2]: Abhaya Sutta (Majjhima Nikaya 58): [https://accesstoinsight.org/tipitaka/mn/mn.058.than.html](https://accesstoinsight.org/tipitaka/mn/mn.058.than.html).
