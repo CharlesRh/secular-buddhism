@@ -30,9 +30,9 @@ The habit of constantly narrating or commenting on experience rather than being 
 **Gossip Without Purpose**
 Discussing others' lives without any meaningful intention beyond entertainment or distraction.
 
-The Buddha noted that such speech depletes our energy and attention while adding nothing of value:
+The Buddha put it simply:
 
->"Just as if there were a great tree, with no heartwood, a mere coreless tree... it is the same with a person of wrong view, wrong resolve, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, and wrong concentration: If they are generous... it will lead to their long-term harm and suffering."
+>"Better than a thousand useless words is one useful word, hearing which one attains peace."[^2]
 
 ### The Power of Meaningful Speech
 
@@ -150,3 +150,5 @@ Throughout today, bring awareness to the purpose of your speech before speaking.
 Additionally, practice bringing quality attention to your listening. Rather than planning what you'll say next, fully receive what another is communicating. Notice how this affects the depth and meaning of your interactions.
 
 [^1]: Magga-vibhanga Sutta (Samyutta Nikaya 45.8): [https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html](https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html).
+
+[^2]: Dhammapada, verse 100, translated by Acharya Buddharakkhita: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.08.budd.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.08.budd.html).
