@@ -7,16 +7,18 @@ We've explored how our work affects others and the world. Today we turn inward t
 
 The Buddha recognized that livelihood isn't merely about survival but about how we participate in the world and express our values. In contemporary life, where many of us spend most of our waking hours working, finding meaning becomes especially important. Many philosophers and career counselors suggest that instead of just asking what we want from work, we might consider what unique contribution we're positioned to make.
 
-### Aligning Work with Values: The Ikigai Framework
+### Aligning Work with Values: Ikigai
 
-The Japanese concept of ikigai offers a valuable framework for thinking about purposeful work. Ikigai represents the intersection of four elements:
+What makes your life feel worth living? In Japanese, the answer is called your *ikigai*. For one person it might be a grandchild, and for another it might be a garden, a morning walk, or a weekly meal with friends. Work can be part of it, but often it isn't. When 2,000 Japanese men and women were surveyed in 2010, fewer than a third named work as their *ikigai*.[^1] If your job isn't your deepest source of meaning, that doesn't mean your life is missing something.
+
+In the West, *ikigai* has come to mean something narrower: work that brings together four elements. This version isn't part of the original Japanese idea,[^2] but it asks useful questions about work:
 
 - **What you love** (passion)
 - **What you're good at** (vocation)
 - **What the world needs** (mission)
 - **What you can be paid for** (profession)
 
-While perfect alignment of all four elements might be rare, this framework helps us identify where our current work stands and how we might move toward greater integration. The Buddha's teaching on Right Livelihood can be understood as seeking this integration—work that supports material needs while expressing our deepest values.
+These four elements can help us notice what our work already offers, what's missing, and what we might change. Right Livelihood asks for something similar: work that supports our material needs while expressing our deepest values.
 
 ### Finding Meaning in Imperfect Circumstances
 
@@ -90,7 +92,7 @@ From this perspective, material success becomes problematic only when pursued th
 ### Practical Reflection
 
 Take time to consider:
-- Which elements of ikigai (passion, skill, service, compensation) are strongest in your current work? Which need strengthening?
+- Which of the four elements (passion, skill, service, compensation) are strongest in your current work? Which need strengthening?
 - When do you experience the greatest sense of meaning in your work? What conditions contribute to these moments?
 - How might you bring greater mindfulness to routine aspects of your work?
 - What larger purpose gives your work significance beyond personal satisfaction?
@@ -102,3 +104,7 @@ Today, identify one routine task in your work (or daily activities) that typical
 Before beginning, set a clear intention for how you'll approach this task. As you work, when your mind wanders, gently return attention to your direct experience.
 
 Afterward, reflect: Did bringing mindfulness change your experience of this task? What did you notice that you typically miss? How might this approach affect your relationship with other aspects of work if practiced regularly?
+
+[^1]: "Is this Japanese concept the secret to a long, happy, meaningful life?" World Economic Forum, August 2017: [https://weforum.org/stories/2017/08/is-this-japanese-concept-the-secret-to-a-long-life](https://weforum.org/stories/2017/08/is-this-japanese-concept-the-secret-to-a-long-life).
+
+[^2]: Andrés Zuzunaga created the original diagram of purpose in 2011, and Marc Winn relabelled it "ikigai" in 2014. See "Ikigai Misunderstood and the Origin of the Ikigai Venn Diagram," Ikigai Tribe: [https://ikigaitribe.com/ikigai/ikigai-misunderstood/](https://ikigaitribe.com/ikigai/ikigai-misunderstood/).
