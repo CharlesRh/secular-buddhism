@@ -102,3 +102,7 @@ Each lesson includes:
 - [Eightfold Path Summary](overview-tldr.md) - A concise overview of the path
 - [The Eightfold Path on One Page](eightfold-path-one-page.pdf) - A one-page PDF to download and print
 - [Noting Practice Cheat Sheet](noting.md) - A handy guide for noting practice
+
+## About
+
+I made this course to help me understand the Eightfold Path. It came out of my own study, and I wrote it with the help of Claude, an AI assistant.
