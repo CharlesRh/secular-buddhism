@@ -126,7 +126,7 @@ main a{overflow-wrap:anywhere}
 @media(min-width:1000px){.end ol{display:none}}
 @media(max-width:700px){
   .bar{gap:10px}
-  .bar>a{font-size:clamp(.875rem,4vw,1.0625rem)}
+  .bar>a{font-size:clamp(.8125rem,3.7vw,1.0625rem);text-wrap:balance}
   .hero{gap:14px;padding-bottom:18px}
   .wheel{width:52px}
   .end>div{grid-template-columns:minmax(0,1fr)}
