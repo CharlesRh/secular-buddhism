@@ -13,7 +13,7 @@ The Buddha wasn't teaching mystical energy manipulation but practical psychology
 
 The Buddha described Right Effort through four specific applications (*sammā-padhāna*)[^1], each requiring a different type of engagement. Using the metaphor of seeds, we might say that some seeds in our minds lead to suffering when they sprout, while others lead to peace and wisdom. Right Effort involves learning to water the right seeds while letting the harmful ones wither.
 
-**1. Preventing unwholesome states from arising** (*saṃvarā-padhāna*)
+**1. Preventing unwholesome states from arising** (*saṃvara-padhāna*)
 This involves recognizing the conditions that water the seeds of harmful mental states and skillfully avoiding or changing those conditions before problems develop. It's like maintaining good mental health by creating conditions for beneficial states rather than waiting to address suffering after it arises.
 
 **2. Abandoning unwholesome states that have already arisen** (*pahāna-padhāna*)
@@ -37,7 +37,7 @@ Seeds that create well-being when cultivated include loving-kindness and goodwil
 
 ### The Balance of Effort
 
-One crucial aspect of Right Effort is finding the appropriate level of engagement—neither too much nor too little. The Buddha used the metaphor of tuning a stringed instrument: if the strings are too tight, they'll snap; if too loose, they won't produce music.[^2]
+One crucial aspect of Right Effort is finding the appropriate level of engagement—neither too much nor too little. The Buddha used the metaphor of tuning a stringed instrument: if the strings are too tight or too loose, it won't play in tune.[^2]
 
 Excessive effort manifests as forcing, straining, becoming rigid in practice, burning out from overexertion, or becoming frustrated when change doesn't happen quickly. This approach actually impedes progress by creating tension and resistance.
 

@@ -47,7 +47,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 **Regenerative Environmental Impact**: Work that helps heal rather than harm our relationship with the living world—ecological restoration, renewable energy, sustainable agriculture—addresses perhaps the most urgent collective need of our time. Such work recognizes that human well-being ultimately depends on healthy ecosystems.
 
-**Fostering Connection and Community**: Work that builds social fabric—community organizing, facilitation, conflict resolution, arts that bring people together—addresses the suffering of isolation prevalent in modern societies. In a world where loneliness has become a public health crisis, contributing to genuine community represents a profoundly beneficial livelihood.
+**Fostering Connection and Community**: Work that builds social fabric—community organizing, facilitation, conflict resolution, arts that bring people together—addresses the suffering of isolation prevalent in modern societies. In a world where loneliness has become a public health crisis,[^3] contributing to genuine community represents a profoundly beneficial livelihood.
 
 **Creating Conditions for Wisdom**: Researchers pursuing truth, writers clarifying complex issues, artists exploring human experience, educators fostering critical thinking—all contribute to our collective capacity for clear seeing. This dimension echoes the Buddha's own primary work as a teacher committed to alleviating suffering through greater understanding.
 
@@ -55,7 +55,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 The Effective Altruism movement, associated with philosophers like Peter Singer and William MacAskill, brings valuable perspectives to Right Livelihood. Rather than focusing only on avoiding harm, this approach asks how we might maximize positive impact through career choices.
 
-Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives?[^3] This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
+Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives?[^4] This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
 
 For those with options in their career paths, effective altruism suggests three primary approaches:
 
@@ -93,7 +93,7 @@ For many of us, immediate transition to ideal livelihood isn't possible due to e
 
 **Complementary Activities**: Creating positive impact alongside jobs that feel neutral or somewhat harmful—someone in finance might volunteer with economic justice organizations, while someone in conventional agriculture might participate in a community garden using regenerative methods.
 
-As engaged Buddhist teacher Joanna Macy reminds us in the Work That Reconnects, transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action.[^4] Each step toward more ethical livelihood creates momentum for further change.
+As engaged Buddhist teacher Joanna Macy reminds us in the Work That Reconnects, transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action.[^5] Each step toward more ethical livelihood creates momentum for further change.
 
 ### Practical Reflection
 
@@ -115,6 +115,8 @@ Notice how this conscious orientation toward benefit affects your experience of 
 
 [^2]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
 
-[^3]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+[^3]: U.S. Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023: [https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf](https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf).
 
-[^4]: The Work That Reconnects is a group practice Macy describes as a spiral we return to again and again: [https://tricycle.org/magazine/work-reconnects/](https://tricycle.org/magazine/work-reconnects/).
+[^4]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+
+[^5]: The Work That Reconnects is a group practice Macy describes as a spiral we return to again and again: [https://tricycle.org/magazine/work-reconnects/](https://tricycle.org/magazine/work-reconnects/).

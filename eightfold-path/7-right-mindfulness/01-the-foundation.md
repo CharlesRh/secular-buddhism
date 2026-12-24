@@ -21,7 +21,7 @@ True mindfulness maintains this dual quality—focused enough to stay present wi
 
 The Buddha taught mindfulness through four comprehensive areas of investigation, known as the Four Foundations of Mindfulness (*Satipatthana*). As Joseph Goldstein often emphasizes, these aren't four separate practices but four aspects of one unified awareness. They provide a complete map for investigating the totality of our experience.
 
-**First Foundation: Mindfulness of the Body** (*Kāyagatāsati*)
+**First Foundation: Mindfulness of the Body** (*kāyānupassanā*)
 
 The body serves as our most reliable anchor for present-moment awareness because it exists only here and now. Your body is never in the past or future—only in this moment. This foundation includes awareness of breathing, physical postures, bodily activities, and the anatomical parts of the body.
 
@@ -29,7 +29,7 @@ The breath holds special importance as Joseph Goldstein teaches it—not as a co
 
 Body awareness also includes noting physical sensations throughout the body—areas of tension, relaxation, warmth, coolness, pressure, or lightness. The key insight, as Goldstein emphasizes, is learning to observe these sensations without immediately trying to change them, discovering that much of what we think of as urgent physical discomfort is actually quite workable when met with steady awareness.
 
-**Second Foundation: Mindfulness of Feeling Tones** (*Vedanāgatāsati*)
+**Second Foundation: Mindfulness of Feeling Tones** (*vedanānupassanā*)
 
 This foundation involves recognizing the immediate pleasant, unpleasant, or neutral quality that accompanies every moment of experience. These feeling tones are subtler than emotions but more fundamental—they're what trigger the chain reaction of craving and aversion that leads to suffering.
 
@@ -39,15 +39,15 @@ This foundation reveals how much of our suffering comes not from what's actually
 
 One of the most effective practices for developing sensitivity to feeling tones is gentle mental noting—briefly labeling experiences as "pleasant," "unpleasant," or "neutral" as they arise. This creates crucial space between experience and reaction. For a comprehensive guide to this practice, see our [Noting Practice reference](../../noting.md).
 
-**Third Foundation: Mindfulness of Mind States** (*Cittagatāsati*)
+**Third Foundation: Mindfulness of Mind States** (*cittānupassanā*)
 
 This involves observing the emotional and mental qualities present in awareness—whether the mind is concentrated or scattered, expansive or contracted, peaceful or agitated, free or caught in patterns. We learn to recognize different emotional states as they arise without being overwhelmed or controlled by them.
 
 This foundation develops the capacity to witness our mental states rather than being completely identified with them. Instead of "I am angry," we learn to recognize "anger is present in the mind." This shift creates profound freedom because we're no longer at the mercy of every passing mental weather pattern.
 
-This foundation also includes recognizing the hindrances when they arise—desire, aversion, dullness, restlessness, and doubt—and understanding them as natural mental formations rather than personal failings. As Goldstein teaches, the hindrances become our teachers when met with awareness rather than resistance.
+Watching the mind this way also helps us recognize the hindrances when they arise—desire, aversion, dullness, restlessness, and doubt. The Buddha lists them under the fourth foundation, but we often meet them first as states of mind. We learn to understand them as natural mental formations rather than personal failings. As Goldstein teaches, the hindrances become our teachers when met with awareness rather than resistance.
 
-**Fourth Foundation: Mindfulness of Mental Objects** (*Dhammagatāsati*)
+**Fourth Foundation: Mindfulness of Mental Objects** (*dhammānupassanā*)
 
 This foundation involves observing the content and patterns of our thoughts, as well as understanding the fundamental principles that govern mental experience. We learn to see thoughts as mental events that arise and pass away, rather than taking them as absolute truth or commands that require immediate action.
 
@@ -106,7 +106,7 @@ The key is starting with short periods of intentional awareness and gradually bu
 For those wanting to explore Joseph Goldstein's teachings on the Four Foundations more deeply:
 
 - ["The Four Foundations of Mindfulness: A Direct Path to Liberation"](https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/) - Lion's Roar magazine
-- ["These Are Not 'Your' Thoughts"](https://tricycle.org/article/joseph-goldstein-mindfulness-consciousness/) - Tricycle on mindfulness of consciousness (fourth foundation)
+- ["These Are Not 'Your' Thoughts"](https://tricycle.org/article/joseph-goldstein-mindfulness-consciousness/) - Tricycle on mindfulness of consciousness (third foundation)
 - *Mindfulness: A Practical Guide to Awakening* - Goldstein's comprehensive study of the *Satipatthana Sutta*
 
 ### Today's Practice

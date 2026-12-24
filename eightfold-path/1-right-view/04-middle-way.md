@@ -3,7 +3,7 @@
 
 ### Finding Balance
 
-At the heart of the Buddha's teaching is the principle of the Middle Way (*Majjhima Patipada*). After experiencing both extreme luxury as a prince and extreme asceticism as a wandering seeker, the Buddha discovered that neither extreme led to lasting freedom. Instead, he found awakening through a balanced approach that avoids the extremes of self-indulgence and self-mortification.
+At the heart of the Buddha's teaching is the principle of the Middle Way (*Majjhima Patipada*). After experiencing both extreme luxury (by tradition, as a prince) and extreme asceticism as a wandering seeker, the Buddha discovered that neither extreme led to lasting freedom. Instead, he found awakening through a balanced approach that avoids the extremes of self-indulgence and self-mortification.
 
 This principle of balance extends beyond lifestyle choices to become a fundamental aspect of Right View—a way of understanding that avoids philosophical extremes and finds wisdom in the middle path.
 

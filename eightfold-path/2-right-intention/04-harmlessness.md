@@ -59,7 +59,7 @@ True compassion includes:
 
 ### Cultivating Harmlessness Through Empathy
 
-One of the most powerful ways to develop harmlessness is through empathy—the capacity to feel with others.[^2] The Buddha taught a practice called "considering oneself as similar to others":
+One of the most powerful ways to develop harmlessness is through empathy—the capacity to feel with others.[^2] The Buddha taught his followers to use their own experience as a guide to how others feel:
 
 >"For a state that is not pleasant or delightful to me must be so to him also; and a state that is not pleasing or delightful to me, how could I inflict that upon another?"[^3]
 

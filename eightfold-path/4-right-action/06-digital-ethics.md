@@ -25,7 +25,7 @@ The Buddha emphasized the importance of discernment when evaluating teachings an
 
 A contemporary approach to truthful information consumption might involve consulting diverse, reliable sources rather than limiting ourselves to those that confirm existing beliefs. It requires distinguishing between fact, opinion, and speculation in what we read and share. This approach recognizes the role of expertise in complex domains while maintaining appropriate critical thinking. When possible, we check primary sources rather than relying solely on interpretations, and we remain aware of emotional triggers that can cloud judgment about information quality.
 
-These practices help us navigate a world where attention has become a commodity and misinformation spreads faster than truth.
+These practices help us navigate a world where attention has become a commodity and misinformation spreads faster than truth.[^1]
 
 **The Ethical Dimension of News Consumption**
 
@@ -35,7 +35,7 @@ As consumers, our collective choices shape the information ecosystem. When we pr
 
 **Science, Facts, and Buddhist Discernment**
 
-The Buddha's approach was deeply empirical—encouraging testing, observation, and evidence over dogma or blind belief. This approach aligns well with the scientific method, which similarly values evidence, testing, and revision of understanding based on new information. We see this empirical orientation in the Kalama Sutta, where the Buddha advises skeptical villagers not to rely on tradition, authority, or texts alone, but instead to test teachings against their own experience. When the Kalamas express confusion about which spiritual teachers to trust, the Buddha doesn't demand faith but tells them: "When you know for yourselves that these qualities are skillful, these qualities are blameless, these qualities are praised by the wise, these qualities lead to welfare and happiness when adopted and carried out—then you should enter and remain in them."[^1] This parallels how scientists don't accept theories on authority but require reproducible evidence and continued testing. Just as a scientist might develop a hypothesis about climate change and then gather data to test it—examining ice cores, temperature records, and atmospheric samples—the Buddha encouraged practitioners to test his teachings about the causes of suffering through careful observation of their own experience.
+The Buddha's approach was deeply empirical—encouraging testing, observation, and evidence over dogma or blind belief. This approach aligns well with the scientific method, which similarly values evidence, testing, and revision of understanding based on new information. We see this empirical orientation in the Kalama Sutta, where the Buddha advises skeptical villagers not to rely on tradition, authority, or texts alone, but instead to test teachings against their own experience. When the Kalamas express confusion about which spiritual teachers to trust, the Buddha doesn't demand faith but tells them: "When you know for yourselves that these qualities are skillful, these qualities are blameless, these qualities are praised by the wise, these qualities lead to welfare and happiness when adopted and carried out—then you should enter and remain in them."[^2] This parallels how scientists don't accept theories on authority but require reproducible evidence and continued testing. Just as a scientist might develop a hypothesis about climate change and then gather data to test it—examining ice cores, temperature records, and atmospheric samples—the Buddha encouraged practitioners to test his teachings about the causes of suffering through careful observation of their own experience.
 
 A Buddhist approach to scientific and factual information respects the scientific consensus on issues like climate change or public health while recognizing that science itself continues to evolve. It maintains humility about the limits of current knowledge, both scientific and personal, while applying appropriate skepticism rather than either naive acceptance or cynical rejection. This perspective acknowledges how identity and bias influence how we interpret factual information, and it values both empirical evidence and lived experience as sources of understanding.
 
@@ -57,7 +57,7 @@ These practices help create digital spaces characterized by understanding rather
 
 Many social media platforms are designed to maximize engagement through provoking strong emotions, particularly outrage and indignation. While righteous anger has its place, constant outrage undermines both personal well-being and effective action. 
 
-Social psychologist Jonathan Haidt describes this dynamic in an article on social media's effects: "Later research showed that posts that trigger emotions––especially anger at out-groups––are the most likely to be shared."[^2] He argues that these platforms give more power to trolls and provocateurs and more influence to the political extremes, while the moderate majority loses its voice.
+Social psychologist Jonathan Haidt describes this dynamic in an article on social media's effects: "Later research showed that posts that trigger emotions––especially anger at out-groups––are the most likely to be shared."[^3] He argues that these platforms give more power to trolls and provocateurs and more influence to the political extremes, while the moderate majority loses its voice.
 
 A more balanced approach includes noticing emotional reactions without immediately amplifying or acting on them. It seeks understanding before judgment and focuses on issues rather than demonizing individuals or groups. This perspective chooses constructive engagement over performative virtue signaling, and it balances awareness of problems with recognition of positive developments.
 
@@ -119,6 +119,8 @@ Today, experiment with one aspect of more mindful digital engagement. You might 
 
 As you engage in this practice, notice how it affects your experience and the quality of your digital actions. Remember that like all aspects of the path, digital ethics is a practice—something we develop gradually through consistent attention and intention, learning and adjusting as we go.
 
-[^1]: Kalama Sutta (Anguttara Nikaya 3.65): [https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html](https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html).
+[^1]: Soroush Vosoughi, Deb Roy and Sinan Aral, "The Spread of True and False News Online," *Science*, 2018, a study of Twitter: [https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308](https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308).
 
-[^2]: Jonathan Haidt, "Why the Past 10 Years of American Life Have Been Uniquely Stupid," The Atlantic, April 2022.
+[^2]: Kalama Sutta (Anguttara Nikaya 3.65): [https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html](https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html).
+
+[^3]: Jonathan Haidt, "Why the Past 10 Years of American Life Have Been Uniquely Stupid," The Atlantic, April 2022.

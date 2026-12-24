@@ -7,7 +7,7 @@ As you develop mindfulness practice, you'll inevitably encounter what the Buddha
 
 Understanding the hindrances isn't about eliminating them entirely—they're natural aspects of human psychology. Rather, it's about recognizing them quickly when they arise and responding with wisdom rather than frustration. Each hindrance offers its own teachings and opportunities for developing greater awareness.
 
-The Buddha compared the hindrances to different conditions that make water unclear: colored dye, boiling bubbles, algae and weeds, wind-whipped waves, and muddy sediment.[^1] Just as clear water allows you to see the bottom of a pond, a mind free from hindrances allows clear seeing of reality.
+The Buddha compared the hindrances to different conditions that make water unclear: colored dye, boiling bubbles, algae and weeds, wind-whipped waves, and muddy sediment.[^1] Just as still, clear water shows you your own reflection, a mind free from hindrances allows clear seeing of reality.
 
 ### The Five Hindrances in Meditation
 

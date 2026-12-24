@@ -31,7 +31,7 @@ Signs that you might be experiencing attached affection rather than genuine good
 
 ### Goodwill Toward Ourselves
 
-Many of us find it easier to extend kindness to others than to ourselves. Yet without self-kindness, our goodwill toward others becomes depleted or distorted. The Buddha included ourselves within the circle of kindness:
+Many of us find it easier to extend kindness to others than to ourselves. Yet without self-kindness, our goodwill toward others becomes depleted or distorted. The Buddha's circle of kindness takes in all beings, and that includes us:
 
 >"As a mother would risk her life to protect her child, her only child, even so should one cultivate a limitless heart with regard to all beings."[^2]
 

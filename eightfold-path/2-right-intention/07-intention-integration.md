@@ -17,7 +17,7 @@ Today, we'll reflect on how these teachings fit together and how they connect wi
 
 Right Intention serves as a crucial bridge between understanding and action. While Right View helps us see clearly, Right Intention directs this clarity toward wholesome aims.
 
-This connection is why the Buddha placed these two factors together in the wisdom division (*pañña*) of the path:
+This connection helps explain why the two factors are grouped together in the wisdom division (*paññā*) of the path:[^1]
 - Right View provides the map
 - Right Intention determines the direction we choose to travel
 
@@ -25,7 +25,7 @@ Together, they create the foundation for all the ethical and meditative factors 
 
 ### From Intention to Habit
 
-One of the most powerful aspects of working with intention is how it gradually shapes our habitual responses. The Buddha understood what modern neuroscience confirms: what we repeatedly intend and do creates neural pathways that eventually become automatic.[^1]
+One of the most powerful aspects of working with intention is how it gradually shapes our habitual responses. The Buddha understood what modern neuroscience confirms: what we repeatedly intend and do creates neural pathways that eventually become automatic.[^2]
 
 This process unfolds in stages:
 1. We recognize unwholesome patterns and their consequences (Right View)
@@ -105,4 +105,6 @@ Next week, we'll begin exploring the ethical dimension of the Eightfold Path, st
 
 The work we've done with intention will directly support this exploration, as our speech naturally flows from our intentions. By continuing to hold the intentions of renunciation, goodwill, and harmlessness, we create the inner conditions for wise and compassionate communication.
 
-[^1]: Kyle S. Smith and Ann M. Graybiel, "Habit Formation," *Dialogues in Clinical Neuroscience* 18, no. 1 (2016): [https://pmc.ncbi.nlm.nih.gov/articles/PMC4826769](https://pmc.ncbi.nlm.nih.gov/articles/PMC4826769).
+[^1]: The nun Dhammadinna sorts the eight factors into virtue, concentration, and wisdom in the Culavedalla Sutta (Majjhima Nikaya 44), and the Buddha says he would have answered the same way: [https://dhammatalks.org/suttas/MN/MN44.html](https://dhammatalks.org/suttas/MN/MN44.html).
+
+[^2]: Kyle S. Smith and Ann M. Graybiel, "Habit Formation," *Dialogues in Clinical Neuroscience* 18, no. 1 (2016): [https://pmc.ncbi.nlm.nih.gov/articles/PMC4826769](https://pmc.ncbi.nlm.nih.gov/articles/PMC4826769).

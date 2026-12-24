@@ -45,11 +45,11 @@ While contemporary social justice language wasn't available to the Buddha, his t
 
 - He rejected the caste system, declaring that worth comes from actions rather than birth
 - He admitted women as full practitioners, challenging gender hierarchies
-- He created a community governed by consensus rather than autocratic rule
+- He created a community governed by meetings and majority votes rather than autocratic rule[^4]
 - He invited participation from all social classes, breaking down barriers between groups
 - He challenged wealth hoarding through teachings on generosity and simplicity
 
-These actions weren't separate from his spiritual teaching but integral to his understanding of the path to liberation. By creating a community where worth was determined by conduct rather than birth, where resources were shared rather than hoarded, and where consensus replaced hierarchy, the Buddha demonstrated that personal awakening and social transformation are inseparable aspects of the same path.
+These actions weren't separate from his spiritual teaching but integral to his understanding of the path to liberation. By creating a community where worth was determined by conduct rather than birth, where resources were shared rather than hoarded, and where decisions were made together, the Buddha demonstrated that personal awakening and social transformation are inseparable aspects of the same path.
 
 ### The Five Precepts in Social Context
 
@@ -68,7 +68,7 @@ This addresses how power dynamics in society can enable abuse and exploitation, 
 In social contexts, this includes speaking truth about injustice and challenging narratives that normalize harm or blame victims.
 
 **Mindful Consumption**
-This extends to examining how our collective consumption patterns create suffering through exploitation of workers, communities, and ecosystems.
+Traditionally, this precept is about avoiding intoxicants. Thich Nhat Hanh widened it to everything we consume.[^5] In social contexts, that means examining how our collective consumption patterns create suffering through exploitation of workers, communities, and ecosystems.
 
 ### The Drowning Child: Extending Our Moral Circle
 
@@ -76,7 +76,7 @@ The philosopher Peter Singer, though not Buddhist, offers a thought experiment t
 
 Imagine you're walking past a shallow pond and notice a child drowning. You could easily wade in and save them, though it would ruin your clothes and shoes. Most people agree they would have a moral obligation to save the child, regardless of the cost to their clothing.
 
-Singer then asks: If we accept this moral intuition, why wouldn't we make similar sacrifices to save children dying from preventable causes around the world?[^4]
+Singer then asks: If we accept this moral intuition, why wouldn't we make similar sacrifices to save children dying from preventable causes around the world?[^6]
 
 This thought experiment challenges us to examine the moral boundaries we draw between those we feel responsible for and those whose suffering we consider distant or separate from us. Buddhist ethics, with its emphasis on universal compassion, invites us to continually expand our circle of moral concern.
 
@@ -88,7 +88,7 @@ In a [conversation with Rachel Martin](https://www.npr.org/2026/01/01/nx-s1-5341
 
 Thich Nhat Hanh coined the term "Engaged Buddhism" during the Vietnam War to describe a practice that addresses social suffering directly:
 
->"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^5]
+>"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^7]
 
 Engaged Buddhism recognizes that:
 - Individual transformation and social transformation are interdependent
@@ -107,7 +107,7 @@ Effective action requires understanding the complex causes of social suffering r
 This includes those who suffer from injustice and those whose actions contribute to harmful systems, recognizing that all are caught in conditions they didn't create alone.
 
 **Non-Violent Means**
-The Buddha taught that hatred cannot end hatred.[^6] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
+The Buddha taught that hatred cannot end hatred.[^8] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
 
 **The Middle Way Between Passivity and Aggression**
 Buddhist ethics rejects both complacent acceptance of injustice and reactive aggression that creates new forms of harm.
@@ -218,8 +218,12 @@ Remember that like all aspects of the path, socially engaged Right Action is a p
 
 [^3]: Matthew Desmond, *Poverty, by America* (Crown, 2023).
 
-[^4]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+[^4]: "Buddhism: Democratic from the Start," *Tricycle*: [https://tricycle.org/magazine/buddhism-democratic-from-the-start/](https://tricycle.org/magazine/buddhism-democratic-from-the-start/).
 
-[^5]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+[^5]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
 
-[^6]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).
+[^6]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+
+[^7]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+
+[^8]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).

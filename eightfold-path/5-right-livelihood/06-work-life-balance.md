@@ -13,7 +13,7 @@ Sustainable engagement means working in ways that you can maintain over time wit
 
 Many people fall into one of two extremes: either driving themselves relentlessly in the belief that constant busyness equals value, or disengaging from work entirely due to burnout or dissatisfaction. The Middle Way suggests neither extreme serves us well.
 
-The Buddha compared spiritual practice to tuning a stringed instrument—the strings must be neither too tight (causing them to snap) nor too loose (preventing them from producing music).[^1] Our engagement with work requires similar tuning.
+The Buddha compared spiritual practice to tuning a stringed instrument—if the strings are too tight or too loose, it won't play in tune.[^1] Our engagement with work requires similar tuning.
 
 ### The Myth of Separation
 
@@ -49,7 +49,7 @@ Healthy boundaries aren't walls that rigidly separate work from everything else 
 
 Many people feel guilty about resting, viewing it as laziness or lack of dedication. Buddhism offers a different perspective: appropriate rest is essential for sustainable practice and optimal performance.
 
-The Buddha included Right Effort among the factors of enlightenment specifically because he recognized that spiritual development requires balanced energy. Just as muscles need recovery time between workouts to grow stronger, our minds and spirits need periods of rest to maintain clarity and creativity.
+The Buddha named both energy and calm among the seven factors of awakening, and he taught that a sluggish mind needs the first and a restless mind needs the second.[^2] Just as muscles need recovery time between workouts to grow stronger, our minds and spirits need periods of rest to maintain clarity and creativity.
 
 Quality rest involves more than just sleep. It includes activities that truly restore and renew us—whether that's time in nature, creative pursuits, meaningful conversations with friends, or simply sitting quietly without agenda.
 
@@ -96,3 +96,5 @@ Commit to trying this boundary for just one week, then notice:
 Remember that creating sustainable engagement is an ongoing practice, not a one-time fix. Like the Buddha's teaching on the middle way, it requires continuous adjustment based on changing circumstances and deeper understanding of what truly supports your well-being.
 
 [^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).
+
+[^2]: Aggi Sutta (Samyutta Nikaya 46.53), on when to develop the energizing factors and when to develop the calming ones: [https://accesstoinsight.org/tipitaka/sn/sn46/sn46.053.than.html](https://accesstoinsight.org/tipitaka/sn/sn46/sn46.053.than.html).

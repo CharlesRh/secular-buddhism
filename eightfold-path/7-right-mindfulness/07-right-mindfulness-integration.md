@@ -30,7 +30,7 @@ These foundations work together as a comprehensive system. Body awareness provid
 
 ### Mindfulness as the Foundation for Wisdom and Compassion
 
-Right Mindfulness doesn't exist in isolation but serves as the foundation for wisdom (*pañña*) and compassion (*karuna*) to emerge naturally. When we see clearly how our minds work—how thoughts arise and pass away, how feeling tones trigger reactions, how emotions change like weather—this direct seeing leads to freedom.
+Right Mindfulness doesn't exist in isolation but serves as the foundation for wisdom (*paññā*) and compassion (*karuna*) to emerge naturally. When we see clearly how our minds work—how thoughts arise and pass away, how feeling tones trigger reactions, how emotions change like weather—this direct seeing leads to freedom.
 
 **Wisdom emerges** from mindfulness as we directly observe the Three Marks of Existence: impermanence (everything changes), suffering (clinging creates pain), and non-self (no fixed identity exists in the flow of experience).
 

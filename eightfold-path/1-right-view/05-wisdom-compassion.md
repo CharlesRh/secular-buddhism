@@ -3,7 +3,7 @@
 
 ### The Two Wings of Practice
 
-As we continue exploring Right View, today we focus on how it naturally balances two essential qualities: wisdom (*pañña*) and compassion (*karuna*). In Buddhist practice, these are often described as the two wings of a bird—both necessary for flight. Without wisdom, compassion can become misguided; without compassion, wisdom can become cold and detached.
+As we continue exploring Right View, today we focus on how it naturally balances two essential qualities: wisdom (*paññā*) and compassion (*karuna*). In Buddhist practice, these are often described as the two wings of a bird—both necessary for flight. Without wisdom, compassion can become misguided; without compassion, wisdom can become cold and detached.
 
 ### Wisdom Beyond Concepts
 
@@ -47,7 +47,7 @@ A balanced practice allows wisdom and compassion to inform each other:
 - Compassion without wisdom can become sentimental, enabling, or overwhelming
 - Together, they create a response that is both kind and clear
 
-A traditional image describes compassion as a hand reaching out to someone drowning, while wisdom understands how to pull them to shore without being pulled in.
+Picture someone drowning. Compassion is the hand that reaches out to them, and wisdom understands how to pull them to shore without being pulled in.
 
 ### Practical Reflection
 

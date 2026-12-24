@@ -3,7 +3,7 @@
 
 ### Moving from Understanding to Intention
 
-As we begin our second week, we transition from Right View to Right Intention (*Samma Sankappa*). While Right View provides the foundation of understanding, Right Intention addresses how we orient our hearts and minds. Together, these two aspects form the wisdom division (*pañña*) of the Eightfold Path.
+As we begin our second week, we transition from Right View to Right Intention (*Samma Sankappa*). While Right View provides the foundation of understanding, Right Intention addresses how we orient our hearts and minds. Together, these two aspects form the wisdom division (*paññā*) of the Eightfold Path.
 
 If Right View can be compared to having a good map, Right Intention is about choosing which direction to travel. Even with a perfect understanding of the terrain, we need to set a clear course toward our destination.
 

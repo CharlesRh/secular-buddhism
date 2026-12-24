@@ -84,7 +84,7 @@ Sometimes ethical values seem to conflict—economic justice might be in tension
 **Maintaining Humility While Taking a Stand**
 Ethical action often requires taking clear positions on important issues while maintaining the humility to recognize our limited understanding. This balance helps us avoid both wishy-washy moral relativism and rigid self-righteousness.
 
-The Buddha's teaching on skillful means (upaya) reminds us that wisdom adapts to circumstances rather than applying one approach to all situations.
+The Buddhist teaching on skillful means (*upaya*) reminds us that wisdom adapts to circumstances rather than applying one approach to all situations.
 
 ### From Individual Practice to Collective Liberation
 

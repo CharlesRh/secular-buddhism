@@ -19,7 +19,7 @@ Buddhist practice offers a radically different perspective:
 All phenomena arise in dependence on countless causes and conditions. This principle applies to ecological relationships—every being, including humans, exists only in relationship with innumerable other beings and elements.
 
 **Reverence for Life**
-The Buddha established ethical guidelines specifically to minimize harm to other living beings, recognizing their intrinsic value beyond their usefulness to humans.
+The Buddha established ethical guidelines specifically to minimize harm to other living beings, recognizing that life is dear to them, whatever their usefulness to humans.
 
 **Compassion Beyond Species**
 The Buddha's teachings on universal compassion don't stop at human boundaries but extend to all sentient beings capable of suffering.
@@ -37,7 +37,7 @@ Those who contribute least to climate change—people living in poverty, island 
 Our current consumption patterns borrow from the future, creating consequences that will be borne by generations not yet born.
 
 **Mass Extinction**
-Current rates of species loss are estimated to be 1,000 times higher than natural background rates,[^2] representing incalculable suffering and permanent loss of biodiversity.
+Climate change adds to a loss of species already estimated at 1,000 times the natural background rate,[^2] representing incalculable suffering and permanent loss of biodiversity.
 
 **Systemic Suffering**
 Climate disruption intensifies existing inequalities and creates new forms of suffering through displacement, resource scarcity, conflict, and ecosystem collapse.
@@ -50,7 +50,7 @@ Few human activities cause more direct suffering to sentient beings than industr
 
 - More than 80 billion land animals are slaughtered for meat each year, and an estimated three-quarters of all farmed land animals live on factory farms[^3]
 - Most spend their lives in extreme confinement, unable to express natural behaviors
-- Genetic manipulation for rapid growth causes chronic pain and health problems
+- Selective breeding for rapid growth causes chronic pain and health problems
 - Standard practices include physical alterations without pain relief
 - The emotional and social needs of these highly sentient beings are systematically ignored
 
@@ -104,7 +104,7 @@ How might Right Action manifest in relation to environmental ethics? Consider th
 - Supporting renewable energy through our choices and advocacy
 
 **Waste Reduction**
-- Embracing the principles of "refuse, reduce, reuse, recycle, rot" (in that order)
+- Embracing the principles of "refuse, reduce, reuse, recycle, rot" (in that order)[^6]
 - Composting organic waste to return nutrients to the soil
 - Avoiding single-use items, especially plastics
 - Repairing rather than replacing when possible
@@ -186,3 +186,5 @@ Remember that the goal isn't perfection but greater awareness and gradual alignm
 [^4]: Our World in Data, "Environmental Impacts of Food Production": [https://ourworldindata.org/environmental-impacts-of-food](https://ourworldindata.org/environmental-impacts-of-food).
 
 [^5]: Thich Nhat Hanh, *The World We Have: A Buddhist Approach to Peace and Ecology* (Parallax Press, 2008).
+
+[^6]: Bea Johnson, author of *Zero Waste Home*, "Ten Tips for a Zero Waste Home," Penguin: [https://www.penguin.co.uk/discover/articles/ten-tips-for-a-zero-waste-home](https://www.penguin.co.uk/discover/articles/ten-tips-for-a-zero-waste-home).

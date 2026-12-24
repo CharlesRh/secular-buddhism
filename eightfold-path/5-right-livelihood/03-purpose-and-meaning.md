@@ -5,7 +5,7 @@
 
 We've explored how our work affects others and the world. Today we turn inward to examine our subjective relationship with work. Even when external circumstances aren't ideal, our internal orientation to work profoundly affects both our well-being and spiritual development.
 
-The Buddha recognized that livelihood isn't merely about survival but about how we participate in the world and express our values. In contemporary life, where many of us spend most of our waking hours working, finding meaning becomes especially important. Many philosophers and career counselors suggest that instead of just asking what we want from work, we might consider what unique contribution we're positioned to make.
+The Buddha recognized that livelihood isn't merely about survival but about how we participate in the world and express our values. In contemporary life, where many of us spend so many of our waking hours working, finding meaning becomes especially important. Many philosophers and career counselors suggest that instead of just asking what we want from work, we might consider what unique contribution we're positioned to make.
 
 ### Aligning Work with Values: Ikigai
 
@@ -13,10 +13,10 @@ What makes your life feel worth living? In Japanese, the answer is called your *
 
 In the West, *ikigai* has come to mean something narrower: work that brings together four elements. This version isn't part of the original Japanese idea,[^2] but it asks useful questions about work:
 
-- **What you love** (passion)
-- **What you're good at** (vocation)
-- **What the world needs** (mission)
-- **What you can be paid for** (profession)
+- **What you love**
+- **What you're good at**
+- **What the world needs**
+- **What you can be paid for**
 
 These four elements can help us notice what our work already offers, what's missing, and what we might change. Right Livelihood asks for something similar: work that supports our material needs while expressing our deepest values.
 
@@ -60,7 +60,7 @@ Developmental psychologist Erik Erikson identified "generativity"—contributing
 
 This orientation toward contribution can transform even difficult work circumstances. A healthcare worker enduring a broken system finds meaning in each patient treated with dignity. A teacher working with limited resources draws purpose from students whose lives are changed. A person in a seemingly mundane job discovers significance in maintaining systems that others depend upon.
 
-The Dalai Lama often emphasizes that helping others is the surest path to our own happiness. From this viewpoint, seeking meaning in work isn't self-centered but a recognition that we flourish most fully when contributing to others' well-being.
+The Dalai Lama often emphasizes that helping others is the surest path to our own happiness.[^5] From this viewpoint, seeking meaning in work isn't self-centered but a recognition that we flourish most fully when contributing to others' well-being.
 
 ### Navigating Meaningless Work: When Values and Livelihood Conflict
 
@@ -74,7 +74,7 @@ Despite our best efforts, some work situations may remain profoundly misaligned 
 
 **Strategic Planning**: Maintaining focus on creating pathways to more aligned work through skill development or identifying intermediate steps toward meaningful livelihood.
 
-The Buddha's teaching on Right Effort encompasses abandoning what is unwholesome, cultivating what is wholesome, and purifying the mind through balanced effort. This approach neither denies current reality nor accepts it as unchangeable, but works diligently toward transformation.
+The Buddha's teaching on Right Effort encompasses abandoning what is unwholesome and cultivating and maintaining what is wholesome. This approach neither denies current reality nor accepts it as unchangeable, but works diligently toward transformation.
 
 ### Material Success and Spiritual Purpose: Beyond False Dichotomies
 
@@ -85,7 +85,7 @@ Financial sufficiency creates conditions that support spiritual development—me
 1. Acquired through righteous means
 2. Used for the well-being of oneself and dependents
 3. Shared generously with others
-4. Held without unhealthy attachment
+4. Held without unhealthy attachment[^6]
 
 From this perspective, material success becomes problematic only when pursued through harmful means, achieved at the expense of ethical values, or allowed to become an end in itself rather than a support for higher purposes.
 
@@ -112,3 +112,7 @@ Afterward, reflect: Did bringing mindfulness change your experience of this task
 [^3]: Thich Nhat Hanh, *At Home in the World: Stories and Essential Teachings from a Monk's Life* (Parallax Press, 2016), excerpted by Plum Village: [https://plumvillage.org/news/memories-from-the-root-temple-washing-dishes/](https://plumvillage.org/news/memories-from-the-root-temple-washing-dishes/).
 
 [^4]: Erik H. Erikson, *Childhood and Society* (Norton, 1950). See also: [https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html](https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html).
+
+[^5]: The 14th Dalai Lama, "Compassion and the Individual": [https://dalailama.com/messages/compassion-and-human-values/compassion](https://dalailama.com/messages/compassion-and-human-values/compassion).
+
+[^6]: Adiya Sutta (Anguttara Nikaya 5.41), where the Buddha tells Anathapindika how to use wealth well and to feel no remorse whether it grows or runs out: [https://accesstoinsight.org/tipitaka/an/an05/an05.041.than.html](https://accesstoinsight.org/tipitaka/an/an05/an05.041.than.html).

@@ -89,7 +89,7 @@ Practicing meaningful speech in digital contexts might involve:
 
 ### Speech as a Limited Resource
 
-The Buddha recognized something modern research confirms: **our attention and energy are limited resources**.[^3] Every word we speak or consume either depletes or nourishes these resources.
+Research on the mind points to something easy to forget: **our attention and energy are limited resources**.[^3] Every word we speak or consume either depletes or nourishes these resources.
 
 Meaningful speech treats words as valuable rather than unlimited or disposable. This perspective naturally leads to:
 - More selective speaking and listening

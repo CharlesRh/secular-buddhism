@@ -5,7 +5,7 @@
 
 As we begin our third week, we transition from the wisdom division of the path to the ethical division (*sīla*). Where Right View and Right Intention establish our understanding and aims, the next three factors—Right Speech, Right Action, and Right Livelihood—address how we express ourselves in the world.
 
-We begin with Right Speech (*Sammā Vācā*) because our words have immediate and powerful effects on ourselves and others. The Buddha gave special attention to speech, describing it as the aspect of our behavior that most directly reveals our intentions and influences those around us.
+We begin with Right Speech (*Sammā Vācā*) because our words have immediate and powerful effects on ourselves and others. The Buddha gave special attention to speech. It has its own place on the path, and four of the ten unskillful actions he listed are things we say.[^1]
 
 ### The Power of Words
 
@@ -19,7 +19,7 @@ The Buddha recognized that speech can be a source of tremendous suffering or pro
 
 ### The Four Aspects of Right Speech
 
-The Buddha outlined Right Speech in terms of four restraints and their positive counterparts:[^1]
+The Buddha outlined Right Speech in terms of four restraints and their positive counterparts:[^2]
 
 **1. Abstaining from False Speech** (*musāvādā veramaṇī*)
 - Avoiding lies, deception, and dishonesty
@@ -101,4 +101,6 @@ Take a moment to consider:
 
 Throughout today, pause briefly before speaking, especially in important or difficult conversations. Ask yourself: "Is what I'm about to say true, beneficial, timely, gentle, and spoken with goodwill?" Notice how this reflection influences both what you say and how you say it.
 
-[^1]: Cunda Kammaraputta Sutta (Anguttara Nikaya 10.176): [https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html).
+[^1]: Cunda Kammaraputta Sutta (Anguttara Nikaya 10.176), which lists three actions of the body, four of speech, and three of the mind: [https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html).
+
+[^2]: Cunda Kammaraputta Sutta (Anguttara Nikaya 10.176): [https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html).

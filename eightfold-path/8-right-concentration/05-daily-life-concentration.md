@@ -43,7 +43,7 @@ When washing dishes, feel the temperature of the water, notice the texture of so
 
 **Eating meditation** transforms meals into concentration practice by bringing complete attention to the process of eating. Notice colors, textures, and aromas before taking each bite. Chew slowly enough to fully taste your food. Observe the physical process of swallowing and the body's response to nourishment.
 
-This practice naturally slows down eating, often leading to greater satisfaction with less food and improved digestion. More importantly, it develops the capacity to maintain present-moment awareness during a routine activity most people perform on autopilot.
+This practice naturally slows down eating, and paying attention to a meal may help you eat less.[^1] More importantly, it develops the capacity to maintain present-moment awareness during a routine activity most people perform on autopilot.
 
 **Technology use** presents unique opportunities and challenges for practicing concentration in daily life. When checking email, reading online, or engaging with digital content, notice the tendency for attention to scatter across multiple sources simultaneously.
 
@@ -88,3 +88,5 @@ Today, experiment with bringing concentrated attention to ordinary daily activit
 **Evening reflection**: Notice how bringing concentrated attention to routine activities affected your experience. Did tasks feel different when approached with full presence? What challenges arose? How did this practice connect with your formal meditation?
 
 Remember that concentration in daily life develops gradually, just like seated meditation. Each moment of sustained attention—whether with the breath on your cushion or with washing dishes at your sink—strengthens the same fundamental capacity for unified, stable awareness.
+
+[^1]: Eric Robinson et al., "Eating Attentively," *American Journal of Clinical Nutrition* 97, no. 4 (2013), a review of 24 studies: [https://pmc.ncbi.nlm.nih.gov/articles/PMC3607652](https://pmc.ncbi.nlm.nih.gov/articles/PMC3607652).

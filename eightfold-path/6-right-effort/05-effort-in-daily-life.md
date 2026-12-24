@@ -33,7 +33,7 @@ This approach doesn't add time to your activities but transforms their quality. 
 
 ### Meeting Demands Without Overwhelm
 
-During busy periods, Right Effort becomes especially important. The Buddha's teaching on balanced effort applies perfectly here. Just as a skilled musician neither tightens the string so much it breaks nor leaves it so loose it won't play,[^3] we can find a sustainable approach:
+During busy periods, Right Effort becomes especially important. The Buddha's teaching on balanced effort applies perfectly here. Just as a skilled musician tunes the strings neither too tight nor too loose,[^3] we can find a sustainable approach:
 
 - Create small moments of presence within necessary tasks. Even when you can't choose what to do, you can choose how you attend to it—taking three conscious breaths while your computer boots up or feeling your feet on the ground while waiting in line.
 - Acknowledge your limits. Sometimes recognizing "This is difficult" or "I'm doing the best I can with what I have" creates a moment of self-compassion that prevents additional suffering on top of necessary strain.
