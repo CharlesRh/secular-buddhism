@@ -79,7 +79,7 @@ With so much information about the impacts of our choices, we can become overwhe
 Many ethical issues feel urgent, which can lead to burnout if we don't balance engagement with renewal. Sustainable action requires rhythms of effort and rest, recognizing that our capacity for ethical action depends on maintaining our own well-being.
 
 **Navigating Conflicting Values**
-Sometimes ethical values seem to conflict—economic justice might tension with environmental protection, or personal well-being with service to others. Rather than seeing these as irreconcilable opposites, we can seek creative approaches that honor multiple values simultaneously.
+Sometimes ethical values seem to conflict—economic justice might be in tension with environmental protection, or personal well-being with service to others. Rather than seeing these as irreconcilable opposites, we can seek creative approaches that honor multiple values simultaneously.
 
 **Maintaining Humility While Taking a Stand**
 Ethical action often requires taking clear positions on important issues while maintaining the humility to recognize our limited understanding. This balance helps us avoid both wishy-washy moral relativism and rigid self-righteousness.

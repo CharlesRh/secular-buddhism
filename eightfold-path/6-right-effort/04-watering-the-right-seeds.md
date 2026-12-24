@@ -1,7 +1,7 @@
 # The Eightfold Path: A Practical Guide
 ## Week 6, Day 4: Right Effort - Cultivating Positive Mind States
 
-### The Active Side of Right Effort: Watering The Right Seeds
+### The Active Side of Right Effort: Watering the Right Seeds
 
 So far in our exploration of Right Effort, we've examined the four applications, skilled energy management, and working with difficult emotions. Today we focus on an aspect of practice that sometimes receives less attention: actively cultivating positive mind states.
 
@@ -53,7 +53,7 @@ When positive states naturally arise during the day—perhaps a spontaneous mome
 **Formal Meditation**
 The Buddha taught specific meditations for cultivating positive qualities. The most well-known is metta bhavana (loving-kindness meditation), where we systematically direct goodwill toward ourselves, benefactors, friends, neutral people, difficult people, and all beings. Similar practices exist for other positive qualities.
 
-Sharon Salzberg recommend repeating the following phrase during meditation, focusing on yourself, friends and family, and others, for the benefit of all beings.
+Sharon Salzberg recommends repeating the following phrase during meditation, focusing on yourself, friends and family, and others, for the benefit of all beings.
 
 > May you be safe.\
 > May you be happy.\
