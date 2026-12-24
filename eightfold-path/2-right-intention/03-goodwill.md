@@ -7,9 +7,7 @@ Today we explore the second aspect of Right Intention: goodwill, which in Pali i
 
 When we act on this intention of goodwill, we develop the quality of heart known as *metta*, often translated as "loving-kindness" or "benevolence." Where *abyapada* is the intention, *metta* is the emotional quality and practice that flows from this intention.
 
-The Buddha considered the cultivation of *metta* to be one of the most powerful practices, describing it as:
-
->"This is the path of community with Brahma... that a person should have a mind of goodwill — free from hatred and ill will."
+The Buddha considered the cultivation of *metta* to be one of the most powerful practices. When we fill the heart with loving-kindness and extend it to all beings, he taught, we sleep easily and wake easily, other people hold us dear, and the mind settles quickly into concentration.[^1]
 
 ### Beyond Sentimentality
 
@@ -35,7 +33,7 @@ Signs that you might be experiencing attached affection rather than genuine good
 
 Many of us find it easier to extend kindness to others than to ourselves. Yet without self-kindness, our goodwill toward others becomes depleted or distorted. The Buddha included ourselves within the circle of kindness:
 
->"As a mother would risk her life to protect her child, her only child, even so should one cultivate a limitless heart with regard to all beings."[^1]
+>"As a mother would risk her life to protect her child, her only child, even so should one cultivate a limitless heart with regard to all beings."[^2]
 
 Self-kindness involves:
 - Speaking to ourselves with supportive rather than harsh language
@@ -68,7 +66,7 @@ This doesn't mean excusing harmful behavior or putting ourselves in danger. Rath
 
 While *abyapada* begins as an intention, it naturally flows into the active quality of *metta* and then into concrete actions. Small acts of kindness—a genuine smile, a considerate gesture, a moment of full attention—strengthen both our intention and our capacity for goodwill, creating ripples that extend beyond ourselves.
 
-Research suggests that acts of kindness benefit not only the receiver but also the giver, improving mood, reducing stress, and even enhancing physical health.[^2]
+Research suggests that acts of kindness benefit not only the receiver but also the giver, improving mood, reducing stress, and even enhancing physical health.[^3]
 
 ### Practical Reflection
 
@@ -81,6 +79,8 @@ Take a moment to consider:
 
 Today, experiment with beginning each interaction with the silent intention: "May I approach this with goodwill" (*abyapada*). Then allow the feeling of *metta* to arise naturally. Notice how this intention affects your tone, your body language, and your responsiveness. Pay particular attention to challenging interactions—can you maintain goodwill even when you disagree or need to set a boundary?
 
-[^1]: Karaniya Metta Sutta (Sutta Nipata 1.8): [https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.than.html](https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.than.html).
+[^1]: Metta Sutta (Anguttara Nikaya 11.16): [https://accesstoinsight.org/tipitaka/an/an11/an11.016.than.html](https://accesstoinsight.org/tipitaka/an/an11/an11.016.than.html).
 
-[^2]: For more information on the benefits of kindness, see: "The Science of Kindness" by the Random Acts of Kindness Foundation: [https://www.randomactsofkindness.org/the-science-of-kindness](https://www.randomactsofkindness.org/the-science-of-kindness)
+[^2]: Karaniya Metta Sutta (Sutta Nipata 1.8): [https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.than.html](https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.than.html).
+
+[^3]: For more information on the benefits of kindness, see: "The Science of Kindness" by the Random Acts of Kindness Foundation: [https://www.randomactsofkindness.org/the-science-of-kindness](https://www.randomactsofkindness.org/the-science-of-kindness)
