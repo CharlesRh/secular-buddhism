@@ -11,7 +11,7 @@ The Buddha wasn't teaching mystical energy manipulation but practical psychology
 
 ### The Four Applications of Right Effort
 
-The Buddha described Right Effort through four specific applications (*sammā-padhāna*), each requiring a different type of engagement. Using the metaphor of seeds, we might say that some seeds in our minds lead to suffering when they sprout, while others lead to peace and wisdom. Right Effort involves learning to water the right seeds while letting the harmful ones wither.
+The Buddha described Right Effort through four specific applications (*sammā-padhāna*)[^1], each requiring a different type of engagement. Using the metaphor of seeds, we might say that some seeds in our minds lead to suffering when they sprout, while others lead to peace and wisdom. Right Effort involves learning to water the right seeds while letting the harmful ones wither.
 
 **1. Preventing unwholesome states from arising** (*saṃvarā-padhāna*)
 This involves recognizing the conditions that water the seeds of harmful mental states and skillfully avoiding or changing those conditions before problems develop. It's like maintaining good mental health by creating conditions for beneficial states rather than waiting to address suffering after it arises.
@@ -37,7 +37,7 @@ Seeds that create well-being when cultivated include loving-kindness and goodwil
 
 ### The Balance of Effort
 
-One crucial aspect of Right Effort is finding the appropriate level of engagement—neither too much nor too little. The Buddha used the metaphor of tuning a stringed instrument: if the strings are too tight, they'll snap; if too loose, they won't produce music.[^1]
+One crucial aspect of Right Effort is finding the appropriate level of engagement—neither too much nor too little. The Buddha used the metaphor of tuning a stringed instrument: if the strings are too tight, they'll snap; if too loose, they won't produce music.[^2]
 
 Excessive effort manifests as forcing, straining, becoming rigid in practice, burning out from overexertion, or becoming frustrated when change doesn't happen quickly. This approach actually impedes progress by creating tension and resistance.
 
@@ -83,4 +83,6 @@ At day's end, reflect on what you learned about applying effort to the seeds in 
 
 Right Effort is ultimately about taking responsibility for tending the garden of our minds while maintaining realistic expectations about the pace of growth. It's a practice of gentle persistence, sustainable engagement, and growing awareness of which seeds create suffering and which create peace.
 
-[^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).
+[^1]: Magga-vibhanga Sutta (Samyutta Nikaya 45.8): [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html).
+
+[^2]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).

@@ -25,7 +25,7 @@ Together, they create the foundation for all the ethical and meditative factors 
 
 ### From Intention to Habit
 
-One of the most powerful aspects of working with intention is how it gradually shapes our habitual responses. The Buddha understood what modern neuroscience confirms: what we repeatedly intend and do creates neural pathways that eventually become automatic.
+One of the most powerful aspects of working with intention is how it gradually shapes our habitual responses. The Buddha understood what modern neuroscience confirms: what we repeatedly intend and do creates neural pathways that eventually become automatic.[^1]
 
 This process unfolds in stages:
 1. We recognize unwholesome patterns and their consequences (Right View)
@@ -104,3 +104,5 @@ Consider choosing one aspect of Right Intention that feels especially relevant t
 Next week, we'll begin exploring the ethical dimension of the Eightfold Path, starting with Right Speech (*Samma Vaca*). We'll examine how our communication either creates connection and understanding or contributes to division and suffering.
 
 The work we've done with intention will directly support this exploration, as our speech naturally flows from our intentions. By continuing to hold the intentions of renunciation, goodwill, and harmlessness, we create the inner conditions for wise and compassionate communication.
+
+[^1]: Kyle S. Smith and Ann M. Graybiel, "Habit Formation," *Dialogues in Clinical Neuroscience* 18, no. 1 (2016): [https://pmc.ncbi.nlm.nih.gov/articles/PMC4826769](https://pmc.ncbi.nlm.nih.gov/articles/PMC4826769).

@@ -19,7 +19,7 @@ The Buddha recognized that speech can be a source of tremendous suffering or pro
 
 ### The Four Aspects of Right Speech
 
-The Buddha outlined Right Speech in terms of four restraints and their positive counterparts:
+The Buddha outlined Right Speech in terms of four restraints and their positive counterparts:[^1]
 
 **1. Abstaining from False Speech** (*musāvādā veramaṇī*)
 - Avoiding lies, deception, and dishonesty
@@ -100,3 +100,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, pause briefly before speaking, especially in important or difficult conversations. Ask yourself: "Is what I'm about to say true, beneficial, timely, gentle, and spoken with goodwill?" Notice how this reflection influences both what you say and how you say it.
+
+[^1]: Cunda Kammaraputta Sutta (Anguttara Nikaya 10.176): [https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html).

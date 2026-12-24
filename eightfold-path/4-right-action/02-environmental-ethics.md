@@ -54,7 +54,7 @@ Few human activities cause more direct suffering to sentient beings than industr
 - Standard practices include physical alterations without pain relief
 - The emotional and social needs of these highly sentient beings are systematically ignored
 
-Beyond direct animal suffering, factory farming:
+Beyond direct animal suffering, factory farming:[^3]
 - Is a leading cause of greenhouse gas emissions
 - Drives deforestation and habitat destruction
 - Creates dangerous working conditions in slaughterhouses
@@ -180,3 +180,5 @@ Remember that the goal isn't perfection but greater awareness and gradual alignm
 [^1]: Dhammapada, verses 129–130: [https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.than.html](https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
 
 [^2]: Stuart L. Pimm et al., "The Biodiversity of Species and Their Rates of Extinction, Distribution, and Protection," *Science*, May 2014: [https://doi.org/10.1126/science.1246752](https://doi.org/10.1126/science.1246752).
+
+[^3]: Our World in Data, "Environmental Impacts of Food Production": [https://ourworldindata.org/environmental-impacts-of-food](https://ourworldindata.org/environmental-impacts-of-food).

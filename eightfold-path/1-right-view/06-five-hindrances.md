@@ -46,7 +46,7 @@ This is not healthy questioning but the paralyzing doubt that undermines confide
 
 ### Working Skillfully with Hindrances
 
-The Buddha offered specific antidotes for each hindrance:
+The Buddha offered specific antidotes for each hindrance:[^1]
 
 **For Sensory Desire**: Contemplate impermanence and the ultimately unsatisfying nature of sensory pleasures.
 
@@ -72,3 +72,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, notice when one of the five hindrances is present. Rather than becoming frustrated or identified with it, simply name it: "Desire present," "Aversion present," etc. Notice how this recognition changes your relationship with the hindrance.
+
+[^1]: The list here adapts the traditional advice for modern readers. For the original antidotes, see the Ahara Sutta (Samyutta Nikaya 46.51): [https://accesstoinsight.org/tipitaka/sn/sn46/sn46.051.than.html](https://accesstoinsight.org/tipitaka/sn/sn46/sn46.051.than.html). For the Buddha's remedies for drowsiness, including washing the eyes with water, see Anguttara Nikaya 7.58: [https://accesstoinsight.org/tipitaka/an/an07/an07.058.than.html](https://accesstoinsight.org/tipitaka/an/an07/an07.058.than.html).

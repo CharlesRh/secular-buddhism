@@ -45,7 +45,7 @@ As you continue this practice beyond our week together, consider developing a pe
 
 As we prepare to explore Right Effort in Week 6, we can see how these two aspects of the path naturally connect. Right Livelihood establishes *what* we do with our time and energy, while Right Effort addresses *how* we engage with both work and spiritual practice.
 
-The Buddha taught Right Effort as involving four applications:
+The Buddha taught Right Effort as involving four applications:[^1]
 - Preventing unwholesome states from arising
 - Abandoning unwholesome states that have arisen
 - Cultivating wholesome states
@@ -63,7 +63,7 @@ Remember that small changes often create significant long-term impacts. A more m
 
 ### Community and Support
 
-The Buddha emphasized that we need community (*sangha*) to support our practice. This applies particularly to Right Livelihood, where social and economic pressures can make ethical choices challenging. Consider:
+The Buddha emphasized that we need community (*sangha*) to support our practice.[^2] This applies particularly to Right Livelihood, where social and economic pressures can make ethical choices challenging. Consider:
 
 - Finding or creating groups of like-minded people who share commitments to ethical work
 - Seeking mentors who model integration of values and livelihood
@@ -94,3 +94,7 @@ Finally, set one concrete intention for applying Right Livelihood principles in 
 Write this intention down somewhere you'll see it regularly, and commit to practicing it consciously for the next seven days. Notice how this deliberate attention to Right Livelihood affects both your work experience and your broader spiritual practice.
 
 As we move forward to explore Right Effort, carry with you the understanding that all aspects of the path support each other. Your practice of Right Livelihood naturally cultivates the wise energy that Right Effort channels toward awakening.
+
+[^1]: Magga-vibhanga Sutta (Samyutta Nikaya 45.8): [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html).
+
+[^2]: Upaddha Sutta (Samyutta Nikaya 45.2), where the Buddha calls admirable friendship "the whole of the holy life": [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html).

@@ -54,7 +54,7 @@ Each restraint addresses actions that violate trust, cause pain, or damage relat
 ### The Universal Test: Kant's Categorical Imperative
 
 When facing ethical dilemmas, philosopher Immanuel Kant offered a powerful test: 
-> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*
+> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^2]
 
 This complements Buddhist ethics beautifully. Before acting, ask:
 - "What if everyone in my situation acted this way?"
@@ -139,3 +139,5 @@ Choose one ordinary activity today—perhaps eating a meal, making a purchase, o
 Notice how this reflection influences your experience of the action and what insights arise about your relationship with the wider world.
 
 [^1]: Dhammapada, verse 183, translated by Acharya Buddharakkhita: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.14.budd.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.14.budd.html).
+
+[^2]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.

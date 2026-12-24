@@ -5,7 +5,7 @@
 
 The Buddha's teaching begins with Right View (*Samma Ditthi*, "right understanding"), which serves as the foundation for the entire Eightfold Path. Right View is not about adopting a specific belief system but about seeing reality clearly and understanding the nature of our experience.
 
-At its core, Right View involves understanding the Four Noble Truths, which the Buddha discovered upon his awakening under the Bodhi tree. These truths are not dogmas to be accepted on faith, but insights to be investigated and verified through our own experience.
+At its core, Right View involves understanding the Four Noble Truths, which the Buddha discovered upon his awakening under the Bodhi tree. These truths are not dogmas to be accepted on faith, but insights to be investigated and verified through our own experience.[^1]
 
 ### The Four Noble Truths
 
@@ -42,13 +42,13 @@ When people first encounter these teachings, they sometimes conclude that Buddhi
 
 As the psychologist and author Tara Brach observes:
 
->"The boundary to what we can accept is the boundary to our freedom."[^1]
+>"The boundary to what we can accept is the boundary to our freedom."[^2]
 
 Right View asks us to accept the reality of *dukkha* not as a form of defeat, but as the necessary starting point for genuine liberation.
 
 ### The Perpetual Cycle of Samsara
 
-Writer George Saunders captures this ancient insight in remarkably clear, modern terms in his essay "The Incredible Buddha Boy"[^2]:
+Writer George Saunders captures this ancient insight in remarkably clear, modern terms in his essay "The Incredible Buddha Boy"[^3]:
 
 >The mind is a machine that is constantly asking: What would I prefer? Close your eyes, refuse to move, and watch what your mind does. What it does is become discontent with that-which-is. A desire arises, you satisfy that desire, and another arises in its place. This wanting and rewanting is an endless cycle for which, turns out, there is already a name: samsara. Samsara is at the heart of the vast human carnival: greed, neurosis, mad ambition, adultery, crimes of passion...and all of this takes place because we believe we will be made happy once our desires have been satisfied.
 
@@ -86,7 +86,7 @@ The practice is not to eliminate these reactions immediately, but to see them cl
 
 Writer Amy Krouse Rosenthal offered a simple instruction for understanding what you should do with your life:
 
->Pay attention to what you pay attention to.[^3]
+>Pay attention to what you pay attention to.[^4]
 
 This same advice can also apply to Right View, as it can help us understand where our attention is focused, and before we can see the patterns that create suffering, we need to notice where our minds habitually go. Do we spend most of our mental energy on worry, planning, or rehashing the past? Simply becoming aware of these attention patterns is the first step toward the clear seeing that Right View requires.
 
@@ -115,8 +115,10 @@ Take a moment to consider:
 
 Throughout today, notice moments of dissatisfaction or stress. Rather than immediately trying to fix or escape these feelings, pause and investigate: "What am I craving right now? What am I resisting?" Simply bringing awareness to these patterns is the beginning of Right View.
 
-[^1]: Tara Brach, *Radical Acceptance: Embracing Your Life with the Heart of a Buddha* (Bantam, 2003).
+[^1]: Dhammacakkappavattana Sutta (Samyutta Nikaya 56.11), which sets out the four truths, the three kinds of craving and the middle way: [https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html](https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html).
 
-[^2]: George Saunders, "The Incredible Buddha Boy," in *The Braindead Megaphone* (Riverhead, 2007).
+[^2]: Tara Brach, *Radical Acceptance: Embracing Your Life with the Heart of a Buddha* (Bantam, 2003).
 
-[^3]: Amy Krouse Rosenthal, quoted by John Green in *The Anthropocene Reviewed: Essays on a Human-Centered Planet* (Dutton, 2021).
+[^3]: George Saunders, "The Incredible Buddha Boy," in *The Braindead Megaphone* (Riverhead, 2007).
+
+[^4]: Amy Krouse Rosenthal, quoted by John Green in *The Anthropocene Reviewed: Essays on a Human-Centered Planet* (Dutton, 2021).

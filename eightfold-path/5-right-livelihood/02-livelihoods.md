@@ -55,7 +55,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 The Effective Altruism movement, associated with philosophers like Peter Singer and William MacAskill, brings valuable perspectives to Right Livelihood. Rather than focusing only on avoiding harm, this approach asks how we might maximize positive impact through career choices.
 
-Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives? This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
+Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives?[^2] This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
 
 For those with options in their career paths, effective altruism suggests three primary approaches:
 
@@ -112,3 +112,5 @@ If your current work situation feels primarily harmful or meaningless, focus ins
 Notice how this conscious orientation toward benefit affects your experience of work. Does bringing awareness to the positive difference you make, however small, shift your relationship with livelihood?
 
 [^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).
+
+[^2]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).

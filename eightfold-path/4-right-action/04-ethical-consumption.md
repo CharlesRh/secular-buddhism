@@ -26,9 +26,9 @@ This balanced approach allows us to engage with ethical consumption as a practic
 
 ### Food Choices and Their Impact
 
-Few consumption choices have more profound effects than what we eat. **Factory farming** subjects billions of sentient beings to intense suffering throughout their lives through extreme confinement that prevents natural behaviors, painful physical alterations without anesthesia, genetics modified for rapid growth that causes chronic pain, slaughter processes that often fail to prevent suffering, and separation of mothers and young in dairy production.
+Few consumption choices have more profound effects than what we eat. **Factory farming** subjects billions of sentient beings to intense suffering throughout their lives through extreme confinement that prevents natural behaviors, painful physical alterations without anesthesia, genetics modified for rapid growth that causes chronic pain, slaughter processes that often fail to prevent suffering, and separation of mothers and young in dairy production.[^1]
 
-The **environmental impacts** of our food system are equally serious. Animal agriculture is a leading cause of greenhouse gas emissions. Industrial farming depletes soil and pollutes waterways. Deforestation for agriculture destroys habitats and biodiversity. Long-distance transportation and refrigeration consume fossil fuels, while food waste contributes to methane emissions and resource depletion.
+The **environmental impacts** of our food system are equally serious. Animal agriculture is a leading cause of greenhouse gas emissions. Industrial farming depletes soil and pollutes waterways. Deforestation for agriculture destroys habitats and biodiversity. Long-distance transportation and refrigeration consume fossil fuels, while food waste contributes to methane emissions and resource depletion.[^2]
 
 We must also consider the **human costs** of food production. Farmworkers often face dangerous conditions and inadequate compensation. Industrial meat processing plants have some of the highest injury rates of any industry. Indigenous and rural communities are displaced for large-scale agricultural operations, and food system workers frequently lack basic labor protections and healthcare.
 
@@ -36,9 +36,9 @@ More beneficial food choices might include reducing or eliminating consumption o
 
 ### Fast Fashion and Clothing Ethics
 
-The clothing industry presents another area where our choices have significant impacts. **Fast fashion** relies on exploitative labor practices where garment workers often receive wages below subsistence level, endure unsafe working conditions that have led to tragedies like the Rana Plaza collapse, and may include child labor in parts of the supply chain. Long hours and abusive conditions are widespread in the industry.
+The clothing industry presents another area where our choices have significant impacts. **Fast fashion** relies on exploitative labor practices where garment workers often receive wages below subsistence level, endure unsafe working conditions that have led to tragedies like the Rana Plaza collapse[^3], and may include child labor in parts of the supply chain. Long hours and abusive conditions are widespread in the industry.
 
-The **environmental toll** of clothing production and disposal is substantial. Textile dyeing is a major source of water pollution. Cotton farming uses intensive pesticides and depletes water resources. Synthetic fabrics shed microplastics with each washing, and fast fashion's rapid cycle sends millions of tons of clothing to landfills annually.
+The **environmental toll** of clothing production and disposal is substantial. Textile dyeing is a major source of water pollution. Cotton farming uses intensive pesticides and depletes water resources. Synthetic fabrics shed microplastics with each washing, and fast fashion's rapid cycle sends millions of tons of clothing to landfills annually.[^4]
 
 More beneficial approaches to clothing might include buying fewer, higher-quality items designed to last; supporting companies with transparent, ethical supply chains; purchasing secondhand clothing to extend useful life; repairing rather than replacing when possible; and choosing natural fibers and durable construction.
 
@@ -80,7 +80,7 @@ The Buddha praised the **lightness that comes from minimal possessions**. Less p
 
 Another dimension of ethical consumption involves redirecting resources toward maximum benefit. The **Effective Altruism** movement, inspired by philosophers like Peter Singer, raises important questions: If we can live comfortably while donating substantially to effective causes, don't we have an ethical obligation to do so? How can we ensure our charitable giving creates the greatest possible benefit? What if reducing consumption to increase giving would do more good than consuming "ethically"?
 
-Singer's "drowning child" thought experiment applies here: If we would ruin our clothes to save a drowning child, why wouldn't we forego unnecessary purchases to save lives through effective charitable giving? This perspective reminds us that ethical consumption isn't just about what we buy, but about what we choose not to buy—and what we do with the resources we save.
+Singer's "drowning child" thought experiment applies here: If we would ruin our clothes to save a drowning child, why wouldn't we forego unnecessary purchases to save lives through effective charitable giving?[^5] This perspective reminds us that ethical consumption isn't just about what we buy, but about what we choose not to buy—and what we do with the resources we save.
 
 ### Practical Steps Toward Ethical Consumption
 
@@ -110,3 +110,13 @@ Take time to consider:
 Choose one category of consumption (food, clothing, technology, etc.) and investigate one product you regularly purchase. Where does it come from and who produces it? What resources does it use and what waste does it generate? What are the working conditions for those involved in its production? What more ethical alternatives might exist? How necessary is this item in your life?
 
 Based on your investigation, make one concrete change—whether finding an alternative, reducing consumption, or simply bringing greater awareness to this area of your life. Remember that ethical consumption is a practice rather than a destination. Each mindful choice is valuable, even if we cannot transform our entire consumption pattern overnight.
+
+[^1]: For estimates of how many animals are factory-farmed, see Our World in Data: [https://ourworldindata.org/how-many-animals-are-factory-farmed](https://ourworldindata.org/how-many-animals-are-factory-farmed).
+
+[^2]: Our World in Data, "Environmental Impacts of Food Production": [https://ourworldindata.org/environmental-impacts-of-food](https://ourworldindata.org/environmental-impacts-of-food).
+
+[^3]: The factory building near Dhaka, Bangladesh, collapsed on April 24, 2013, killing more than 1,100 people. International Labour Organization: [https://webapps.ilo.org/infostories/en-GB/Stories/Country-Focus/rana-plaza%ef%bb%bf](https://webapps.ilo.org/infostories/en-GB/Stories/Country-Focus/rana-plaza%ef%bb%bf).
+
+[^4]: "The Impact of Textile Production and Waste on the Environment," UN Convention to Combat Desertification library: [https://www.unccd.int/resources/unccd-library/impact-textile-production-and-waste-environment-infographic](https://www.unccd.int/resources/unccd-library/impact-textile-production-and-waste-environment-infographic).
+
+[^5]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).

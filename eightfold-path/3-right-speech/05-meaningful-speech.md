@@ -89,7 +89,7 @@ Practicing meaningful speech in digital contexts might involve:
 
 ### Speech as a Limited Resource
 
-The Buddha recognized something modern research confirms: **our attention and energy are limited resources**. Every word we speak or consume either depletes or nourishes these resources.
+The Buddha recognized something modern research confirms: **our attention and energy are limited resources**.[^3] Every word we speak or consume either depletes or nourishes these resources.
 
 Meaningful speech treats words as valuable rather than unlimited or disposable. This perspective naturally leads to:
 - More selective speaking and listening
@@ -152,3 +152,5 @@ Additionally, practice bringing quality attention to your listening. Rather than
 [^1]: Magga-vibhanga Sutta (Samyutta Nikaya 45.8): [https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html](https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html).
 
 [^2]: Dhammapada, verse 100, translated by Acharya Buddharakkhita: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.08.budd.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.08.budd.html).
+
+[^3]: Daniel Kahneman, *Attention and Effort* (Prentice-Hall, 1973), a study of how the mind allocates its limited mental resources.

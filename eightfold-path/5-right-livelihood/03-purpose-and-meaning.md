@@ -56,7 +56,7 @@ These practices don't require additional time but rather a shift in how we engag
 
 The deepest sense of purpose often comes from connecting our work to something beyond ourselves. The Buddhist understanding of interdependence (paticca-samuppada) reminds us that our actions always exist within a web of relationships and consequences.
 
-Developmental psychologist Erik Erikson identified "generativity"—contributing to the well-being of future generations—as a key element of adult psychological health. Work that allows us to express this generative impulse often brings profound satisfaction, whether through teaching, creating lasting value, mentoring others, or contributing to causes that will bear fruit beyond our lifetime.
+Developmental psychologist Erik Erikson identified "generativity"—contributing to the well-being of future generations—as a key element of adult psychological health.[^3] Work that allows us to express this generative impulse often brings profound satisfaction, whether through teaching, creating lasting value, mentoring others, or contributing to causes that will bear fruit beyond our lifetime.
 
 This orientation toward contribution can transform even difficult work circumstances. A healthcare worker enduring a broken system finds meaning in each patient treated with dignity. A teacher working with limited resources draws purpose from students whose lives are changed. A person in a seemingly mundane job discovers significance in maintaining systems that others depend upon.
 
@@ -108,3 +108,5 @@ Afterward, reflect: Did bringing mindfulness change your experience of this task
 [^1]: "Is this Japanese concept the secret to a long, happy, meaningful life?" World Economic Forum, August 2017: [https://weforum.org/stories/2017/08/is-this-japanese-concept-the-secret-to-a-long-life](https://weforum.org/stories/2017/08/is-this-japanese-concept-the-secret-to-a-long-life).
 
 [^2]: Andrés Zuzunaga created the original diagram of purpose in 2011, and Marc Winn relabelled it "ikigai" in 2014. See "Ikigai Misunderstood and the Origin of the Ikigai Venn Diagram," Ikigai Tribe: [https://ikigaitribe.com/ikigai/ikigai-misunderstood/](https://ikigaitribe.com/ikigai/ikigai-misunderstood/).
+
+[^3]: Erik H. Erikson, *Childhood and Society* (Norton, 1950). See also: [https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html](https://www.simplypsychology.org/erikson-generativity-vs-stagnation.html).
