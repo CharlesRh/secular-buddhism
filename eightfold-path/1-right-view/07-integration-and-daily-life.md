@@ -9,7 +9,7 @@ Right View isn't meant to be an abstract philosophy but a practical lens through
 
 ### The Gradual Development of Right View
 
-The Buddha described Right View as developing through three stages:
+Buddhist tradition describes three kinds of wisdom, each building on the one before.[^1] They offer a helpful way to see how Right View develops:
 
 **1. Received Wisdom** (*suta-mayā paññā*)
 This is understanding gained from learning the teachings—reading, listening to talks, or discussing with others. While important, this level of understanding doesn't yet transform our lives deeply.
@@ -48,7 +48,7 @@ At the same time, each aspect of the path deepens our understanding of Right Vie
 
 Paradoxically, an important aspect of Right View is holding our views—even Buddhist ones—lightly. The Buddha warned against clinging to views, even correct ones. When we grasp tightly to concepts, they become rigid positions rather than liberating insights.
 
-As the Chinese Zen master Seng-ts'an wrote: "Do not search for the truth; only cease to cherish opinions."[^1]
+As the Chinese Zen master Seng-ts'an wrote: "Do not search for the truth; only cease to cherish opinions."[^2]
 
 ### Practical Reflection
 
@@ -65,4 +65,6 @@ Set an intention to bring one aspect of Right View into each day in the coming w
 
 As we conclude our exploration of Right View, we prepare to move into Week 2, where we'll explore Right Intention. While Right View provides the framework for understanding, Right Intention connects this understanding with our motivation and purpose. Together, they form the wisdom aspect of the Eightfold Path.
 
-[^1]: Seng-ts'an, *Hsin Hsin Ming*, translated by Richard B. Clarke: [https://home.csulb.edu/~wweinste/HsinHsinMing.html](https://home.csulb.edu/~wweinste/HsinHsinMing.html).
+[^1]: Bhikkhu Anālayo, "Hearing, Reflection, and Cultivation: Relating the Three Types of Wisdom to Mindfulness," *Religions* 12, no. 6 (2021): [https://mdpi.com/2077-1444/12/6/441](https://mdpi.com/2077-1444/12/6/441).
+
+[^2]: Seng-ts'an, *Hsin Hsin Ming*, translated by Richard B. Clarke: [https://home.csulb.edu/~wweinste/HsinHsinMing.html](https://home.csulb.edu/~wweinste/HsinHsinMing.html).
