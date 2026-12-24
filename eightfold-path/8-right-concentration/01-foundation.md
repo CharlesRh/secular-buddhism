@@ -23,6 +23,8 @@ Right Concentration serves several essential functions on the path:
 - Develops equanimity that supports compassionate action
 - Offers refuge from the constant agitation of everyday consciousness
 
+Week 7 explained [why we meditate](../7-right-mindfulness/01-the-foundation.md#why-we-meditate) and how calm and insight work together. The [Meditation Cheat Sheet](../../meditation.md) sums up both on one page.
+
 ### How Concentration Builds on Mindfulness
 
 Last week's exploration of Right Mindfulness established the foundation for this week's concentration practice. While mindfulness involves maintaining present-moment awareness with whatever arises, concentration takes this a step further by developing sustained attention with a chosen object.

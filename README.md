@@ -101,7 +101,7 @@ Each lesson includes:
 
 - [Eightfold Path Summary](overview-tldr.md) - A concise overview of the path
 - [The Eightfold Path on One Page](eightfold-path-one-page.pdf) - A one-page PDF to download and print
-- [Noting Practice Cheat Sheet](noting.md) - A handy guide for noting practice
+- [Meditation Cheat Sheet](meditation.md) - Why we meditate, how to do it, and how to note
 
 ## About
 

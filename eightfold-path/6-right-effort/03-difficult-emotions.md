@@ -52,7 +52,7 @@ Different emotions may call for slightly different applications of Right Effort 
 Anger often contains energy that wants to move outward in action. After recognizing and allowing anger, investigate what boundary may have been crossed or what value feels threatened. The non-identification step becomes especially important with anger, as it can feel so compelling and "right" that we easily become identified with it.
 
 **Working with Fear and Anxiety:**
-Fear often involves anticipating future threats that may not materialize. When investigating fear, distinguish between realistic caution about present circumstances and anxiety about imagined futures. Ground yourself in present-moment sensations to counteract fear's tendency to pull you into "what if" thinking.
+Fear often involves anticipating future threats that may not materialize. When investigating fear, distinguish between realistic caution about present circumstances and anxiety about imagined futures. Ground yourself in present-moment sensations to counteract fear's tendency to pull you into "what if" thinking. One way is to name five things you see, four you hear, and three you can touch. Then ask what you can actually control right now, and start there.
 
 **Working with Sadness and Grief:**
 Sadness often needs more time in the "Allow" phase than other emotions. Our culture often rushes us through grief, but sadness frequently contains important processing that needs to happen. Give sadness space without trying to fix or accelerate it.
