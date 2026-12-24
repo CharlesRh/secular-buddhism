@@ -61,7 +61,7 @@ Beyond direct animal suffering, factory farming:[^3]
 - Contributes to antibiotic resistance and pandemic risk
 - Uses resources that could feed people directly to produce much smaller amounts of animal food
 
-Thich Nhat Hanh addressed this directly: "By eating meat, we share responsibility for causing climate change, the devastation of our forests, and the poisoning of our air and water. The simple act of becoming a vegetarian will make a difference in the health of our planet."
+Thich Nhat Hanh addressed this directly: "By eating meat we share the responsibility of climate change, the destruction of our forests, and the poisoning of our air and water. The simple act of becoming a vegetarian can make a difference in the health of our planet."[^4]
 
 This statement isn't about imposing absolute rules but inviting us to see the connections between our daily choices and their wider impacts.
 
@@ -182,3 +182,5 @@ Remember that the goal isn't perfection but greater awareness and gradual alignm
 [^2]: Stuart L. Pimm et al., "The Biodiversity of Species and Their Rates of Extinction, Distribution, and Protection," *Science*, May 2014: [https://doi.org/10.1126/science.1246752](https://doi.org/10.1126/science.1246752).
 
 [^3]: Our World in Data, "Environmental Impacts of Food Production": [https://ourworldindata.org/environmental-impacts-of-food](https://ourworldindata.org/environmental-impacts-of-food).
+
+[^4]: Thich Nhat Hanh, *The World We Have: A Buddhist Approach to Peace and Ecology* (Parallax Press, 2008).
