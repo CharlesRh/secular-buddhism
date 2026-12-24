@@ -33,7 +33,7 @@ for (const f of pages) {
   const source = f === 'index.html' ? 'README.md' : f.replace(/\.html$/, '.md')
   let want = plain(fs.readFileSync(path.join(root, source), 'utf8').replace(/\r\n/g, '\n'))
   const h = html[f]
-  let got = visible(h.match(/<hgroup>[\s\S]*?<\/hgroup>/)[0] + h.match(/<main>[\s\S]*<\/main>/)[0])
+  let got = visible(h.match(/<main>[\s\S]*<\/main>/)[0])
   if (source.startsWith('eightfold-path/')) {
     // The course name sits in the top bar, and the "Week N, Day N: Factor - Title" line is split in two
     const course = visible(h.match(/<nav class="bar"[^>]*>(<a [\s\S]*?<\/a>)/)[1])

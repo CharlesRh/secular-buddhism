@@ -67,11 +67,11 @@ const wheel = filled => {
 const groups = { 1: 'Wisdom', 3: 'Ethics', 6: 'Mental Training' }
 const tree = from => {
   const a = (file, title) => `<a href="${link(from, file)}"${file === from ? ' aria-current="page"' : ''}>${esc(title)}</a>`
-  return '<div class="tree">' + weeks.map(w => {
+  return '<div class="tree">' + a('README.md', 'Home') + weeks.map(w => {
     const here = w.days.some(d => d.file === from)
     return (groups[w.n] ? `<p>${groups[w.n]}</p>` : '') +
       `<details${here ? ' class="now" open' : ''}><summary>${w.n}. ${esc(w.name)}</summary><ol>${w.days.map(d => `<li>${a(d.file, d.title)}</li>`).join('')}</ol></details>`
-  }).join('') + '<p>Resources</p>' + extras.map(e => a(e.file, e.title)).join('') + '</div>'
+  }).join('') + '<p>Resources</p>' + extras.filter(e => e.file.endsWith('.md')).map(e => a(e.file, e.title)).join('') + '</div>'
 }
 const footer = file => {
   const i = lessons.findIndex(l => l.file === file), next = lessons[i + 1], prev = lessons[i - 1], here = lessons[i]
@@ -115,11 +115,11 @@ function page(file) {
 <link rel="icon" type="image/svg+xml" href="${up}icon.svg">
 <link rel="stylesheet" href="${up}style.css"></head><body>
 <header class="top">
-<nav class="bar" aria-label="Course"><a href="${link(file, 'README.md')}">${COURSE}</a><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
-<div class="hero">${wheel(lesson ? lesson.week.n : 0)}<hgroup>${eyebrow ? `<p>${md.renderInline(eyebrow)}</p>` : ''}<h1>${md.renderInline(title)}</h1></hgroup></div>
+<nav class="bar" aria-label="Course"><a href="${link(file, 'README.md')}">${wheel(lesson ? lesson.week.n : 0)}<span>${COURSE}</span></a><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
 </header>
 <div class="page"><nav class="side" aria-label="Lessons">${tree(file)}</nav>
 <main>
+<hgroup>${eyebrow ? `<p>${md.renderInline(eyebrow)}</p>` : ''}<h1>${md.renderInline(title)}</h1></hgroup>
 ${body}</main></div>
 ${footer(file)}
 </body></html>
