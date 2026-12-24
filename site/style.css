@@ -79,7 +79,6 @@ h1{margin:0;font:400 clamp(1.375rem,3vw,1.75rem)/1.2 var(--font);text-wrap:balan
 .search form{position:sticky;top:0;display:flex;align-items:center;gap:16px;background:var(--bg);border-bottom:1px solid var(--line)}
 .search input{flex:1;height:60px;padding:0;border:0;outline:0;background:none;color:inherit;font:400 1.125rem var(--font);appearance:none}
 .search input::placeholder{color:var(--soft);opacity:1}
-.search input::-webkit-search-cancel-button{display:none}
 .search button{min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:400 .9375rem var(--font);cursor:pointer}
 .search p{margin:12px 0 0;color:var(--soft);font-size:.875rem}
 .search p:empty{display:none}
