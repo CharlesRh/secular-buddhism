@@ -38,7 +38,7 @@ The Buddha taught *mudita*—sympathetic joy—as the natural companion to goodw
 Our commitment to harmlessness finds immediate application in relationships:
 
 **Skillful Communication**
-The Buddha taught that speech should be true, helpful, kind, timely, and spoken with goodwill. Before speaking, we can ask ourselves: "Will these words create greater harmony or greater suffering?"
+The Buddha taught that speech should be true, helpful, kind, timely, and spoken with goodwill.[^1] Before speaking, we can ask ourselves: "Will these words create greater harmony or greater suffering?"
 
 **Conflict Resolution**
 Even in disagreement, we can maintain our commitment to non-harm by:
@@ -96,3 +96,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Choose one relationship that will be part of your day today. Before interacting with this person, take a moment to set your intention. During the interaction, notice any challenges to maintaining that intention. Afterward, reflect on what you learned about yourself and your patterns.
+
+[^1]: Vaca Sutta (Anguttara Nikaya 5.198): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.198.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.198.than.html).

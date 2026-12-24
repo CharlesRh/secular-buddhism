@@ -9,7 +9,7 @@ The Buddha didn't teach mindfulness as something we do for twenty minutes and th
 
 Thich Nhat Hanh captured this beautifully in *The Miracle of Mindfulness*:
 
-> While washing the dishes one should only be washing the dishes, which means that while washing the dishes one should be completely aware of the fact that one is washing the dishes... The fact that I am standing there and washing these bowls is a wondrous reality. I'm being completely myself, following my breath, conscious of my presence, and conscious of my thoughts and actions. There's no way I can be tossed around mindlessly like a bottle slapped here and there on the waves.
+> While washing the dishes one should only be washing the dishes, which means that while washing the dishes one should be completely aware of the fact that one is washing the dishes... The fact that I am standing there and washing these bowls is a wondrous reality. I'm being completely myself, following my breath, conscious of my presence, and conscious of my thoughts and actions. There's no way I can be tossed around mindlessly like a bottle slapped here and there on the waves.[^1]
 
 ### Household Tasks as Meditation
 
@@ -51,7 +51,7 @@ In slow, formal walking meditation, we coordinate steps with breathing and maint
 
 This practice then extends to normal-speed walking throughout the day. While we might not coordinate breath and steps in the same detailed way, we can maintain awareness of walking as a physical process—feeling the coordination of muscles, the shift of weight, the contact between feet and ground.
 
-Thich Nhat Hanh often taught: "Walk as if you are kissing the Earth with your feet." This poetic instruction reminds us that walking can be an expression of care and connection rather than merely a way to get from one place to another.
+Thich Nhat Hanh often taught: "Walk as if you are kissing the Earth with your feet."[^2] This poetic instruction reminds us that walking can be an expression of care and connection rather than merely a way to get from one place to another.
 
 ### Maintaining Awareness During Challenging Interactions
 
@@ -90,3 +90,7 @@ For each chosen activity:
 **End-of-day reflection**: Notice how bringing mindfulness to routine activities affected your overall sense of presence and contentment. Which activities felt most natural for mindful engagement? Which were most challenging?
 
 Remember that informal mindfulness practice isn't about perfection but about gradually extending moments of presence throughout your day. Each time you remember to return attention to your immediate experience, you strengthen the capacity for sustained awareness that supports both wisdom and compassion.
+
+[^1]: Thich Nhat Hanh, *The Miracle of Mindfulness: An Introduction to the Practice of Meditation* (Beacon Press).
+
+[^2]: Thich Nhat Hanh, *Peace Is Every Step: The Path of Mindfulness in Everyday Life* (Bantam, 1991).

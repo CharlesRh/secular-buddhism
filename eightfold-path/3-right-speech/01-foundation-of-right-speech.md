@@ -15,7 +15,7 @@ Our words shape our reality in several ways:
 - They establish our reputation and how others perceive us
 - They contribute to the broader social atmosphere
 
-The Buddha recognized that speech can be a source of tremendous suffering or profound healing. In the Buddhist suttas (such as AN 5.198 and AN 10.176), he explains that truly beneficial speech must be spoken truthfully, affectionately, and at the right time. Ultimately, it should stem from a mind of goodwill and be used intentionally to heal divisions, cement relationships, and build social harmony.
+The Buddha recognized that speech can be a source of tremendous suffering or profound healing. In the Buddhist suttas (such as [AN 5.198](https://www.accesstoinsight.org/tipitaka/an/an05/an05.198.than.html) and [AN 10.176](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html)), he explains that truly beneficial speech must be spoken truthfully, affectionately, and at the right time. Ultimately, it should stem from a mind of goodwill and be used intentionally to heal divisions, cement relationships, and build social harmony.
 
 ### The Four Aspects of Right Speech
 
@@ -45,7 +45,7 @@ The Buddha outlined Right Speech in terms of four restraints and their positive 
 
 While truthfulness is fundamental to Right Speech, the Buddha emphasized that not everything true should be spoken. He offered additional criteria:
 
->"Monks, a statement endowed with five factors is well-spoken, not ill-spoken. It is blameless & unfaulted by knowledgeable people. Which five? It is spoken at the right time. It is spoken in truth. It is spoken affectionately. It is spoken beneficially. It is spoken with a mind of good-will." — *Anguttara Nikaya 5.198 (Vaca Sutta)*
+>"Monks, a statement endowed with five factors is well-spoken, not ill-spoken. It is blameless & unfaulted by knowledgeable people. Which five? It is spoken at the right time. It is spoken in truth. It is spoken affectionately. It is spoken beneficially. It is spoken with a mind of good-will." — [*Anguttara Nikaya 5.198 (Vaca Sutta)*](https://www.accesstoinsight.org/tipitaka/an/an05/an05.198.than.html)
 
 This nuanced approach recognizes that communication involves more than just factual accuracy—it requires sensitivity to context, impact, and purpose.
 

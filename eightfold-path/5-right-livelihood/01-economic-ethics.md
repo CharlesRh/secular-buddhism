@@ -16,7 +16,7 @@ The Buddha recognized the central importance of livelihood when he included it a
 
 ### The Traditional Framework
 
-In its traditional formulation, Right Livelihood involved avoiding occupations that directly caused harm to other beings. The Buddha specifically mentioned five types of livelihood to avoid:
+In its traditional formulation, Right Livelihood involved avoiding occupations that directly caused harm to other beings. The Buddha specifically mentioned five types of livelihood to avoid:[^1]
 
 1. Trading in weapons and instruments of killing
 2. Trading in living beings
@@ -28,7 +28,7 @@ These guidelines reflected the economic context of the Buddha's time while estab
 
 As he taught to the layperson Dīghajānu:
 
->"There are these four qualities leading to a lay person's happiness and well-being in this life itself. Which four? Being accomplished in initiative, being accomplished in protection, having good spiritual friends, and maintaining a balanced livelihood."
+>"There are these four qualities leading to a lay person's happiness and well-being in this life itself. Which four? Being accomplished in initiative, being accomplished in protection, having good spiritual friends, and maintaining a balanced livelihood."[^2]
 
 This balanced livelihood (*sama-jīvika*) meant earning and managing one's resources in ways that avoided both extreme luxury and impoverishment, while creating conditions for the development of wisdom and compassion.
 
@@ -129,3 +129,7 @@ Take a moment to consider:
 Today, bring conscious awareness to your work (or other economic activity if you're not employed). Choose one routine task and approach it with full presence—noticing physical sensations, emotions, thoughts, and impacts as you engage. If you're not currently employed, bring this same awareness to how you use and manage resources.
 
 At day's end, reflect: How did bringing greater awareness affect your experience of work? What insights emerged about your relationship with livelihood? Where do you see opportunities to align your economic participation more fully with your values?
+
+[^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).
+
+[^2]: Dighajanu Sutta (Anguttara Nikaya 8.54): [https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html](https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

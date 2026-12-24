@@ -13,7 +13,7 @@ Sustainable engagement means working in ways that you can maintain over time wit
 
 Many people fall into one of two extremes: either driving themselves relentlessly in the belief that constant busyness equals value, or disengaging from work entirely due to burnout or dissatisfaction. The Middle Way suggests neither extreme serves us well.
 
-The Buddha compared spiritual practice to tuning a stringed instrument—the strings must be neither too tight (causing them to snap) nor too loose (preventing them from producing music). Our engagement with work requires similar tuning.
+The Buddha compared spiritual practice to tuning a stringed instrument—the strings must be neither too tight (causing them to snap) nor too loose (preventing them from producing music).[^1] Our engagement with work requires similar tuning.
 
 ### The Myth of Separation
 
@@ -94,3 +94,5 @@ Commit to trying this boundary for just one week, then notice:
 - What adjustments might make it more sustainable?
 
 Remember that creating sustainable engagement is an ongoing practice, not a one-time fix. Like the Buddha's teaching on the middle way, it requires continuous adjustment based on changing circumstances and deeper understanding of what truly supports your well-being.
+
+[^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).

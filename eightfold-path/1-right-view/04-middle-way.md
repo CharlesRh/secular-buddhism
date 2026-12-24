@@ -43,7 +43,7 @@ Even our understanding of Right View itself benefits from the Middle Way approac
 - We don't dismiss the value of clear understanding
 - We hold our views lightly, using them as tools for liberation rather than objects of attachment
 
-As the Buddha taught in the Alagaddupama Sutta, his teaching is like a raft—useful for crossing the river but not meant to be carried once we reach the other shore.
+As the Buddha taught in the Alagaddupama Sutta, his teaching is like a raft—useful for crossing the river but not meant to be carried once we reach the other shore.[^1]
 
 ### Finding Your Own Middle Way
 
@@ -64,3 +64,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, notice when you're pulled toward extremes—whether in viewpoints, emotional reactions, or behaviors. When you notice an extreme, pause and ask: "What would the Middle Way look like here?" See if you can find a more balanced response.
+
+[^1]: Alagaddupama Sutta (Majjhima Nikaya 22): [https://accesstoinsight.org/tipitaka/mn/mn.022.than.html](https://accesstoinsight.org/tipitaka/mn/mn.022.than.html).

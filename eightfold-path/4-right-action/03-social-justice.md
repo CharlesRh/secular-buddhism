@@ -88,7 +88,7 @@ In a [conversation with Rachel Martin](https://www.npr.org/2026/01/01/nx-s1-5341
 
 Thich Nhat Hanh coined the term "Engaged Buddhism" during the Vietnam War to describe a practice that addresses social suffering directly:
 
->"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."
+>"When bombs begin to fall on people, you cannot stay in the meditation hall all of the time. Meditation is about the awareness of what is going on—not only in your body and in your feelings, but all around you."[^1]
 
 Engaged Buddhism recognizes that:
 - Individual transformation and social transformation are interdependent
@@ -107,7 +107,7 @@ Effective action requires understanding the complex causes of social suffering r
 This includes those who suffer from injustice and those whose actions contribute to harmful systems, recognizing that all are caught in conditions they didn't create alone.
 
 **Non-Violent Means**
-The Buddha taught that hatred cannot end hatred. Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
+The Buddha taught that hatred cannot end hatred.[^2] Social justice work grounded in Buddhist practice seeks transformation without dehumanizing any person.
 
 **The Middle Way Between Passivity and Aggression**
 Buddhist ethics rejects both complacent acceptance of injustice and reactive aggression that creates new forms of harm.
@@ -211,3 +211,7 @@ Choose one social issue you care about and spend 15 minutes learning more about 
 - What is one concrete step you could take, however small, to respond more skillfully?
 
 Remember that like all aspects of the path, socially engaged Right Action is a practice—not perfect action all at once, but a continual process of learning, growing, and aligning our lives more fully with our deepest values of compassion and non-harm.
+
+[^1]: Thich Nhat Hanh, interviewed by John Malkin, "In Engaged Buddhism, Peace Begins with You," *Lion's Roar*, July 2003: [https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/](https://lionsroar.com/in-engaged-buddhism-peace-begins-with-you/).
+
+[^2]: Dhammapada, verse 5, translated by Gil Fronsdal in "The Buddha's Poem of Peace": [https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/](https://www.insightmeditationcenter.org/books-articles/the-buddhas-poem-of-peace/).

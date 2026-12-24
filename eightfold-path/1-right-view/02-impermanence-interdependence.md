@@ -21,7 +21,7 @@ Yet despite this obvious truth, we often live as though things were permanent. W
 
 In a [conversation](https://dynamic.wakingup.com/pack/PKC4680?source=content%20share&share_id=BF183365&code=SC04C8A7A) with Dan Harris and Sam Harris regarding The Eightfold Path, Joseph Goldstein offers a particularly vivid way to understand impermanence through an unusual English phrase: "things always becoming otherwise." This captures the active, continuous nature of change that the word "impermanence" sometimes misses—recognizing that in every moment, everything is actively becoming something different.
 
-This insight reflects ancient wisdom found across traditions. Persian Sufi poets in the 12th century captured this same truth in the phrase "this too shall pass," telling the story of a king who sought a ring inscription that would make him happy when sad and humble when proud. The simple phrase reminded him that all states—whether joyful or painful—are temporary, flow like water through our hands. What these teachings point to isn't just philosophical abstraction but a practical understanding of how life unfolds moment by moment. You can't step into the same river twice.
+This insight reflects ancient wisdom found across traditions. Persian Sufi poets in the 12th century captured this same truth in the phrase "this too shall pass,"[^1] telling the story of a king who sought a ring inscription that would make him happy when sad and humble when proud. The simple phrase reminded him that all states—whether joyful or painful—are temporary, flow like water through our hands. What these teachings point to isn't just philosophical abstraction but a practical understanding of how life unfolds moment by moment. You can't step into the same river twice.
 
 Building on this understanding of constant change, Goldstein connects impermanence to a more practical understanding of suffering. Rather than translating dukkha simply as "suffering," he offers: "the inevitability of unwanted experiences." We suffer not because painful things happen, but because we resist the constant "otherwise-ness" of experience.
 
@@ -95,3 +95,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, notice moments of change—subtle shifts in your body, emotions, thoughts, or environment. When you notice change, gently remind yourself: "This is the nature of all experience." See if this awareness brings a sense of spaciousness or ease.
+
+[^1]: The phrase and the ring story are traced to the poets Sanai and Attar of Nishapur in "This too shall pass," Wikipedia: [https://en.wikipedia.org/wiki/This_too_shall_pass](https://en.wikipedia.org/wiki/This_too_shall_pass).

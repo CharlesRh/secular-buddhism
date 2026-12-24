@@ -42,13 +42,13 @@ When people first encounter these teachings, they sometimes conclude that Buddhi
 
 As the psychologist and author Tara Brach observes:
 
->"The boundary to what we can accept is the boundary to our freedom."
+>"The boundary to what we can accept is the boundary to our freedom."[^1]
 
 Right View asks us to accept the reality of *dukkha* not as a form of defeat, but as the necessary starting point for genuine liberation.
 
 ### The Perpetual Cycle of Samsara
 
-Writer George Saunders captures this ancient insight in remarkably clear, modern terms in his essay "The Incredible Buddha Boy":
+Writer George Saunders captures this ancient insight in remarkably clear, modern terms in his essay "The Incredible Buddha Boy"[^2]:
 
 >The mind is a machine that is constantly asking: What would I prefer? Close your eyes, refuse to move, and watch what your mind does. What it does is become discontent with that-which-is. A desire arises, you satisfy that desire, and another arises in its place. This wanting and rewanting is an endless cycle for which, turns out, there is already a name: samsara. Samsara is at the heart of the vast human carnival: greed, neurosis, mad ambition, adultery, crimes of passion...and all of this takes place because we believe we will be made happy once our desires have been satisfied.
 
@@ -114,3 +114,7 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, notice moments of dissatisfaction or stress. Rather than immediately trying to fix or escape these feelings, pause and investigate: "What am I craving right now? What am I resisting?" Simply bringing awareness to these patterns is the beginning of Right View.
+
+[^1]: Tara Brach, *Radical Acceptance: Embracing Your Life with the Heart of a Buddha* (Bantam, 2003).
+
+[^2]: George Saunders, "The Incredible Buddha Boy," in *The Braindead Megaphone* (Riverhead, 2007).

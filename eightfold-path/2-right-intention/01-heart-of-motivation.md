@@ -36,7 +36,7 @@ This is the intention to act in ways that reduce rather than increase suffering.
 
 In Buddhist psychology, intention is understood as the crucial factor that shapes our actions and their consequences. As the Buddha taught:
 
->"It is intention (*cetana*) that I call karma. Having formed the intention, one performs actions by body, speech, and mind."
+>"It is intention (*cetana*) that I call karma. Having formed the intention, one performs actions by body, speech, and mind."[^1]
 
 Our intentions:
 - Direct our attention toward certain experiences
@@ -76,3 +76,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, pause briefly before activities and set a conscious intention. This doesn't need to be elaborate—simply ask yourself, "What is my intention for this conversation/meeting/meal/task?" Notice how this awareness influences your experience and actions.
+
+[^1]: Nibbedhika Sutta (Anguttara Nikaya 6.63): [https://www.accesstoinsight.org/tipitaka/an/an06/an06.063.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.063.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

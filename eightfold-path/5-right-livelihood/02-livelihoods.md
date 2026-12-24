@@ -5,7 +5,7 @@
 
 Yesterday we established the foundation of Right Livelihood as an essential part of the Buddha's Eightfold Path. Today we'll explore what makes certain forms of work harmful or beneficial, recognizing that most modern livelihoods exist on a spectrum rather than fitting neatly into either category.
 
-The Buddha's original guidance was both clear and practical. He advised against five specific trades: dealing in weapons, human beings, meat, intoxicants, and poisons. These guidelines emerged from a fundamental principle that remains relevant today: our work should not directly cause suffering to other beings. The Buddha recognized that how we earn our living isn't merely a practical matter but a profound ethical choice that shapes both our own development and the world around us.
+The Buddha's original guidance was both clear and practical. He advised against five specific trades: dealing in weapons, human beings, meat, intoxicants, and poisons.[^1] These guidelines emerged from a fundamental principle that remains relevant today: our work should not directly cause suffering to other beings. The Buddha recognized that how we earn our living isn't merely a practical matter but a profound ethical choice that shapes both our own development and the world around us.
 
 As we apply these ancient teachings to contemporary contexts, we need both discernment about the nature of harm in modern economies and vision for what truly beneficial livelihood might look like. This exploration isn't about creating rigid categories of "acceptable" and "unacceptable" work but about understanding impacts and making the most ethical choices available while working toward better alternatives.
 
@@ -110,3 +110,5 @@ Today, identify one aspect of your work (or other economic activity) that create
 If your current work situation feels primarily harmful or meaningless, focus instead on one small way you could incorporate more beneficial activity into your day, even outside formal employment. This might be as simple as a genuinely helpful interaction with a colleague or a small act of care in your household or community.
 
 Notice how this conscious orientation toward benefit affects your experience of work. Does bringing awareness to the positive difference you make, however small, shift your relationship with livelihood?
+
+[^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).

@@ -7,7 +7,7 @@ Today we explore the third aspect of Right Intention: harmlessness (*avihimsa*).
 
 The Buddha placed great emphasis on non-harm (*ahimsa*) as a cornerstone of spiritual practice:
 
->"All beings tremble before danger, all fear death. When a man considers this, he does not kill or cause to kill. All beings fear before danger, life is dear to all. When a man considers this, he does not kill or cause to kill."
+>"All beings tremble before danger, all fear death. When a man considers this, he does not kill or cause to kill. All beings fear before danger, life is dear to all. When a man considers this, he does not kill or cause to kill."[^1]
 
 ### Harmlessness as Active Compassion
 
@@ -59,9 +59,9 @@ True compassion includes:
 
 ### Cultivating Harmlessness Through Empathy
 
-One of the most powerful ways to develop harmlessness is through empathy—the capacity to feel with others.[^1] The Buddha taught a practice called "considering oneself as similar to others":
+One of the most powerful ways to develop harmlessness is through empathy—the capacity to feel with others.[^2] The Buddha taught a practice called "considering oneself as similar to others":
 
->"For a state that is not pleasant or delightful to me must be so to him also; and a state that is not pleasing or delightful to me, how could I inflict that upon another?"
+>"For a state that is not pleasant or delightful to me must be so to him also; and a state that is not pleasing or delightful to me, how could I inflict that upon another?"[^3]
 
 This reflective practice helps us naturally refrain from harm without the need for rigid rules.
 
@@ -86,4 +86,8 @@ Take a moment to consider:
 
 Throughout today, before speaking or acting, pause briefly and ask yourself: "Is what I'm about to do or say going to increase or decrease suffering?" Notice the impact of bringing this question into your awareness, especially in challenging situations.
 
-[^1]: For more on the neuroscience of empathy and compassion, see "How to Train the Compassionate Brain" by the Greater Good Science Center: [https://greatergood.berkeley.edu/article/item/how_to_train_the_compassionate_brain](https://greatergood.berkeley.edu/article/item/how_to_train_the_compassionate_brain)
+[^1]: Dhammapada, verses 129–130: [https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.than.html](https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+
+[^2]: For more on the neuroscience of empathy and compassion, see "How to Train the Compassionate Brain" by the Greater Good Science Center: [https://greatergood.berkeley.edu/article/item/how_to_train_the_compassionate_brain](https://greatergood.berkeley.edu/article/item/how_to_train_the_compassionate_brain)
+
+[^3]: Veludvareyya Sutta (Samyutta Nikaya 55.7): [https://dhammatalks.org/suttas/SN/SN55_7.html](https://dhammatalks.org/suttas/SN/SN55_7.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

@@ -37,7 +37,7 @@ Seeds that create well-being when cultivated include loving-kindness and goodwil
 
 ### The Balance of Effort
 
-One crucial aspect of Right Effort is finding the appropriate level of engagement—neither too much nor too little. The Buddha used the metaphor of tuning a stringed instrument: if the strings are too tight, they'll snap; if too loose, they won't produce music.
+One crucial aspect of Right Effort is finding the appropriate level of engagement—neither too much nor too little. The Buddha used the metaphor of tuning a stringed instrument: if the strings are too tight, they'll snap; if too loose, they won't produce music.[^1]
 
 Excessive effort manifests as forcing, straining, becoming rigid in practice, burning out from overexertion, or becoming frustrated when change doesn't happen quickly. This approach actually impedes progress by creating tension and resistance.
 
@@ -82,3 +82,5 @@ Look for at least one opportunity to water your chosen wholesome seed. This coul
 At day's end, reflect on what you learned about applying effort to the seeds in your mind. Notice that this practice doesn't require dramatic changes—small, conscious adjustments in which seeds we water can create significant improvements in our daily experience.
 
 Right Effort is ultimately about taking responsibility for tending the garden of our minds while maintaining realistic expectations about the pace of growth. It's a practice of gentle persistence, sustainable engagement, and growing awareness of which seeds create suffering and which create peace.
+
+[^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).
