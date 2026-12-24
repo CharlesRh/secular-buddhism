@@ -57,7 +57,7 @@ When discussing Right Livelihood, we must acknowledge a crucial reality: livelih
 - Responsibilities to dependents that may necessitate certain income levels
 - Health and ability factors that affect work capacity
 
-These realities challenge simplistic judgments about individual livelihood choices. As labor historian Gabriel Winant observes in "The Next Shift," a worker at a cigarette factory or in a coal mine isn't necessarily less ethical than a solar panel installer or organic farmer—they may simply have different options available given their circumstances.
+These realities challenge simplistic judgments about individual livelihood choices. As Thich Nhat Hanh wrote, "Right livelihood has ceased to be a purely personal matter. It is our collective karma."[^3] A worker at a cigarette factory or in a coal mine isn't necessarily less ethical than a solar panel installer or organic farmer—they may simply have different options available given their circumstances.
 
 This structural perspective doesn't absolve us of responsibility but contextualizes it. It shifts our focus from purity-based judgments to questions of how we can make the most ethical choices within our constraints while working to transform systems that limit ethical options for all.
 
@@ -133,3 +133,5 @@ At day's end, reflect: How did bringing greater awareness affect your experience
 [^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).
 
 [^2]: Dighajanu Sutta (Anguttara Nikaya 8.54): [https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html](https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+
+[^3]: Thich Nhat Hanh, "The Art of Living," in *Mindfulness and Meaningful Work: Explorations in Right Livelihood* (Parallax Press, 1994), reprinted by the [Still Water Mindfulness Practice Center](https://www.stillwatermpc.org/dharma-topics/right_livelihood_and_the_art_of_living/).
