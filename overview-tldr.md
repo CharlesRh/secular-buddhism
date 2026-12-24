@@ -80,7 +80,7 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 - Let the mind settle like sediment in water
 - *Daily practice: Sit quietly for 5+ minutes, following your breath*
 
-> *"Meditation is not about fixing yourself, because you're not broken. It's about discovering who you really are."* — Contemporary Buddhist teaching
+> *Meditation isn't about fixing yourself, because you're not broken. It's about seeing clearly what's already here.*
 
 ## Quick Reference for Difficult Moments
 
