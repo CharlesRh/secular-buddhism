@@ -13,7 +13,7 @@ Think of energy management as learning to be a good steward of your own vitality
 
 The Buddha's famous metaphor of tuning a stringed instrument provides perfect guidance for energy management. He taught that if the strings are too tight, they'll snap; if too loose, they won't produce music. This metaphor applies directly to how we approach effort in practice and daily life.
 
-**Over-effort** (strings too tight) manifests as pushing beyond your actual capacity, forcing results through willpower alone, becoming rigid or perfectionist in practice, burning out from excessive striving, or feeling frustrated when progress doesn't match expectations. When we over-effortize, we create tension that actually impedes the very progress we're trying to achieve.
+**Over-effort** (strings too tight) manifests as pushing beyond your actual capacity, forcing results through willpower alone, becoming rigid or perfectionist in practice, burning out from excessive striving, or feeling frustrated when progress doesn't match expectations. When we overexert ourselves, we create tension that actually impedes the very progress we're trying to achieve.
 
 **Under-effort** (strings too loose) appears as avoiding challenges that would help us grow, making excuses for not practicing regularly, giving up quickly when things become difficult, or remaining in comfortable but stagnant patterns. Without sufficient engagement, beneficial changes simply don't occur.
 
