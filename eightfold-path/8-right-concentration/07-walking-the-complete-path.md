@@ -49,13 +49,13 @@ The Buddha taught concentration not as an end in itself but as a foundation for 
 
 ### Living the Path in Contemporary Life
 
-The Eightfold Path was designed for real life, not for monasteries or retreat centers. Every aspect we've explored can be practiced within whatever circumstances you find yourself—urban or rural, busy or quiet, in relationship or alone.
+The Buddha first taught the Eightfold Path to five men who had left ordinary life behind, but he also taught people with jobs and families.[^1] Every aspect we've explored can be practiced within whatever circumstances you find yourself—urban or rural, busy or quiet, in relationship or alone.
 
 **Integration over compartmentalization** means bringing the insights and skills of practice into all areas of life rather than treating meditation as separate from "real life." Your morning sit, your work interactions, your consumer choices, and your evening conversations all become expressions of the same commitment to wisdom and compassion.
 
 **Engagement over escape** means using the stability and clarity of practice to participate more fully in the world rather than withdrawing from it. The path prepares us not to avoid difficulty but to meet it with greater skill and courage.
 
-**Community over isolation** recognizes that liberation happens in relationship, not in solitude. The Buddha emphasized sangha (spiritual community) as one of the three essential supports for practice.[^1] Your development continues through learning with and from others who share this commitment.
+**Community over isolation** recognizes that liberation happens in relationship, not in solitude. The Buddha emphasized sangha (spiritual community) as one of the three essential supports for practice.[^2] Your development continues through learning with and from others who share this commitment.
 
 ### The Long Arc of Practice
 
@@ -121,8 +121,10 @@ For your final formal practice in this course, design an integrated session that
 
 Remember: this is not the end of your journey but the real beginning. The path stretches ahead, vast and rewarding, calling you forward into ever-greater wisdom, compassion, and freedom. Walk it with confidence, knowing you have everything you need to continue growing in understanding and service.
 
-The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^2] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
+The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^3] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
 
-[^1]: Upaddha Sutta (Samyutta Nikaya 45.2), where the Buddha calls admirable friendship "the whole of the holy life": [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html).
+[^1]: Dhammacakkappavattana Sutta (Samyutta Nikaya 56.11), the first teaching: [https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html](https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html). Dighajanu Sutta (Anguttara Nikaya 8.54), advice to a layman: [https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html](https://www.accesstoinsight.org/tipitaka/an/an08/an08.054.than.html).
 
-[^2]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+[^2]: Upaddha Sutta (Samyutta Nikaya 45.2), where the Buddha calls admirable friendship "the whole of the holy life": [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html).
+
+[^3]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
