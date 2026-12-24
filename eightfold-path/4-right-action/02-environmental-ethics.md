@@ -48,20 +48,20 @@ Through the lens of Right Action, these aren't merely political or economic issu
 
 Few human activities cause more direct suffering to sentient beings than industrial animal agriculture. Consider the scale and nature of this suffering:
 
-- Over 70 billion land animals are raised and slaughtered annually in industrial systems
+- More than 80 billion land animals are slaughtered for meat each year, and an estimated three-quarters of all farmed land animals live on factory farms[^3]
 - Most spend their lives in extreme confinement, unable to express natural behaviors
 - Genetic manipulation for rapid growth causes chronic pain and health problems
 - Standard practices include physical alterations without pain relief
 - The emotional and social needs of these highly sentient beings are systematically ignored
 
-Beyond direct animal suffering, factory farming:[^3]
+Beyond direct animal suffering, factory farming:[^4]
 - Is a leading cause of greenhouse gas emissions
 - Drives deforestation and habitat destruction
 - Creates dangerous working conditions in slaughterhouses
 - Contributes to antibiotic resistance and pandemic risk
 - Uses resources that could feed people directly to produce much smaller amounts of animal food
 
-Thich Nhat Hanh addressed this directly: "By eating meat we share the responsibility of climate change, the destruction of our forests, and the poisoning of our air and water. The simple act of becoming a vegetarian can make a difference in the health of our planet."[^4]
+Thich Nhat Hanh addressed this directly: "By eating meat we share the responsibility of climate change, the destruction of our forests, and the poisoning of our air and water. The simple act of becoming a vegetarian can make a difference in the health of our planet."[^5]
 
 This statement isn't about imposing absolute rules but inviting us to see the connections between our daily choices and their wider impacts.
 
@@ -181,6 +181,8 @@ Remember that the goal isn't perfection but greater awareness and gradual alignm
 
 [^2]: Stuart L. Pimm et al., "The Biodiversity of Species and Their Rates of Extinction, Distribution, and Protection," *Science*, May 2014: [https://doi.org/10.1126/science.1246752](https://doi.org/10.1126/science.1246752).
 
-[^3]: Our World in Data, "Environmental Impacts of Food Production": [https://ourworldindata.org/environmental-impacts-of-food](https://ourworldindata.org/environmental-impacts-of-food).
+[^3]: Our World in Data reports 83 billion land animals slaughtered in 2022: [https://ourworldindata.org/data-insights/billions-of-chickens-ducks-and-pigs-are-slaughtered-for-meat-every-year](https://ourworldindata.org/data-insights/billions-of-chickens-ducks-and-pigs-are-slaughtered-for-meat-every-year). The factory-farming share is a Sentience Institute estimate: [https://ourworldindata.org/how-many-animals-are-factory-farmed](https://ourworldindata.org/how-many-animals-are-factory-farmed).
 
-[^4]: Thich Nhat Hanh, *The World We Have: A Buddhist Approach to Peace and Ecology* (Parallax Press, 2008).
+[^4]: Our World in Data, "Environmental Impacts of Food Production": [https://ourworldindata.org/environmental-impacts-of-food](https://ourworldindata.org/environmental-impacts-of-food).
+
+[^5]: Thich Nhat Hanh, *The World We Have: A Buddhist Approach to Peace and Ecology* (Parallax Press, 2008).
