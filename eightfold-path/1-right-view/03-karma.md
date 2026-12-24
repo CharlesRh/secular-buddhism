@@ -11,7 +11,7 @@ At its core, the law of karma states: actions have consequences. What we do, say
 
 The Buddha taught that the ethical quality of an action is determined primarily by the intention behind it:
 
->"It is intention (*cetana*), monks, that I call karma. Having formed the intention, one performs actions by body, speech, and mind."
+>"It is intention (*cetana*), monks, that I call karma. Having formed the intention, one performs actions by body, speech, and mind."[^1]
 
 This means:
 - Actions performed with harmful intentions tend to bring suffering
@@ -61,3 +61,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, pause before acting and briefly check your intention. Ask yourself: "What is motivating this action? Is this likely to lead to harm or benefit for myself and others?" Notice how awareness of intention changes the quality of your actions.
+
+[^1]: Nibbedhika Sutta (Anguttara Nikaya 6.63): [https://www.accesstoinsight.org/tipitaka/an/an06/an06.063.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.063.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

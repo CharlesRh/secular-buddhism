@@ -7,7 +7,7 @@ As you develop mindfulness practice, you'll inevitably encounter what the Buddha
 
 Understanding the hindrances isn't about eliminating them entirely—they're natural aspects of human psychology. Rather, it's about recognizing them quickly when they arise and responding with wisdom rather than frustration. Each hindrance offers its own teachings and opportunities for developing greater awareness.
 
-The Buddha compared the hindrances to different conditions that make water unclear: colored dye, boiling bubbles, algae and weeds, wind-whipped waves, and muddy sediment. Just as clear water allows you to see the bottom of a pond, a mind free from hindrances allows clear seeing of reality.
+The Buddha compared the hindrances to different conditions that make water unclear: colored dye, boiling bubbles, algae and weeds, wind-whipped waves, and muddy sediment.[^1] Just as clear water allows you to see the bottom of a pond, a mind free from hindrances allows clear seeing of reality.
 
 ### The Five Hindrances in Meditation
 
@@ -42,7 +42,7 @@ Thich Nhat Hanh taught a gentle, compassionate approach to working with hindranc
 
 From his book *Being Peace*, he offers this foundational practice:
 
-"Breathing in, I calm body and mind. Breathing out, I smile. Dwelling in the present moment I know this is the only moment."
+"Breathing in, I calm body and mind. Breathing out, I smile. Dwelling in the present moment I know this is the only moment."[^2]
 
 This approach can be adapted for working with specific hindrances. For example, when anger arises, you might breathe: "Breathing in, I know that anger is in me. Breathing out, I know this feeling is impermanent." When restlessness appears: "Breathing in, I acknowledge this restlessness. Breathing out, I embrace it with kindness."
 
@@ -103,3 +103,7 @@ If the hindrance persists, experiment with gentle noting—simply labeling what'
 **Throughout the day**: Notice when these same mental patterns arise outside of formal practice. Can you catch desire, irritation, dullness, restlessness, or doubt earlier and respond with the same awareness you're developing in meditation?
 
 Remember that working skillfully with hindrances is itself a profound practice. You're not trying to create a perfect meditation experience but developing the capacity to remain present and responsive with whatever mental weather arises.
+
+[^1]: Sangaravo Sutta (Samyutta Nikaya 46.55), translated by Maurice Walshe: [https://www.accesstoinsight.org/tipitaka/sn/sn46/sn46.055.wlsh.html](https://www.accesstoinsight.org/tipitaka/sn/sn46/sn46.055.wlsh.html).
+
+[^2]: Thich Nhat Hanh, *Being Peace* (Parallax Press, 1987).

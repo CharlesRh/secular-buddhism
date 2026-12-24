@@ -11,7 +11,7 @@ Think of energy management as learning to be a good steward of your own vitality
 
 ### The Lute String Metaphor
 
-The Buddha's famous metaphor of tuning a stringed instrument provides perfect guidance for energy management. He taught that if the strings are too tight, they'll snap; if too loose, they won't produce music. This metaphor applies directly to how we approach effort in practice and daily life.
+The Buddha's famous metaphor of tuning a stringed instrument provides perfect guidance for energy management. He taught that if the strings are too tight, they'll snap; if too loose, they won't produce music.[^1] This metaphor applies directly to how we approach effort in practice and daily life.
 
 **Over-effort** (strings too tight) manifests as pushing beyond your actual capacity, forcing results through willpower alone, becoming rigid or perfectionist in practice, burning out from excessive striving, or feeling frustrated when progress doesn't match expectations. When we overexert ourselves, we create tension that actually impedes the very progress we're trying to achieve.
 
@@ -102,3 +102,5 @@ Today, become an observer of your own energy patterns. Notice:
 - Set a realistic intention for right effort that matches your actual capacity
 
 Remember that energy management isn't about optimizing yourself like a machine, but about learning to work with your natural rhythms and limitations with wisdom and compassion. The goal is sustainable engagement with life and practice—effort that you can maintain over years rather than weeks.
+
+[^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).

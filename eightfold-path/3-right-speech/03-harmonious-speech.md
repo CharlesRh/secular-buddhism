@@ -30,7 +30,7 @@ Speaking in ways that subtly exclude certain individuals or groups.
 
 The Buddha noted that divisive speech is particularly harmful because it damages not just the speaker and listener but entire communities:
 
->"Having heard something here, they do not repeat it elsewhere to divide those people from these... Thus they unite those who are divided; and those who are united, they encourage."
+>"Having heard something here, they do not repeat it elsewhere to divide those people from these... Thus they unite those who are divided; and those who are united, they encourage."[^1]
 
 ### The Power of Harmonious Speech
 
@@ -116,3 +116,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, pay special attention to how you speak about people who aren't present. Before sharing information about someone, ask yourself: "Is what I'm about to say likely to create connection or division?" Notice how this awareness affects the content and tone of your speech.
+
+[^1]: Cunda Kammaraputta Sutta (Anguttara Nikaya 10.176): [https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

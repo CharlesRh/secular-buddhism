@@ -7,7 +7,7 @@ Today we explore the fourth aspect of Right Speech: meaningful speech, which in 
 
 The Buddha emphasized the importance of meaningful communication:
 
->"And what is right speech? Abstaining from lying, abstaining from divisive speech, abstaining from abusive speech, abstaining from idle chatter: This is called right speech."
+>"And what is right speech? Abstaining from lying, abstaining from divisive speech, abstaining from abusive speech, abstaining from idle chatter: This is called right speech."[^1]
 
 In an age of information overload, constant notifications, and endless streams of content, this aspect of Right Speech has perhaps never been more relevant.
 
@@ -148,3 +148,5 @@ Take a moment to consider:
 Throughout today, bring awareness to the purpose of your speech before speaking. Ask yourself: "Why am I about to speak? Does what I'm about to say serve a clear purpose? Is it necessary, helpful, or meaningful?" Notice when you're about to speak out of habit rather than intention, and experiment with comfortable silence when you have nothing of value to add.
 
 Additionally, practice bringing quality attention to your listening. Rather than planning what you'll say next, fully receive what another is communicating. Notice how this affects the depth and meaning of your interactions.
+
+[^1]: Magga-vibhanga Sutta (Samyutta Nikaya 45.8): [https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html](https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.008.than.html).

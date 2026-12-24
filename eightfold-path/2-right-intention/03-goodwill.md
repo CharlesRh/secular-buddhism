@@ -35,7 +35,7 @@ Signs that you might be experiencing attached affection rather than genuine good
 
 Many of us find it easier to extend kindness to others than to ourselves. Yet without self-kindness, our goodwill toward others becomes depleted or distorted. The Buddha included ourselves within the circle of kindness:
 
->"As a mother would risk her life to protect her child, her only child, even so should one cultivate a limitless heart with regard to all beings."
+>"As a mother would risk her life to protect her child, her only child, even so should one cultivate a limitless heart with regard to all beings."[^1]
 
 Self-kindness involves:
 - Speaking to ourselves with supportive rather than harsh language
@@ -68,7 +68,7 @@ This doesn't mean excusing harmful behavior or putting ourselves in danger. Rath
 
 While *abyapada* begins as an intention, it naturally flows into the active quality of *metta* and then into concrete actions. Small acts of kindness—a genuine smile, a considerate gesture, a moment of full attention—strengthen both our intention and our capacity for goodwill, creating ripples that extend beyond ourselves.
 
-Research suggests that acts of kindness benefit not only the receiver but also the giver, improving mood, reducing stress, and even enhancing physical health.[^1]
+Research suggests that acts of kindness benefit not only the receiver but also the giver, improving mood, reducing stress, and even enhancing physical health.[^2]
 
 ### Practical Reflection
 
@@ -81,4 +81,6 @@ Take a moment to consider:
 
 Today, experiment with beginning each interaction with the silent intention: "May I approach this with goodwill" (*abyapada*). Then allow the feeling of *metta* to arise naturally. Notice how this intention affects your tone, your body language, and your responsiveness. Pay particular attention to challenging interactions—can you maintain goodwill even when you disagree or need to set a boundary?
 
-[^1]: For more information on the benefits of kindness, see: "The Science of Kindness" by the Random Acts of Kindness Foundation: [https://www.randomactsofkindness.org/the-science-of-kindness](https://www.randomactsofkindness.org/the-science-of-kindness)
+[^1]: Karaniya Metta Sutta (Sutta Nipata 1.8): [https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.than.html](https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.than.html).
+
+[^2]: For more information on the benefits of kindness, see: "The Science of Kindness" by the Random Acts of Kindness Foundation: [https://www.randomactsofkindness.org/the-science-of-kindness](https://www.randomactsofkindness.org/the-science-of-kindness)

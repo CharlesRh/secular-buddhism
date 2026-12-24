@@ -7,7 +7,7 @@ Today we explore an essential dimension of Right Action: our relationship with t
 
 The Buddha taught profound respect for all forms of life, recognizing that all beings share the fundamental wish to live and avoid suffering:
 
->"All beings tremble before danger, all fear death. When we see this, we can no longer kill or cause others to kill."
+>"All beings tremble before danger, all fear death. When we see this, we can no longer kill or cause others to kill."[^1]
 
 ### Beyond Dominion: Seeing Ourselves as Part of Nature
 
@@ -37,7 +37,7 @@ Those who contribute least to climate change—people living in poverty, island 
 Our current consumption patterns borrow from the future, creating consequences that will be borne by generations not yet born.
 
 **Mass Extinction**
-Current rates of species loss are estimated to be 1,000 times higher than natural background rates, representing incalculable suffering and permanent loss of biodiversity.
+Current rates of species loss are estimated to be 1,000 times higher than natural background rates,[^2] representing incalculable suffering and permanent loss of biodiversity.
 
 **Systemic Suffering**
 Climate disruption intensifies existing inequalities and creates new forms of suffering through displacement, resource scarcity, conflict, and ecosystem collapse.
@@ -176,3 +176,7 @@ Choose one ordinary activity today—perhaps eating, shopping, or transportation
 Then, make one small, concrete change based on your reflection. This might be as simple as avoiding a single-use item, researching a more sustainable alternative to something you regularly purchase, or taking five minutes to write to a policymaker about an environmental concern.
 
 Remember that the goal isn't perfection but greater awareness and gradual alignment of our actions with our deepest values of care and non-harm.
+
+[^1]: Dhammapada, verses 129–130: [https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.than.html](https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+
+[^2]: Stuart L. Pimm et al., "The Biodiversity of Species and Their Rates of Extinction, Distribution, and Protection," *Science*, May 2014: [https://doi.org/10.1126/science.1246752](https://doi.org/10.1126/science.1246752).

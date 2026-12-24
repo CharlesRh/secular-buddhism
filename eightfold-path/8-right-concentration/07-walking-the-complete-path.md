@@ -121,4 +121,6 @@ For your final formal practice in this course, design an integrated session that
 
 Remember: this is not the end of your journey but the real beginning. The path stretches ahead, vast and rewarding, calling you forward into ever-greater wisdom, compassion, and freedom. Walk it with confidence, knowing you have everything you need to continue growing in understanding and service.
 
-The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence." May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
+The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^1] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
+
+[^1]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

@@ -22,7 +22,7 @@ The key insight is treating each moment as an opportunity to apply one of these 
 
 ### Energy as Sacred Resource
 
-Perhaps the most practical insight from this week involves treating your mental and physical energy as a sacred resource requiring careful stewardship. The Buddha's metaphor of tuning a lute string applies to all aspects of life—neither forcing through excessive effort nor becoming complacent through insufficient engagement.
+Perhaps the most practical insight from this week involves treating your mental and physical energy as a sacred resource requiring careful stewardship. The Buddha's metaphor of tuning a lute string[^1] applies to all aspects of life—neither forcing through excessive effort nor becoming complacent through insufficient engagement.
 
 You've learned to recognize your natural energy rhythms, identify what drains and restores you, and create sustainable approaches that you can maintain over years rather than weeks. This awareness helps avoid the boom-and-bust cycles that characterize many people's relationship with self-improvement.
 
@@ -65,3 +65,5 @@ Commit to applying this insight consistently for the next week, looking for smal
 Set a clear intention for how you'll continue practicing Right Effort as we move into exploring Right Mindfulness. The balance between effort and ease, the capacity to work skillfully with whatever arises, and the self-compassion that sustains practice—all of these qualities provide the foundation for the sustained awareness that mindfulness requires.
 
 Remember that the effort you've been cultivating becomes the energy source for the clear seeing that makes wisdom and freedom possible.
+
+[^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).

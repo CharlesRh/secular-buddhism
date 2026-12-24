@@ -22,7 +22,7 @@ When our actions contradict our stated understanding and intentions, it often in
 
 The Buddha emphasized this connection between understanding, intention, and action:
 
->"For a person of wrong view, wrong intention comes of course. For a person of wrong intention, wrong speech comes of course. For a person of wrong speech, wrong action comes of course... But for a person of right view, right intention comes of course. For a person of right intention, right speech comes of course. For a person of right speech, right action comes of course."
+>"For a person of wrong view, wrong intention comes of course. For a person of wrong intention, wrong speech comes of course. For a person of wrong speech, wrong action comes of course... But for a person of right view, right intention comes of course. For a person of right intention, right speech comes of course. For a person of right speech, right action comes of course."[^1]
 
 This teaching reminds us that ethical action isn't something we force upon ourselves from outside but emerges naturally from right understanding and intention.
 
@@ -147,3 +147,5 @@ Find a quiet time and place for a more extended reflection. You might begin with
 Consider choosing one area of action that feels especially important or challenging for you right now. How might you create conditions for greater alignment between your values and actions in this area? What support or resources might help you in this practice?
 
 Remember that Right Action, like all aspects of the path, isn't about reaching a fixed destination but about continuing to deepen your understanding and alignment over time. Each step, however small, matters—not just for your own development but for the welfare of all beings whose lives you touch.
+
+[^1]: Micchatta Sutta (Anguttara Nikaya 10.103): [https://www.accesstoinsight.org/tipitaka/an/an10/an10.103.than.html](https://www.accesstoinsight.org/tipitaka/an/an10/an10.103.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
