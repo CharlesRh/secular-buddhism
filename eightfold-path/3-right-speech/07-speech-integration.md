@@ -34,7 +34,7 @@ Our exploration of Right Speech, particularly in examining how to speak truth to
 - Ethical communication has both personal and political dimensions
 - The path of awakening includes responsibility to the wider community
 
-As Thich Nhat Hanh reminded us, "There is no way to peace—peace is the way." This teaching applies directly to our speech, which can either embody the peace and justice we seek or contradict it through harmful communication patterns.
+The peace activist A.J. Muste said, "There is no way to peace. Peace is the way," and Thich Nhat Hanh later made the saying part of his own teaching.[^1] It applies directly to our speech, which can either embody the peace and justice we seek or contradict it through harmful communication patterns.
 
 ### Balancing Multiple Dimensions of Right Speech
 
@@ -124,3 +124,5 @@ Consider this practice: Choose one communication environment where you regularly
 Next week, we'll explore Right Action (*Sammā Kammanta*), the fourth factor of the Eightfold Path. We'll examine how the principles that guide our speech extend to our physical actions and choices. Just as we've discovered that speech can either create suffering or contribute to liberation, we'll explore how our actions in the world have similar power.
 
 The mindfulness and ethical foundations we've developed through our practice of Right Speech provide excellent preparation for this exploration of Right Action. Both involve bringing awareness, intention, and care to how we express ourselves and impact others in the world.
+
+[^1]: A.J. Muste, quoted in "Debating Dissent," *New York Times*, November 16, 1967: [https://wist.info/muste-a-j/17759/](https://wist.info/muste-a-j/17759/). Thich Nhat Hanh gave a talk titled "There Is No Way to Peace - Peace Is the Way": [https://plumvillage.org/gems/event/There-Is-No-Way-to-Peace-Peace-Is-the-Way-kxYWZ9fAF67pXjcQVaJ4MJ](https://plumvillage.org/gems/event/There-Is-No-Way-to-Peace-Peace-Is-the-Way-kxYWZ9fAF67pXjcQVaJ4MJ).

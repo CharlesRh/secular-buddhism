@@ -3,11 +3,26 @@
 
 ### Creating Connection Rather than Division
 
-Today we explore the second aspect of Right Speech: harmonious speech, which in Pali is called *pisuṇāya vācāya veramaṇī* (abstaining from divisive speech). This aspect focuses on speaking in ways that create connection, understanding, and unity rather than division, discord, and separation.
+Today we explore the second and third aspects of Right Speech together: abstaining from divisive speech (*pisuṇāya vācāya veramaṇī*) and abstaining from harsh speech (*pharusāya vācāya veramaṇī*). Divisive speech turns people against each other. Harsh speech wounds the person we're talking to. Letting go of both makes room for connection, understanding, and unity.
 
-The Buddha placed great emphasis on this aspect of speech:
+The Buddha described what we can offer in place of harsh speech:
 
->"One speaks words that are gentle, pleasing to the ear, that are affectionate, that go to the heart, that are courteous, desired by many and pleasing to many."
+>"One speaks words that are gentle, pleasing to the ear, that are affectionate, that go to the heart, that are courteous, desired by many and pleasing to many."[^1]
+
+### The Nature of Harsh Speech
+
+Harsh speech is meant to hurt, or is careless about whether it does. It includes:
+
+**Insults and Name-Calling**
+Attacking who someone is rather than addressing what they did.
+
+**Contempt and Sarcasm**
+Using mockery or a dismissive tone to make someone feel small.
+
+**Speaking to Intimidate**
+Shouting, threatening, or using anger to control a conversation.
+
+Gentle speech can still be honest and firm. We can say something difficult without setting out to wound.
 
 ### The Nature of Divisive Speech
 
@@ -96,7 +111,7 @@ The goal isn't artificial agreement but deeper understanding across differences.
 
 ### Reconciliation Speech
 
-One of the most powerful forms of harmonious speech is reconciliation—words that heal divisions and restore connection. The Buddha offered guidance for such speech:
+One of the most powerful forms of harmonious speech is reconciliation—words that heal divisions and restore connection. It usually takes these steps:
 
 1. Acknowledge the harm that has occurred
 2. Take responsibility for our part without defensiveness

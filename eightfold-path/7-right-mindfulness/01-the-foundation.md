@@ -43,7 +43,7 @@ One of the most effective practices for developing sensitivity to feeling tones 
 
 This involves observing the emotional and mental qualities present in awareness—whether the mind is concentrated or scattered, expansive or contracted, peaceful or agitated, free or caught in patterns. We learn to recognize different emotional states as they arise without being overwhelmed or controlled by them.
 
-Joseph Goldstein emphasizes that this foundation develops what he calls "the observer mind"—the capacity to witness our mental states rather than being completely identified with them. Instead of "I am angry," we learn to recognize "anger is present in the mind." This shift creates profound freedom because we're no longer at the mercy of every passing mental weather pattern.
+This foundation develops the capacity to witness our mental states rather than being completely identified with them. Instead of "I am angry," we learn to recognize "anger is present in the mind." This shift creates profound freedom because we're no longer at the mercy of every passing mental weather pattern.
 
 This foundation also includes recognizing the hindrances when they arise—desire, aversion, dullness, restlessness, and doubt—and understanding them as natural mental formations rather than personal failings. As Goldstein teaches, the hindrances become our teachers when met with awareness rather than resistance.
 
@@ -61,7 +61,7 @@ As Joseph Goldstein teaches, these four foundations aren't separate meditation t
 
 The foundations support and deepen each other. Body awareness grounds us in the present moment. Feeling tone awareness reveals the immediate triggers of reactivity. Mind state awareness develops equanimity with all mental weather. Mental object awareness shows us the impermanent nature of all experience.
 
-Together, they create what Goldstein calls "choiceless awareness"—the capacity to be present with whatever arises without agenda, preference, or the need to manipulate our experience.
+Together, they support what Goldstein describes as "a more choiceless awareness, simply being aware of whatever arises moment to moment."[^1] We can be present without agenda, preference, or the need to manipulate our experience.
 
 ### Common Misconceptions About Mindfulness
 
@@ -123,3 +123,5 @@ Before beginning the activity, take three conscious breaths and set the intentio
 Remember that noticing when your mind has wandered and gently returning attention is not a failure—it's exactly the practice. Each moment of recognizing distraction and returning to presence strengthens your capacity for sustained awareness.
 
 This simple practice begins developing the foundation for all mindfulness meditation: the ability to maintain present-moment awareness with whatever arises, neither pushing away difficult experiences nor grasping after pleasant ones.
+
+[^1]: Joseph Goldstein, "The Four Foundations of Mindfulness: A Direct Path to Liberation," *Lion's Roar*: [https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/](https://www.lionsroar.com/the-four-foundations-of-mindfulness-direct-path-liberation/).

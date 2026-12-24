@@ -21,7 +21,7 @@ The Buddha's list addressed the most direct forms of harm in his historical cont
 
 **Deception and Manipulation**: Work fundamentally dependent on misleading others or exploiting vulnerabilities includes not just fraud and pyramid schemes but also industries built around manipulating children, exploiting addiction, or deliberately fostering insecurity to sell products. Marketing that relies on creating artificial discontent represents harmful speech when central to one's livelihood.
 
-As Thich Nhat Hanh observed in "The Art of Power," many modern economic activities create "toxic consumption"—products and services harmful simply by existing, regardless of production ethics. This perspective invites us to consider not just how things are made but whether they should be made at all, distinguishing between meeting genuine needs and manufacturing artificial desires.
+Thich Nhat Hanh's Five Mindfulness Trainings warn against "products which contain toxins," and he doesn't only mean alcohol and drugs. His list includes certain websites, games, TV programs, films, magazines and books. Some products do harm however ethically they are made.[^2] This perspective invites us to consider not just how things are made but whether they should be made at all, distinguishing between meeting genuine needs and manufacturing artificial desires.
 
 ### Navigating Complexity in Modern Work
 
@@ -35,7 +35,7 @@ This complexity doesn't mean abandoning ethical discernment but invites a more s
 
 **Transformative Potential**: Sometimes positioned inside imperfect systems, we may have unique opportunities to create positive change. A person in conventional agriculture might implement practices reducing chemical use. An employee in a large corporation might successfully advocate for more sustainable operations. These incremental improvements matter, especially in industries that must evolve rather than disappear overnight.
 
-**Actual Options**: Economic necessity, geographic limitations, discrimination, disability, caregiving responsibilities, and other factors constrain livelihood choices. As labor historian Gabriel Winant writes in "The Next Shift," a worker in a coal mine or factory farm isn't necessarily less ethical than an organic farmer—they may simply have vastly different options given their circumstances.
+**Actual Options**: Economic necessity, geographic limitations, discrimination, disability, caregiving responsibilities, and other factors constrain livelihood choices. As we saw yesterday, a worker at a cigarette factory or in a coal mine isn't necessarily less ethical than a solar panel installer or organic farmer. Before judging a livelihood, our own or someone else's, we can ask what other choices were really available.
 
 ### Qualities of Beneficial Livelihood
 
@@ -43,7 +43,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 **Directly Addressing Suffering**: Healthcare workers alleviating physical pain, mental health professionals addressing psychological suffering, humanitarian workers responding to crises—these roles express the compassionate intention that suffering be relieved whenever possible.
 
-**Meeting Genuine Needs**: A farmer growing nourishing food, a builder creating safe housing, a teacher sharing knowledge—all contribute directly to human flourishing rather than extracting profit from insecurity. As E.F. Schumacher wrote in "Small Is Beautiful," such work serves "the nourishment of life rather than the servant of artificially created wants."
+**Meeting Genuine Needs**: A farmer growing nourishing food, a builder creating safe housing, a teacher sharing knowledge—all contribute directly to human flourishing rather than extracting profit from insecurity. Work like this responds to needs people already have, instead of creating new wants in order to sell to them.
 
 **Regenerative Environmental Impact**: Work that helps heal rather than harm our relationship with the living world—ecological restoration, renewable energy, sustainable agriculture—addresses perhaps the most urgent collective need of our time. Such work recognizes that human well-being ultimately depends on healthy ecosystems.
 
@@ -55,7 +55,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 The Effective Altruism movement, associated with philosophers like Peter Singer and William MacAskill, brings valuable perspectives to Right Livelihood. Rather than focusing only on avoiding harm, this approach asks how we might maximize positive impact through career choices.
 
-Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives? This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
+Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives?[^3] This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
 
 For those with options in their career paths, effective altruism suggests three primary approaches:
 
@@ -93,7 +93,7 @@ For many of us, immediate transition to ideal livelihood isn't possible due to e
 
 **Complementary Activities**: Creating positive impact alongside jobs that feel neutral or somewhat harmful—someone in finance might volunteer with economic justice organizations, while someone in conventional agriculture might participate in a community garden using regenerative methods.
 
-As engaged Buddhist teacher Joanna Macy reminds us in "The Work That Reconnects," transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action. Each step toward more ethical livelihood creates momentum for further change.
+As engaged Buddhist teacher Joanna Macy reminds us in the Work That Reconnects, transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action.[^4] Each step toward more ethical livelihood creates momentum for further change.
 
 ### Practical Reflection
 
@@ -112,3 +112,9 @@ If your current work situation feels primarily harmful or meaningless, focus ins
 Notice how this conscious orientation toward benefit affects your experience of work. Does bringing awareness to the positive difference you make, however small, shift your relationship with livelihood?
 
 [^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).
+
+[^2]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
+
+[^3]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+
+[^4]: The Work That Reconnects is a group practice Macy describes as a spiral we return to again and again: [https://tricycle.org/magazine/work-reconnects/](https://tricycle.org/magazine/work-reconnects/).

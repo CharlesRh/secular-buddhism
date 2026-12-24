@@ -5,9 +5,9 @@
 
 As we continue our exploration of Right Speech, today we focus on one of its most challenging applications: difficult conversations. Whether addressing conflict, giving feedback, discussing sensitive topics, or setting boundaries, these conversations test our ability to integrate all aspects of Right Speech—truthfulness, harmony, gentleness, and meaning.
 
-The Buddha recognized that easy conversations don't reveal the depth of our practice. It's in challenging moments that our commitment to wise speech is truly tested:
+Easy conversations don't reveal the depth of our practice. It's in challenging moments that our commitment to wise speech is truly tested. A verse attributed to the Buddha in the later Buddhist tradition describes this kind of testing:
 
->"Just as gold is burnt, cut, rubbed, and tested to verify its authenticity, so too should you examine my words. Do not accept them merely out of respect for me."
+>"Just as gold is burnt, cut, rubbed, and tested to verify its authenticity, so too should you examine my words. Do not accept them merely out of respect for me."[^1]
 
 This teaching invites us to apply the same discernment to our own speech, especially when the stakes are high and emotions are strong.
 
@@ -61,39 +61,40 @@ The Buddha taught that speech begins in the mind—our words emerge from our tho
 - Are you both able to be present and receptive?
 - Is the setting appropriate for sensitive discussion?
 
-### The CARA Framework for Difficult Conversations
+### The LARA Method for Difficult Conversations
 
-Drawing from both Buddhist wisdom and modern communication research, the CARA framework offers a practical approach to difficult conversations:
+In 1992, activist Bonnie Tinker created the LARA method to help people in Oregon respond to a ballot measure targeting gay and lesbian people.[^2] It was made for conversations where the stakes are personal and the disagreement is deep, and it works just as well at the kitchen table. It has four steps:
 
-**C - Connect**
-Begin by establishing rapport and shared understanding. This might involve:
-- Acknowledging the relationship and its importance
-- Finding common ground or shared values
-- Expressing appreciation for the other person's willingness to engage
+**L - Listen**
+Set your own agenda aside and try to understand:
+- Let the other person finish without planning your rebuttal
+- Listen for the feelings and values beneath the words
+- Notice your own reactions without acting on them
 
-**A - Address**
-Clearly articulate the issue or concern using "I" statements:
+**A - Affirm**
+Name something you share, such as a feeling, a hope, or a value:
+- "I can hear how much you care about this."
+- "I want our family to be okay, too."
+
+Affirming isn't agreeing. It lets the other person know they've been heard, which makes it easier for them to hear you.
+
+**R - Respond**
+Speak honestly to what they said, using "I" statements:
 - "I've noticed..." (observation)
 - "I feel..." (impact on you)
 - "I need..." (what would help)
 
 Avoid generalizations ("you always," "you never") and focus on specific behaviors rather than character judgments.
 
-**R - Respond**
-Create space for the other person's perspective:
-- Listen fully without planning your rebuttal
-- Ask clarifying questions to deepen understanding
-- Acknowledge their feelings and viewpoint even if you disagree
-
-**A - Agree**
-Work toward mutual understanding and next steps:
-- Look for areas of agreement or shared concern
-- Collaborate on solutions where possible
-- Be clear about commitments or boundaries going forward
+**A - Add**
+Once you've both been heard, offer something that moves the conversation forward:
+- Share information or a personal story
+- Ask an open question
+- Be clear about any commitments or boundaries
 
 ### Working with Reactivity
 
-Even with careful preparation, difficult conversations can trigger reactivity in ourselves or others. The Buddha offered guidance for these moments:
+Even with careful preparation, difficult conversations can trigger reactivity in ourselves or others. These practices can help:
 
 **Notice Physical Signs**
 Bodily sensations often signal reactivity before we're consciously aware of it:
@@ -152,3 +153,7 @@ Identify a moderately challenging conversation you need to have. Before engaging
 4. Prepare for possible reactivity (yours or theirs)
 
 After the conversation, reflect on what went well and what you learned, regardless of the outcome. Remember that Right Speech is a practice, not a perfection—each conversation is an opportunity to deepen your skills and understanding.
+
+[^1]: The verse is preserved in Śāntarakṣita's *Tattvasaṃgraha*, chapter 30, which does not name the sutra it comes from: [https://www.lotsawahouse.org/words-of-the-buddha/just-as-gold](https://www.lotsawahouse.org/words-of-the-buddha/just-as-gold). The linked translation, by Adam Pearcey, words this differently.
+
+[^2]: For the history, see "Listening and Affirming," *Friends Journal*: [https://www.friendsjournal.org/2009052/](https://www.friendsjournal.org/2009052/). For the steps, see Stanford SPARQ: [https://sparqtools.org/lara/](https://sparqtools.org/lara/).

@@ -40,7 +40,7 @@ Impermanence can initially seem like a source of anxiety. If everything is chang
 
 ### Interdependence
 
-The second aspect of Right View we explore today is interdependence—the understanding that nothing exists in isolation. Everything arises in dependence upon multiple causes and conditions. The Buddha expressed this as "dependent origination" (*paticca-samuppada*).
+The second aspect of Right View we explore today is interdependence—the understanding that nothing exists in isolation. Everything arises in dependence upon multiple causes and conditions. The Buddha expressed this as "dependent origination" (*paticca-samuppada*).[^2]
 
 Consider a simple cup of tea:
 - It exists because of the tea plant, water, and heat
@@ -97,3 +97,5 @@ Take a moment to consider:
 Throughout today, notice moments of change—subtle shifts in your body, emotions, thoughts, or environment. When you notice change, gently remind yourself: "This is the nature of all experience." See if this awareness brings a sense of spaciousness or ease.
 
 [^1]: The phrase and the ring story are traced to the poets Sanai and Attar of Nishapur in "This too shall pass," Wikipedia: [https://en.wikipedia.org/wiki/This_too_shall_pass](https://en.wikipedia.org/wiki/This_too_shall_pass).
+
+[^2]: Paticca-samuppada-vibhanga Sutta (Samyutta Nikaya 12.2): [https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).

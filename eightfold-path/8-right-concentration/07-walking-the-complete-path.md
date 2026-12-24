@@ -55,7 +55,7 @@ The Eightfold Path was designed for real life, not for monasteries or retreat ce
 
 **Engagement over escape** means using the stability and clarity of practice to participate more fully in the world rather than withdrawing from it. The path prepares us not to avoid difficulty but to meet it with greater skill and courage.
 
-**Community over isolation** recognizes that liberation happens in relationship, not in solitude. The Buddha emphasized sangha (spiritual community) as one of the three essential supports for practice. Your development continues through learning with and from others who share this commitment.
+**Community over isolation** recognizes that liberation happens in relationship, not in solitude. The Buddha emphasized sangha (spiritual community) as one of the three essential supports for practice.[^1] Your development continues through learning with and from others who share this commitment.
 
 ### The Long Arc of Practice
 
@@ -121,6 +121,8 @@ For your final formal practice in this course, design an integrated session that
 
 Remember: this is not the end of your journey but the real beginning. The path stretches ahead, vast and rewarding, calling you forward into ever-greater wisdom, compassion, and freedom. Walk it with confidence, knowing you have everything you need to continue growing in understanding and service.
 
-The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^1] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
+The Buddha's final words were: "All conditioned things are impermanent. Strive on with diligence."[^2] May your diligent practice of the Eightfold Path bring benefit to yourself and all beings.
 
-[^1]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+[^1]: Upaddha Sutta (Samyutta Nikaya 45.2), where the Buddha calls admirable friendship "the whole of the holy life": [https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html).
+
+[^2]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

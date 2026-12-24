@@ -61,7 +61,7 @@ Effective energy management involves both prevention and restoration:
 
 **Energy restoration practices:**
 - Taking regular breaks throughout the day, even brief ones
-- Spending time in nature, which research shows restores mental energy
+- Spending time in nature, which research shows restores mental energy[^2]
 - Engaging in activities that bring you joy rather than just obligation
 - Practicing relaxation techniques like deep breathing or progressive muscle relaxation
 
@@ -104,3 +104,5 @@ Today, become an observer of your own energy patterns. Notice:
 Remember that energy management isn't about optimizing yourself like a machine, but about learning to work with your natural rhythms and limitations with wisdom and compassion. The goal is sustainable engagement with life and practice—effort that you can maintain over years rather than weeks.
 
 [^1]: Sona Sutta (Anguttara Nikaya 6.55), where the instrument is a vina, a type of lute: [https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html).
+
+[^2]: Marc G. Berman, John Jonides and Stephen Kaplan, "The Cognitive Benefits of Interacting With Nature," *Psychological Science* 19, no. 12 (2008): [https://deepblue.lib.umich.edu/handle/2027.42/150702](https://deepblue.lib.umich.edu/handle/2027.42/150702).

@@ -27,7 +27,7 @@ Buddhist practice offers several approaches to working more skillfully with tech
 
 **Intentional engagement** means using technology with clear purpose rather than reflexively. Before checking email or social media, pause and ask: "What am I hoping to accomplish? Is this the right time for this activity?" This reduces mindless scrolling and reactive responses.
 
-**Single-tasking** challenges the myth of multitasking. Neuroscience confirms what contemplatives have long known: divided attention reduces both quality and efficiency. Choose one primary focus and give it your full attention, whether it's a conversation, a document, or a problem-solving task.
+**Single-tasking** challenges the myth of multitasking. Neuroscience confirms what contemplatives have long known: divided attention reduces both quality and efficiency.[^1] Choose one primary focus and give it your full attention, whether it's a conversation, a document, or a problem-solving task.
 
 In Buddhist teachings, giving others our full attention is considered one of the most precious gifts we can offer. When we bring mindfulness to our interactions, whether digital or in-person, we create space for genuine connection and understanding.
 
@@ -78,3 +78,5 @@ For just today, experiment with a single small change:
 Notice how this small adjustment affects your stress level, focus quality, and overall work experience. There's no need to make dramatic changes all at once—small, mindful shifts in how we use technology can create significant improvements in our work life and well-being.
 
 Remember that technology serves its proper function when it supports rather than dominates our values and intentions. By bringing Buddhist principles of mindfulness, moderation, and compassion to our digital work life, we can use these powerful tools more skillfully and sustainably.
+
+[^1]: American Psychological Association, "Multitasking: Switching Costs": [https://www.apa.org/topics/research/multitasking](https://www.apa.org/topics/research/multitasking).

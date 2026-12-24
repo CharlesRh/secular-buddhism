@@ -14,7 +14,7 @@ When we let go of craving and accept impermanence, peace becomes possible. This 
 **4. There's a path to freedom** (*magga*)  
 The Eightfold Path provides practical steps to reduce suffering and find lasting peace. It's not about perfection but direction.
 
-> *"Pain is inevitable. Suffering is optional."* — Often attributed to Buddhist teaching
+> *"Pain is inevitable. Suffering is optional."* — A saying from 12-step recovery programs such as Alcoholics Anonymous[^1]
 
 ## The Eightfold Path: Your Daily Practice Map
 
@@ -80,7 +80,7 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 - Let the mind settle like sediment in water
 - *Daily practice: Sit quietly for 5+ minutes, following your breath*
 
-> *"Meditation is not about fixing yourself, because you're not broken. It's about discovering who you really are."* — Contemporary Buddhist teaching
+> *Meditation isn't about fixing yourself, because you're not broken. It's about seeing clearly what's already here.*
 
 ## Quick Reference for Difficult Moments
 
@@ -102,7 +102,7 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 - **Present moment**: The only place practice happens is here and now. Always return to this breath.
 - **Non-self**: You are not your thoughts, emotions, or circumstances. You are the awareness experiencing them.
 
-> *"The curious paradox is that when I accept myself just as I am, then I can change."* — Carl Rogers (aligned with Buddhist thought)
+> *"The curious paradox is that when I accept myself just as I am, then I can change."* — Carl Rogers (aligned with Buddhist thought)[^2]
 
 ## Getting Started Today
 
@@ -112,7 +112,7 @@ The Eightfold Path provides practical steps to reduce suffering and find lasting
 4. **Find a community** or friend to practice with, even virtually
 5. **Read one page** from a dharma book or this guide daily
 
-> *"A journey of a thousand miles begins with a single step."* — Lao Tzu
+> *"A journey of a thousand miles begins with a single step."* — Lao Tzu[^3]
 
 ## The Ultimate Promise
 
@@ -120,4 +120,12 @@ This path doesn't promise a life without pain, but it offers something better: a
 
 *"The path isn't about becoming someone else—it's about being more fully who you already are, with greater wisdom and kindness."*
 
-> *"Peace comes from within. Do not seek it without."* — The Buddha
+> *"All conditioned things are impermanent. Strive on with diligence."* — The Buddha's final words[^4]
+
+[^1]: The earliest use found in print is by a 12-step sponsor quoted in James G. Jensen's *Step Two: A Promise of Hope* (Hazelden, 1980). See Barry Popik's research on the saying: [https://barrypopik.com/blog/pain_is_inevitable](https://barrypopik.com/blog/pain_is_inevitable).
+
+[^2]: Carl R. Rogers, *On Becoming a Person* (1961).
+
+[^3]: *Tao Te Ching*, chapter 64. The Chinese says, more literally, that the journey starts beneath one's feet: [https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step](https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step).
+
+[^4]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.

@@ -90,9 +90,9 @@ The Buddha's teaching on skillful means (upaya) reminds us that wisdom adapts to
 
 While Right Action begins with individual choices, the Buddha consistently emphasized the communal dimension of the path. The sangha (community of practitioners) wasn't an optional add-on but an essential context for development.
 
-This communal perspective reminds us that genuine Right Action isn't about perfecting our personal behavior in isolation but about contributing to conditions that support the well-being and liberation of all. As contemporary teacher Thanissara writes:
+This communal perspective reminds us that genuine Right Action isn't about perfecting our personal behavior in isolation but about contributing to conditions that support the well-being and liberation of all. Doing no harm is where we begin, and doing good is where the path leads. As Thich Nhat Hanh wrote:
 
->"The Buddha did not teach for the sake of individuals alone, but for the welfare of many. The path he laid out was not just for personal salvation but for the alleviation of suffering throughout society."
+>"Mindfulness must be engaged. Once there is seeing, there must be acting. Otherwise, what's the use of seeing?"[^2]
 
 This understanding invites us to see our practice of Right Action as participation in a collective journey toward greater wisdom, compassion, and freedom—not just for ourselves but for all beings.
 
@@ -149,3 +149,5 @@ Consider choosing one area of action that feels especially important or challeng
 Remember that Right Action, like all aspects of the path, isn't about reaching a fixed destination but about continuing to deepen your understanding and alignment over time. Each step, however small, matters—not just for your own development but for the welfare of all beings whose lives you touch.
 
 [^1]: Micchatta Sutta (Anguttara Nikaya 10.103): [https://www.accesstoinsight.org/tipitaka/an/an10/an10.103.than.html](https://www.accesstoinsight.org/tipitaka/an/an10/an10.103.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
+
+[^2]: Thich Nhat Hanh, *Peace Is Every Step: The Path of Mindfulness in Everyday Life* (Bantam, 1991).

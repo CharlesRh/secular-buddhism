@@ -48,7 +48,7 @@ This approach can be adapted for working with specific hindrances. For example, 
 
 From *Breathe! You Are Alive*, he teaches more specific applications:
 
-"Breathing in, I am aware of my whole body. Breathing out, I am aware of my whole body."
+"Breathing in, I am aware of my whole body. Breathing out, I am aware of my whole body."[^3]
 
 This transforms hindrances from enemies to be defeated into experiences to be met with mindful awareness. The breathing provides a steady anchor while you acknowledge what's present without being overwhelmed by it.
 
@@ -107,3 +107,5 @@ Remember that working skillfully with hindrances is itself a profound practice. 
 [^1]: Sangaravo Sutta (Samyutta Nikaya 46.55), translated by Maurice Walshe: [https://www.accesstoinsight.org/tipitaka/sn/sn46/sn46.055.wlsh.html](https://www.accesstoinsight.org/tipitaka/sn/sn46/sn46.055.wlsh.html).
 
 [^2]: Thich Nhat Hanh, *Being Peace* (Parallax Press, 1987).
+
+[^3]: This is the third of the sixteen breathing exercises in the Anapanasati Sutta (Majjhima Nikaya 118): [https://deerparkmonastery.org/articles/discourse-on-the-full-awareness-of-breathing/](https://deerparkmonastery.org/articles/discourse-on-the-full-awareness-of-breathing/).

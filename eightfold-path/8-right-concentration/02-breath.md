@@ -5,7 +5,7 @@
 
 Yesterday you began formal concentration practice using breath awareness. Today we explore why the breath serves as such an ideal foundation for developing sustained attention, and learn specific techniques for deepening your relationship with this most basic life process.
 
-The Buddha himself used breath meditation (*ānāpānasati*) as his primary practice, both before and after his awakening. He praised it as "the foremost among meditation subjects" because it naturally leads to both calm and insight. Unlike many meditation objects that require imagination or complex visualization, the breath is always present, readily available, and intimately connected to both body and mind.
+The Buddha said that he often practiced breath meditation (*ānāpānasati*) before his awakening.[^1] He praised it as "peaceful & exquisite, a refreshing & pleasant abiding."[^2] It naturally leads to both calm and insight. Unlike many meditation objects that require imagination or complex visualization, the breath is always present, readily available, and intimately connected to both body and mind.
 
 The breath also serves as a bridge between voluntary and involuntary processes. You can observe breathing without controlling it, yet you can also influence its rhythm when needed. This makes it perfect for developing the balanced attention that characterizes Right Concentration—neither forcing nor passively spacing out, but maintaining engaged yet relaxed awareness.
 
@@ -33,7 +33,7 @@ If you notice yourself controlling the breath, gently let go of any effort to re
 
 Thich Nhat Hanh, a beloved modern Buddhist teacher, offers a simple yet profound teaching to support breath meditation:
 
-> "Breathing in, I calm my body. Breathing out, I smile. Dwelling in the present moment, I know this is a wonderful moment."
+> "Breathing in, I calm my body. Breathing out, I smile. Dwelling in the present moment, I know this is a wonderful moment."[^3]
 
 This gentle gatha (meditation verse) can be silently repeated as you breathe, helping to anchor attention and cultivate a sense of ease and joy. The words remind us that each breath is an opportunity to relax, to be present, and to bring a gentle smile of appreciation to the moment—no matter what is happening in our lives.
 
@@ -80,3 +80,9 @@ Today, experiment with different approaches to breath meditation to discover wha
 **Reflection**: Which approach felt most natural and supportive for your concentration? Did you notice your mind trying to control the breathing? How did it feel to let go and allow natural breathing rhythm?
 
 Remember that these techniques are tools for developing concentration, not ends in themselves. The goal is discovering what supports sustained, relaxed attention to this fundamental life process that's always available as an anchor for awareness.
+
+[^1]: Dipa Sutta (Samyutta Nikaya 54.8): [https://accesstoinsight.org/tipitaka/sn/sn54/sn54.008.than.html](https://accesstoinsight.org/tipitaka/sn/sn54/sn54.008.than.html).
+
+[^2]: Vesali Sutta (Samyutta Nikaya 54.9), translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/sn/sn54/sn54.009.than.html](https://accesstoinsight.org/tipitaka/sn/sn54/sn54.009.than.html).
+
+[^3]: Thich Nhat Hanh, *Present Moment Wonderful Moment: Mindfulness Verses for Daily Living* (Parallax Press).

@@ -5,9 +5,9 @@
 
 Yesterday, we introduced the four aspects of Right Speech. Today, we'll explore the first aspect in more depth: truthfulness (*sacca-vācā*). The Buddha placed truthfulness at the foundation of ethical speech because without it, trust cannot be established, and meaningful communication becomes impossible.
 
-In the Abhaya Sutta, the Buddha compared his own approach to speaking to that of a skilled physician—using words judiciously to promote healing and well-being:
+In the Abhaya Sutta, the Buddha compared speaking hard truths to removing a stick or a piece of gravel from a baby's mouth, an act of sympathy for the child:
 
->"In the case of words that the Tathagata knows to be factual, true, beneficial, but unendearing and disagreeable to others, the Tathagata knows the right time to use them."
+>"In the case of words that the Tathagata knows to be factual, true, beneficial, but unendearing and disagreeable to others, the Tathagata knows the right time to use them."[^1]
 
 ### Beyond Simple Honesty
 
@@ -62,9 +62,8 @@ Each of these undermines trust and creates disconnection, even when they seem ha
 The Buddha taught that truthfulness must be balanced with skillfulness. In the Abhaya Sutta, he outlined a nuanced approach to determining when and how to speak truth:
 
 1. He would not speak what he knew to be untrue, even if it might be pleasant to hear
-2. He would not always speak what was true if it was merely harmful without benefit
+2. He would not speak what was true but of no benefit, whether or not it was pleasant to hear
 3. He would speak what was true and beneficial, but would choose the right time
-4. He would find gentle ways to speak difficult truths
 
 This framework allows us to be committed to truth while also being sensitive to impact and context.
 
@@ -103,7 +102,7 @@ The commitment to truthfulness takes different forms in different contexts:
 
 ### Reconciliation After Untruthfulness
 
-We all fall short of perfect truthfulness at times. The Buddha taught a process for restoring integrity:
+We all fall short of perfect truthfulness at times. The Buddha taught a process for restoring integrity:[^2]
 1. Recognize the untruthfulness
 2. Acknowledge the harm caused
 3. Make amends where possible
@@ -121,3 +120,7 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, bring awareness to even subtle forms of untruthfulness in your speech—exaggerations, minimizations, or selective sharing. When you notice yourself about to speak in a way that isn't fully truthful, pause and consider: What need am I trying to meet through this untruthfulness? Is there a more truthful way to meet this need?
+
+[^1]: Abhaya Sutta (Majjhima Nikaya 58): [https://accesstoinsight.org/tipitaka/mn/mn.058.than.html](https://accesstoinsight.org/tipitaka/mn/mn.058.than.html). The linked translation, by Thanissaro Bhikkhu, words this slightly differently.
+
+[^2]: Ambalatthika-rahulovada Sutta (Majjhima Nikaya 61): [https://accesstoinsight.org/tipitaka/mn/mn.061.than.html](https://accesstoinsight.org/tipitaka/mn/mn.061.than.html). The Buddha tells his son Rahula to reflect on harm done, admit it openly to someone wise, and show restraint in the future. Making amends is added here.

@@ -11,7 +11,7 @@ This perfectionism often manifests as a demanding inner voice that's never satis
 
 ### Self-Compassion as Path
 
-When practice becomes difficult, many of us default to self-criticism, assuming that being hard on ourselves will somehow improve our efforts. Research in psychology suggests that self-compassion supports greater resilience and perseverance than self-judgment. Psychologist Kristin Neff, a leading researcher in this field, identifies self-compassion as having three components:
+When practice becomes difficult, many of us default to self-criticism, assuming that being hard on ourselves will somehow improve our efforts. Research in psychology suggests that self-compassion supports greater resilience and perseverance than self-judgment. Psychologist Kristin Neff, a leading researcher in this field, identifies self-compassion as having three components:[^1]
 
 - Mindfulness: Acknowledging difficulties without exaggeration or avoidance
 - Common humanity: Recognizing that struggle is part of shared human experience  
@@ -82,3 +82,5 @@ When you catch perfectionism in action, try this simple approach:
 This takes only a moment but can shift your relationship with perfectionism. The goal isn't to eliminate standards or effort, but to practice with the same wisdom and compassion you're trying to develop.
 
 Remember that noticing perfectionism and responding more skillfully is itself the practice—not a detour from it.
+
+[^1]: Kristin D. Neff and Marissa C. Knox, "Self-Compassion," in *Encyclopedia of Personality and Individual Differences* (Springer, 2017): [https://self-compassion.org/wp-content/uploads/2017/09/Neff.Knox2017.pdf](https://self-compassion.org/wp-content/uploads/2017/09/Neff.Knox2017.pdf).
