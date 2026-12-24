@@ -37,7 +37,7 @@ Knowing our typical patterns helps us recognize them more quickly when they aris
 
 ### The RAIN Practice for Working with Obstacles
 
-When we encounter obstacles to Right Intention, the RAIN practice developed by contemporary Buddhist teacher Tara Brach offers a skillful approach. While not found in traditional texts, this practice synthesizes Buddhist principles of mindfulness and compassion in an accessible format:
+When we encounter obstacles to Right Intention, the RAIN practice offers a skillful approach. It was created by the Buddhist teacher Michele McDonald and made widely known by Tara Brach.[^1] While not found in traditional texts, this practice synthesizes Buddhist principles of mindfulness and compassion in an accessible format:
 
 **R - Recognize** what is happening. Simply name the obstacle: "Ah, this is anger," or "This is craving."
 
@@ -45,7 +45,7 @@ When we encounter obstacles to Right Intention, the RAIN practice developed by c
 
 **I - Investigate** with kindness. Get curious about the experience: Where do you feel it in your body? What thoughts accompany it? What need or fear might be underneath it?
 
-**N - Non-identification** or Nurture. Remember that you are not defined by this temporary state, and offer yourself kindness for this human experience.[^1]
+**N - Non-identification** or Nurture. Remember that you are not defined by this temporary state, and offer yourself kindness for this human experience.
 
 ### Specific Antidotes to the Three Poisons
 
@@ -97,4 +97,4 @@ Take a moment to consider:
 
 Throughout today, notice when you experience an obstacle to one of the three aspects of Right Intention. When you notice an obstacle, try using the RAIN practice: Recognize, Allow, Investigate, and Non-identify. Notice how this practice affects your relationship with the obstacle.
 
-[^1]: To learn more about the RAIN practice, see Tara Brach's explanation: [https://www.tarabrach.com/rain/](https://www.tarabrach.com/rain/)
+[^1]: Tara Brach explains the two versions of RAIN, McDonald's and her own: [https://www.tarabrach.com/blog-two-versions-of-acronym-rain/](https://www.tarabrach.com/blog-two-versions-of-acronym-rain/).

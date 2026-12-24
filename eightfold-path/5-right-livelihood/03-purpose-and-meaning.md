@@ -22,7 +22,7 @@ These four elements can help us notice what our work already offers, what's miss
 
 ### Finding Meaning in Imperfect Circumstances
 
-Most of us work in situations that fall short of ideal integration. Economic necessity, limited opportunities, or transitional phases often mean accepting work that isn't perfectly aligned with our deepest values. In these circumstances, several approaches can help us find meaning even in imperfect conditions:
+Most of us work in situations that fall short of this. Economic necessity, limited opportunities, or transitional phases often mean accepting work that isn't perfectly aligned with our deepest values. In these circumstances, several approaches can help us find meaning even in imperfect conditions:
 
 **Purpose Reframing** involves shifting our perspective on why we work. A retail job becomes meaningful when understood as creating moments of human connection. A corporate role acquires greater purpose when we recognize how our work supports families or communities.
 
