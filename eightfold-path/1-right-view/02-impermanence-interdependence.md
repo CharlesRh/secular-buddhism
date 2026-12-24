@@ -3,7 +3,7 @@
 
 ### The Three Marks of Existence
 
-Building on our understanding of the Four Noble Truths, today we explore two fundamental aspects of Right View: impermanence (*anicca*) and interdependence. In Buddhist teaching, these are part of what are called the Three Marks of Existence (the third being *dukkha*, which we explored yesterday).
+Building on our understanding of the Four Noble Truths, today we explore two fundamental aspects of Right View: impermanence (*anicca*) and interdependence. Impermanence is one of what Buddhist teaching traditionally calls the Three Marks of Existence, along with *dukkha*, which we explored yesterday, and non-self (*anatta*). Thich Nhat Hanh taught a related set, the Three Dharma Seals: impermanence, non-self, and nirvana. We'll look at both later in this lesson.
 
 ### Impermanence (Anicca)
 
@@ -69,6 +69,21 @@ When we look closely at what we consider to be "me" or "mine," we find only chan
 This understanding of *anatta* completes the picture of the Three Marks of Existence: impermanence (*anicca*), suffering or unsatisfactoriness (*dukkha*), and non-self (*anatta*). Together, they form the foundation of Right View.
 
 The irony in this cartoon contains deep wisdom: by loosening our grip on a fixed sense of self, we actually come to understand our nature more accurately—as dynamic, interdependent processes rather than isolated entities. This insight naturally leads to greater compassion, as the artificial boundary between "self" and "other" becomes more permeable.
+
+### A Different Set of Three: The Dharma Seals
+
+Thich Nhat Hanh taught a related but different set of three, which he called the Three Dharma Seals:
+
+- **The Three Marks of Existence**: impermanence, *dukkha*, and non-self
+- **The Three Dharma Seals**: impermanence, non-self, and nirvana
+
+The two lists share impermanence and non-self. Where the traditional list names *dukkha*, Thich Nhat Hanh names nirvana. In *The Heart of the Buddha's Teaching*, he explains that impermanence and non-self are true of all things, while suffering is not.
+
+The word "nirvana" can suggest a supernatural realm, but he meant something we can explore in our own experience. He [described nirvana](https://www.lionsroar.com/the-practice-of-looking-deeply/) as "the extinction of all concepts." It is freedom from the fixed ideas we lay over reality, including our ideas about impermanence and non-self.
+
+His teaching also shows how today's themes fit together. Impermanence, he wrote, is reality seen from the point of view of time, and non-self is the same reality seen from the point of view of space. Because nothing exists by itself alone, nothing has a separate self. He called this "interbeing," his word for the interdependence we explored earlier.
+
+We don't need to choose between the two lists. The Three Marks help us understand why we suffer when we cling to what changes. The Three Dharma Seals remind us that freedom can be found in this same changing world when we see it clearly.
 
 ### Practical Reflection
 
