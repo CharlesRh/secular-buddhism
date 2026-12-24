@@ -58,9 +58,11 @@ R.link_open = link_open
 const at = (r, a) => `${(200 + r * Math.sin(a)).toFixed(1)} ${(200 - r * Math.cos(a)).toFixed(1)}`
 const wheel = filled => {
   const q = Math.PI / 4
-  const pieces = Array.from({ length: 8 }, (_, i) =>
-    `<path${i < filled ? ' class="on"' : ''} d="M${at(38, i * q)}L${at(186, i * q)}A186 186 0 0 1 ${at(186, (i + 1) * q)}L${at(38, (i + 1) * q)}A38 38 0 0 0 ${at(38, i * q)}Z"/>`).join('')
-  return `<svg class="wheel" viewBox="0 0 400 400" aria-hidden="true">${pieces}</svg>`
+  const slices = Array.from({ length: filled }, (_, i) =>
+    `<path class="on" stroke="none" d="M${at(38, i * q)}L${at(186, i * q)}A186 186 0 0 1 ${at(186, (i + 1) * q)}L${at(38, (i + 1) * q)}A38 38 0 0 0 ${at(38, i * q)}Z"/>`).join('')
+  const spokes = Array.from({ length: 8 }, (_, i) => `M${at(38, i * q)}L${at(186, i * q)}`).join('')
+  // The same outline goes over every slice, so shaded and empty ones are the same size
+  return `<svg class="wheel" viewBox="0 0 400 400" aria-hidden="true">${slices}<g fill="none"><circle cx="200" cy="200" r="186"/><circle cx="200" cy="200" r="38"/><path d="${spokes}"/></g></svg>`
 }
 const groups = { 1: 'Wisdom', 3: 'Ethics', 6: 'Mental Training' }
 const tree = from => {
