@@ -1,5 +1,7 @@
 # Buddhism Essentials: A Daily Practice Guide
 
+Want something to print? Download [The Eightfold Path on One Page](eightfold-path-one-page.pdf) (PDF).
+
 ## The Four Noble Truths: Understanding Suffering and Freedom
 
 **1. Suffering exists** (*dukkha*)  
