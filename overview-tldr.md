@@ -14,7 +14,7 @@ When we let go of craving and accept impermanence, peace becomes possible. This 
 **4. There's a path to freedom** (*magga*)  
 The Eightfold Path provides practical steps to reduce suffering and find lasting peace. It's not about perfection but direction.
 
-> *"Pain is inevitable. Suffering is optional."* — Often attributed to Buddhist teaching
+> *"Pain is inevitable. Suffering is optional."* — A saying from 12-step recovery programs such as Alcoholics Anonymous[^1]
 
 ## The Eightfold Path: Your Daily Practice Map
 
@@ -121,3 +121,5 @@ This path doesn't promise a life without pain, but it offers something better: a
 *"The path isn't about becoming someone else—it's about being more fully who you already are, with greater wisdom and kindness."*
 
 > *"Peace comes from within. Do not seek it without."* — The Buddha
+
+[^1]: The earliest use found in print is by a 12-step sponsor quoted in James G. Jensen's *Step Two: A Promise of Hope* (Hazelden, 1980). See Barry Popik's research on the saying: [https://barrypopik.com/blog/pain_is_inevitable](https://barrypopik.com/blog/pain_is_inevitable).
