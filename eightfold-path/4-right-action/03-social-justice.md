@@ -44,7 +44,6 @@ Understanding these dimensions of harm expands our understanding of Right Action
 While contemporary social justice language wasn't available to the Buddha, his teachings and actions directly challenged oppressive social structures of his time:
 
 - He rejected the caste system, declaring that worth comes from actions rather than birth
-- He admitted women as full practitioners, challenging gender hierarchies
 - He created a community governed by meetings and majority votes rather than autocratic rule[^4]
 - He invited participation from all social classes, breaking down barriers between groups
 - He challenged wealth hoarding through teachings on generosity and simplicity
