@@ -120,6 +120,8 @@ This path doesn't promise a life without pain, but it offers something better: a
 
 *"The path isn't about becoming someone else—it's about being more fully who you already are, with greater wisdom and kindness."*
 
-> *"Peace comes from within. Do not seek it without."* — The Buddha
+> *"All conditioned things are impermanent. Strive on with diligence."* — The Buddha's final words[^2]
 
 [^1]: The earliest use found in print is by a 12-step sponsor quoted in James G. Jensen's *Step Two: A Promise of Hope* (Hazelden, 1980). See Barry Popik's research on the saying: [https://barrypopik.com/blog/pain_is_inevitable](https://barrypopik.com/blog/pain_is_inevitable).
+
+[^2]: Maha-parinibbana Sutta (Digha Nikaya 16): [https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html](https://www.accesstoinsight.org/tipitaka/dn/dn.16.5-6.than.html). The linked translation, by Thanissaro Bhikkhu, words this differently.
