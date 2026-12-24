@@ -50,6 +50,8 @@ const link_open = (t, i, o, env, self) => {
     const file = path.posix.join(path.posix.dirname(env.file), m[1])
     t[i].attrSet('href', link(env.file, file) + (m[2] || ''))
   }
+  // Other websites and PDFs open in a new tab; pages of the course open in the same one
+  if (/^https?:|\.pdf$/i.test(href)) { t[i].attrSet('target', '_blank'); t[i].attrSet('rel', 'noopener') }
   return self.renderToken(t, i, o)
 }
 R.link_open = link_open
