@@ -43,7 +43,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 **Directly Addressing Suffering**: Healthcare workers alleviating physical pain, mental health professionals addressing psychological suffering, humanitarian workers responding to crises—these roles express the compassionate intention that suffering be relieved whenever possible.
 
-**Meeting Genuine Needs**: A farmer growing nourishing food, a builder creating safe housing, a teacher sharing knowledge—all contribute directly to human flourishing rather than extracting profit from insecurity. As E.F. Schumacher wrote in "Small Is Beautiful," such work serves "the nourishment of life rather than the servant of artificially created wants."
+**Meeting Genuine Needs**: A farmer growing nourishing food, a builder creating safe housing, a teacher sharing knowledge—all contribute directly to human flourishing rather than extracting profit from insecurity. Work like this responds to needs people already have, instead of creating new wants in order to sell to them.
 
 **Regenerative Environmental Impact**: Work that helps heal rather than harm our relationship with the living world—ecological restoration, renewable energy, sustainable agriculture—addresses perhaps the most urgent collective need of our time. Such work recognizes that human well-being ultimately depends on healthy ecosystems.
 
