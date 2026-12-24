@@ -35,7 +35,7 @@ This complexity doesn't mean abandoning ethical discernment but invites a more s
 
 **Transformative Potential**: Sometimes positioned inside imperfect systems, we may have unique opportunities to create positive change. A person in conventional agriculture might implement practices reducing chemical use. An employee in a large corporation might successfully advocate for more sustainable operations. These incremental improvements matter, especially in industries that must evolve rather than disappear overnight.
 
-**Actual Options**: Economic necessity, geographic limitations, discrimination, disability, caregiving responsibilities, and other factors constrain livelihood choices. As labor historian Gabriel Winant writes in "The Next Shift," a worker in a coal mine or factory farm isn't necessarily less ethical than an organic farmer—they may simply have vastly different options given their circumstances.
+**Actual Options**: Economic necessity, geographic limitations, discrimination, disability, caregiving responsibilities, and other factors constrain livelihood choices. As we saw yesterday, a worker at a cigarette factory or in a coal mine isn't necessarily less ethical than a solar panel installer or organic farmer. Before judging a livelihood, our own or someone else's, we can ask what other choices were really available.
 
 ### Qualities of Beneficial Livelihood
 
