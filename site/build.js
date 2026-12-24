@@ -50,6 +50,8 @@ const link_open = (t, i, o, env, self) => {
     const file = path.posix.join(path.posix.dirname(env.file), m[1])
     t[i].attrSet('href', link(env.file, file) + (m[2] || ''))
   }
+  // Other websites and PDFs open in a new tab; pages of the course open in the same one
+  if (/^https?:|\.pdf$/i.test(href)) { t[i].attrSet('target', '_blank'); t[i].attrSet('rel', 'noopener') }
   return self.renderToken(t, i, o)
 }
 R.link_open = link_open
@@ -134,8 +136,8 @@ write('style.css', fs.readFileSync(path.join(__dirname, 'style.css')))
 write('icon.svg', wheel(8).replace('<svg class="wheel"', '<svg xmlns="http://www.w3.org/2000/svg" fill="#fff" stroke="#456b8c" stroke-width="24"').replace('<path', '<circle cx="200" cy="200" r="200" fill="#456b8c" stroke="none"/><path'))
 fs.cpSync(path.join(root, 'eightfold-path/images'), path.join(out, 'eightfold-path/images'), { recursive: true, filter: f => !f.endsWith('.DS_Store') })
 for (const f of fs.readdirSync(root)) if (f.endsWith('.pdf')) fs.copyFileSync(path.join(root, f), path.join(out, f))
-const inter = path.dirname(require.resolve('@fontsource/inter/package.json'))
+const lora = path.dirname(require.resolve('@fontsource/lora/package.json'))
 fs.mkdirSync(path.join(out, 'fonts'))
-for (const f of ['300-normal', '400-normal', '400-italic', '700-normal', '700-italic']) fs.copyFileSync(path.join(inter, `files/inter-latin-${f}.woff2`), path.join(out, `fonts/inter-latin-${f}.woff2`))
-fs.copyFileSync(path.join(inter, 'LICENSE'), path.join(out, 'fonts/LICENSE.txt'))
+for (const set of ['latin', 'latin-ext']) for (const w of ['400-normal', '400-italic', '700-normal', '700-italic']) fs.copyFileSync(path.join(lora, `files/lora-${set}-${w}.woff2`), path.join(out, `fonts/lora-${set}-${w}.woff2`))
+fs.copyFileSync(path.join(lora, 'LICENSE'), path.join(out, 'fonts/LICENSE.txt'))
 console.log(`Built ${pages.length} pages`)
