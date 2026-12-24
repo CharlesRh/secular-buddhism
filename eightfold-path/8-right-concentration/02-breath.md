@@ -33,7 +33,7 @@ If you notice yourself controlling the breath, gently let go of any effort to re
 
 Thich Nhat Hanh, a beloved modern Buddhist teacher, offers a simple yet profound teaching to support breath meditation:
 
-> "Breathing in, I calm my body. Breathing out, I smile. Dwelling in the present moment, I know this is a wonderful moment."
+> "Breathing in, I calm my body. Breathing out, I smile. Dwelling in the present moment, I know this is a wonderful moment."[^3]
 
 This gentle gatha (meditation verse) can be silently repeated as you breathe, helping to anchor attention and cultivate a sense of ease and joy. The words remind us that each breath is an opportunity to relax, to be present, and to bring a gentle smile of appreciation to the moment—no matter what is happening in our lives.
 
@@ -84,3 +84,5 @@ Remember that these techniques are tools for developing concentration, not ends 
 [^1]: Dipa Sutta (Samyutta Nikaya 54.8): [https://accesstoinsight.org/tipitaka/sn/sn54/sn54.008.than.html](https://accesstoinsight.org/tipitaka/sn/sn54/sn54.008.than.html).
 
 [^2]: Vesali Sutta (Samyutta Nikaya 54.9), translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/sn/sn54/sn54.009.than.html](https://accesstoinsight.org/tipitaka/sn/sn54/sn54.009.than.html).
+
+[^3]: Thich Nhat Hanh, *Present Moment Wonderful Moment: Mindfulness Verses for Daily Living* (Parallax Press).

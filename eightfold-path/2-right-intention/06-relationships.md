@@ -60,7 +60,7 @@ When we're truly present with another:
 - We create space to respond rather than react
 - We communicate that this interaction matters
 
-Research in interpersonal neurobiology confirms what contemplative traditions have long taught: being deeply seen and heard by another is a fundamental need and a powerful catalyst for well-being and growth.
+Neuroscience research supports what contemplative traditions have long taught: feeling understood by another person is deeply rewarding and brings us closer together.[^2]
 
 ### Right Intention in Difficult Relationships
 
@@ -98,3 +98,5 @@ Take a moment to consider:
 Choose one relationship that will be part of your day today. Before interacting with this person, take a moment to set your intention. During the interaction, notice any challenges to maintaining that intention. Afterward, reflect on what you learned about yourself and your patterns.
 
 [^1]: Vaca Sutta (Anguttara Nikaya 5.198): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.198.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.198.than.html).
+
+[^2]: Sylvia A. Morelli, Jared B. Torre and Naomi I. Eisenberger, "The Neural Bases of Feeling Understood and Not Understood," *Social Cognitive and Affective Neuroscience* 9, no. 12 (2014): [https://pmc.ncbi.nlm.nih.gov/articles/PMC4249470](https://pmc.ncbi.nlm.nih.gov/articles/PMC4249470).

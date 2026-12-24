@@ -111,7 +111,7 @@ The goal isn't artificial agreement but deeper understanding across differences.
 
 ### Reconciliation Speech
 
-One of the most powerful forms of harmonious speech is reconciliation—words that heal divisions and restore connection. The Buddha offered guidance for such speech:
+One of the most powerful forms of harmonious speech is reconciliation—words that heal divisions and restore connection. It usually takes these steps:
 
 1. Acknowledge the harm that has occurred
 2. Take responsibility for our part without defensiveness

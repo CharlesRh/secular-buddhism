@@ -93,7 +93,7 @@ For many of us, immediate transition to ideal livelihood isn't possible due to e
 
 **Complementary Activities**: Creating positive impact alongside jobs that feel neutral or somewhat harmful—someone in finance might volunteer with economic justice organizations, while someone in conventional agriculture might participate in a community garden using regenerative methods.
 
-As engaged Buddhist teacher Joanna Macy reminds us in "The Work That Reconnects," transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action. Each step toward more ethical livelihood creates momentum for further change.
+As engaged Buddhist teacher Joanna Macy reminds us in the Work That Reconnects, transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action.[^3] Each step toward more ethical livelihood creates momentum for further change.
 
 ### Practical Reflection
 
@@ -114,3 +114,5 @@ Notice how this conscious orientation toward benefit affects your experience of 
 [^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).
 
 [^2]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+
+[^3]: The Work That Reconnects is a group practice Macy describes as a spiral we return to again and again: [https://tricycle.org/magazine/work-reconnects/](https://tricycle.org/magazine/work-reconnects/).

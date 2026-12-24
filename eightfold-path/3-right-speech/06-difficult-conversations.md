@@ -93,7 +93,7 @@ Work toward mutual understanding and next steps:
 
 ### Working with Reactivity
 
-Even with careful preparation, difficult conversations can trigger reactivity in ourselves or others. The Buddha offered guidance for these moments:
+Even with careful preparation, difficult conversations can trigger reactivity in ourselves or others. These practices can help:
 
 **Notice Physical Signs**
 Bodily sensations often signal reactivity before we're consciously aware of it:

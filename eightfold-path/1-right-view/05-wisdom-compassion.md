@@ -31,7 +31,7 @@ The physician and anthropologist Paul Farmer, who dedicated his life to providin
 
 ### Self-Compassion as Foundation
 
-The Buddha taught that we should extend the same care to ourselves that we would to any beloved person. Self-compassion isn't self-indulgence but a recognition that we too are worthy of understanding and kindness. Without this foundation, our compassion for others may become depleted or tinged with resentment.
+Loving-kindness practice extends the same care to ourselves that we would give any beloved person. Self-compassion isn't self-indulgence but a recognition that we too are worthy of understanding and kindness. Without this foundation, our compassion for others may become depleted or tinged with resentment.
 
 Self-compassion involves:
 - Acknowledging our own suffering without judgment

@@ -102,7 +102,7 @@ The commitment to truthfulness takes different forms in different contexts:
 
 ### Reconciliation After Untruthfulness
 
-We all fall short of perfect truthfulness at times. The Buddha taught a process for restoring integrity:
+We all fall short of perfect truthfulness at times. The Buddha taught a process for restoring integrity:[^2]
 1. Recognize the untruthfulness
 2. Acknowledge the harm caused
 3. Make amends where possible
@@ -122,3 +122,5 @@ Take a moment to consider:
 Throughout today, bring awareness to even subtle forms of untruthfulness in your speech—exaggerations, minimizations, or selective sharing. When you notice yourself about to speak in a way that isn't fully truthful, pause and consider: What need am I trying to meet through this untruthfulness? Is there a more truthful way to meet this need?
 
 [^1]: Abhaya Sutta (Majjhima Nikaya 58): [https://accesstoinsight.org/tipitaka/mn/mn.058.than.html](https://accesstoinsight.org/tipitaka/mn/mn.058.than.html). The linked translation, by Thanissaro Bhikkhu, words this slightly differently.
+
+[^2]: Ambalatthika-rahulovada Sutta (Majjhima Nikaya 61): [https://accesstoinsight.org/tipitaka/mn/mn.061.than.html](https://accesstoinsight.org/tipitaka/mn/mn.061.than.html). The Buddha tells his son Rahula to reflect on harm done, admit it openly to someone wise, and show restraint in the future. Making amends is added here.
