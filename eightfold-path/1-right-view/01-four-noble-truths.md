@@ -86,7 +86,7 @@ The practice is not to eliminate these reactions immediately, but to see them cl
 
 Writer Amy Krouse Rosenthal offered a simple instruction for understanding what you should do with your life:
 
->Pay attention to what you pay attention to.
+>Pay attention to what you pay attention to.[^3]
 
 This same advice can also apply to Right View, as it can help us understand where our attention is focused, and before we can see the patterns that create suffering, we need to notice where our minds habitually go. Do we spend most of our mental energy on worry, planning, or rehashing the past? Simply becoming aware of these attention patterns is the first step toward the clear seeing that Right View requires.
 
@@ -118,3 +118,5 @@ Throughout today, notice moments of dissatisfaction or stress. Rather than immed
 [^1]: Tara Brach, *Radical Acceptance: Embracing Your Life with the Heart of a Buddha* (Bantam, 2003).
 
 [^2]: George Saunders, "The Incredible Buddha Boy," in *The Braindead Megaphone* (Riverhead, 2007).
+
+[^3]: Amy Krouse Rosenthal, quoted by John Green in *The Anthropocene Reviewed: Essays on a Human-Centered Planet* (Dutton, 2021).
