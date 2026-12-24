@@ -71,6 +71,28 @@ h1{margin:0;font:400 clamp(1.375rem,3vw,1.75rem)/1.2 var(--font);text-wrap:balan
 .wheel{flex:none;width:64px;fill:none;stroke:var(--on);stroke-width:9}
 .wheel .on{fill:color-mix(in srgb,var(--on) 45%,transparent)}
 
+/* Search */
+.find{margin-left:auto;min-height:44px;padding:0;display:flex;align-items:center;gap:8px;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.find svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.search{width:min(680px,100% - 32px);max-width:none;max-height:calc(100dvh - 2*clamp(16px,9vh,88px));margin:clamp(16px,9vh,88px) auto auto;padding:0 clamp(16px,4vw,28px) 12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);box-shadow:0 16px 48px #0004;overflow-y:auto;overscroll-behavior:contain}
+.search::backdrop{background:#14181c66}
+.search form{position:sticky;top:0;display:flex;align-items:center;gap:16px;background:var(--bg);border-bottom:1px solid var(--line)}
+.search input{flex:1;height:60px;padding:0;border:0;outline:0;background:none;color:inherit;font:400 1.125rem var(--font);appearance:none}
+.search input::placeholder{color:var(--soft);opacity:1}
+.search input::-webkit-search-cancel-button{display:none}
+.search button{min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:400 .9375rem var(--font);cursor:pointer}
+.search p{margin:12px 0 0;color:var(--soft);font-size:.875rem}
+.search p:empty{display:none}
+.search ol{margin:0;padding:0;list-style:none}
+.search li+li{border-top:1px solid var(--line)}
+.search a{display:block;padding:14px 0;color:var(--ink);text-decoration:none}
+.search a:hover strong{text-decoration:underline;text-decoration-thickness:1px}
+.search small{display:block;color:var(--soft);font-size:.875rem;line-height:1.35}
+.search small:empty{display:none}
+.search strong{display:block;margin:1px 0 3px;color:var(--accent);font-weight:400;font-size:1.125rem;line-height:1.3}
+.search .text{display:block;font-size:.9375rem;line-height:1.5;overflow-wrap:anywhere}
+.search mark{background:var(--tint);color:inherit;font-weight:700}
+
 /* Lesson */
 .page{padding:clamp(28px,4vw,48px) max(var(--side),50% - 510px) 0}
 main{max-width:720px;margin:auto}
@@ -81,6 +103,7 @@ main{max-width:720px;margin:auto}
   .side{display:block;position:sticky;top:24px;align-self:start;max-height:calc(100vh - 90px);overflow-y:auto}
   .bar details{display:none}
   .bar{min-height:52px}
+  .find{min-height:36px}
 }
 p{margin:0 0 1.05em;text-wrap:pretty}
 h2{margin:2.1em 0 .55em;color:var(--accent);font:400 1.375rem/1.3 var(--font);text-wrap:balance}
@@ -134,7 +157,9 @@ main a{overflow-wrap:anywhere}
 
 @media(min-width:1000px){.end ol{display:none}}
 @media(max-width:700px){
-  .bar{gap:10px}
+  .bar{gap:14px}
+  .find span{display:none}
+  .find{padding:0 6px}
   .course{font-size:clamp(.8125rem,3.7vw,1.0625rem);text-wrap:balance}
   .hero{gap:14px}
   .wheel{width:52px}

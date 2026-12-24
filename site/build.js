@@ -91,6 +91,17 @@ const box = html => html.split(/(?=<h2|<section class="footnotes")/).map(part =>
   return h && boxes[h[1]] ? `<section class="${boxes[h[1]]}">\n${part}</section>\n` : part
 }).join('')
 
+// ---- Search: the text of each page, split at its headings ----
+const index = []
+const words = html => html
+  .replace(/<sup class="footnote-ref">.*?<\/sup>|<a [^>]*class="footnote-backref".*?<\/a>/g, '')
+  .replace(/<\/?(?:p|h\d|li|ul|ol|blockquote|section|pre|br)\b[^>]*>/g, ' ').replace(/<[^>]+>/g, '')
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
+const sections = html => html.split(/(?=<h\d id="|<section class="footnotes")/).map(part => {
+  const h = part.match(/^(?:<section class="footnotes">)?<h\d(?: id="([^"]*)")?>(.*?)<\/h\d>/)
+  return { id: h ? h[1] || 'fn1' : '', heading: h ? words(h[2]) : '', text: words(h ? part.slice(h[0].length) : part) }
+}).filter(s => s.heading || s.text)
+
 function page(file) {
   const lesson = lessons.find(l => l.file === file)
   let text = read(file), eyebrow = '', title
@@ -108,6 +119,7 @@ function page(file) {
     text = text.slice(m[0].length)
   }
   let body = md.render(text, { file, lesson, ids: {} })
+  index.push({ url: target(file), label: words(md.renderInline(eyebrow)), title: words(md.renderInline(title)), sections: sections(body) })
   if (lesson) body = box(body)
   const up = '../'.repeat(file.split('/').length - 1)
   return `<!DOCTYPE html>
@@ -117,13 +129,14 @@ function page(file) {
 <link rel="icon" type="image/svg+xml" href="${up}icon.svg">
 <link rel="stylesheet" href="${up}style.css"></head><body>
 <header class="top">
-<nav class="bar" aria-label="Course"><span class="course">${COURSE}</span><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
+<nav class="bar" aria-label="Course"><span class="course">${COURSE}</span><button class="find" type="button" aria-label="Search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><span>Search</span></button><details><summary>Lessons</summary><div class="menu">${tree(file)}</div></details></nav>
 <div class="hero">${wheel(lesson ? lesson.week.n : 0)}<hgroup>${eyebrow ? `<p>${md.renderInline(eyebrow)}</p>` : ''}<h1>${md.renderInline(title)}</h1></hgroup></div>
 </header>
 <div class="page"><nav class="side" aria-label="Lessons">${tree(file)}</nav>
 <main>
 ${body}</main></div>
 ${footer(file)}
+<script src="${up}search.js"></script>
 </body></html>
 `
 }
@@ -133,6 +146,8 @@ const write = (f, data) => { const p = path.join(out, f); fs.mkdirSync(path.dirn
 fs.rmSync(out, { recursive: true, force: true })
 for (const f of pages) write(target(f), page(f))
 write('style.css', fs.readFileSync(path.join(__dirname, 'style.css')))
+write('search.js', fs.readFileSync(path.join(__dirname, 'search.js')))
+write('search.json', JSON.stringify(index))
 write('icon.svg', wheel(8).replace('<svg class="wheel"', '<svg xmlns="http://www.w3.org/2000/svg" fill="#fff" stroke="#456b8c" stroke-width="24"').replace('<path', '<circle cx="200" cy="200" r="200" fill="#456b8c" stroke="none"/><path'))
 fs.cpSync(path.join(root, 'eightfold-path/images'), path.join(out, 'eightfold-path/images'), { recursive: true, filter: f => !f.endsWith('.DS_Store') })
 for (const f of fs.readdirSync(root)) if (f.endsWith('.pdf')) fs.copyFileSync(path.join(root, f), path.join(out, f))
