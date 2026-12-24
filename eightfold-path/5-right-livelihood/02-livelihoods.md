@@ -21,7 +21,7 @@ The Buddha's list addressed the most direct forms of harm in his historical cont
 
 **Deception and Manipulation**: Work fundamentally dependent on misleading others or exploiting vulnerabilities includes not just fraud and pyramid schemes but also industries built around manipulating children, exploiting addiction, or deliberately fostering insecurity to sell products. Marketing that relies on creating artificial discontent represents harmful speech when central to one's livelihood.
 
-As Thich Nhat Hanh observed in "The Art of Power," many modern economic activities create "toxic consumption"—products and services harmful simply by existing, regardless of production ethics. This perspective invites us to consider not just how things are made but whether they should be made at all, distinguishing between meeting genuine needs and manufacturing artificial desires.
+Thich Nhat Hanh's Five Mindfulness Trainings warn against "products which contain toxins," and he doesn't only mean alcohol and drugs. His list includes certain websites, games, TV programs, films, magazines and books. Some products do harm however ethically they are made.[^2] This perspective invites us to consider not just how things are made but whether they should be made at all, distinguishing between meeting genuine needs and manufacturing artificial desires.
 
 ### Navigating Complexity in Modern Work
 
@@ -55,7 +55,7 @@ Beyond avoiding harm, Right Livelihood in its fullest expression involves work t
 
 The Effective Altruism movement, associated with philosophers like Peter Singer and William MacAskill, brings valuable perspectives to Right Livelihood. Rather than focusing only on avoiding harm, this approach asks how we might maximize positive impact through career choices.
 
-Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives?[^2] This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
+Singer's "drowning child" thought experiment illustrates this perspective: If we would ruin our clothes without hesitation to save a drowning child, why wouldn't we make comparable sacrifices through our career choices to save distant lives?[^3] This shifts focus from avoiding complicity in harm (important as that is) to actively creating the greatest possible benefit.
 
 For those with options in their career paths, effective altruism suggests three primary approaches:
 
@@ -93,7 +93,7 @@ For many of us, immediate transition to ideal livelihood isn't possible due to e
 
 **Complementary Activities**: Creating positive impact alongside jobs that feel neutral or somewhat harmful—someone in finance might volunteer with economic justice organizations, while someone in conventional agriculture might participate in a community garden using regenerative methods.
 
-As engaged Buddhist teacher Joanna Macy reminds us in the Work That Reconnects, transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action.[^3] Each step toward more ethical livelihood creates momentum for further change.
+As engaged Buddhist teacher Joanna Macy reminds us in the Work That Reconnects, transformation rarely happens all at once but through an ongoing process of awareness, aspiration, and incremental action.[^4] Each step toward more ethical livelihood creates momentum for further change.
 
 ### Practical Reflection
 
@@ -113,6 +113,8 @@ Notice how this conscious orientation toward benefit affects your experience of 
 
 [^1]: Vanijja Sutta (Anguttara Nikaya 5.177): [https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html](https://www.accesstoinsight.org/tipitaka/an/an05/an05.177.than.html).
 
-[^2]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+[^2]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
 
-[^3]: The Work That Reconnects is a group practice Macy describes as a spiral we return to again and again: [https://tricycle.org/magazine/work-reconnects/](https://tricycle.org/magazine/work-reconnects/).
+[^3]: Peter Singer, "Famine, Affluence, and Morality," 1971: [https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
+
+[^4]: The Work That Reconnects is a group practice Macy describes as a spiral we return to again and again: [https://tricycle.org/magazine/work-reconnects/](https://tricycle.org/magazine/work-reconnects/).
