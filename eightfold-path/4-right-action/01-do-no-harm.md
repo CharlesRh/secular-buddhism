@@ -23,7 +23,7 @@ Right Action builds upon the foundation we've established through Right View, Ri
 
 The Buddha emphasized the central importance of ethical conduct with simple, powerful guidance:
 
->"This is how to live best in the world: Never through hatred harm anyone at all."
+>"To avoid all evil, to cultivate good, and to cleanse one's mind—this is the teaching of the Buddhas."[^1]
 
 ### The Two Core Principles of Right Action
 
@@ -137,3 +137,5 @@ Choose one ordinary activity today—perhaps eating a meal, making a purchase, o
 - Is there a small adjustment you could make to reduce harm or increase benefit?
 
 Notice how this reflection influences your experience of the action and what insights arise about your relationship with the wider world.
+
+[^1]: Dhammapada, verse 183, translated by Acharya Buddharakkhita: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.14.budd.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.14.budd.html).
