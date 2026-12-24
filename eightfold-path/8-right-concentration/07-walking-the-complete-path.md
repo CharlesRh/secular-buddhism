@@ -61,11 +61,7 @@ The Buddha first taught the Eightfold Path to five men who had left ordinary lif
 
 Buddhist practice is measured in years and decades, not weeks or months. Understanding this longer timeline helps maintain realistic expectations and sustainable engagement.
 
-**Years one through five** typically focus on establishing basic practices, understanding fundamental teachings, and integrating insights into daily life. This is where most practitioners spend considerable time, and it's exactly where you should be.
-
-**Years five through fifteen** often involve deepening concentration, exploring more subtle aspects of wisdom, and finding ways to serve others through your developing understanding. Community involvement and teaching others frequently emerge during this period.
-
-**Beyond fifteen years**, practice becomes less about learning new techniques and more about embodying the path naturally. Advanced practitioners often report that the basics they learned early—mindfulness, compassion, ethical conduct—remain their primary practices, but with much greater depth and consistency.
+Everyone moves at their own pace, so don't worry about how far along you are. People who have practiced for decades are still working on mindfulness, compassion, and ethical conduct, the same things you've been learning here. It's always called practice for a reason.
 
 ### Continuing Your Journey
 
