@@ -42,13 +42,13 @@ Right View is listed first in the Eightfold Path because it provides the foundat
 - Right Mindfulness might lack discernment about what to be mindful of
 - Right Concentration might be used for purposes that don't lead to freedom
 
-At the same time, each aspect of the path deepens our understanding of Right View. This is why the Buddha described the path as a spiral rather than a linear progression—each element reinforces and deepens the others.
+At the same time, each aspect of the path deepens our understanding of Right View. This is why the path is more like a spiral than a straight line: each element reinforces and deepens the others.
 
 ### Holding Views Lightly
 
 Paradoxically, an important aspect of Right View is holding our views—even Buddhist ones—lightly. The Buddha warned against clinging to views, even correct ones. When we grasp tightly to concepts, they become rigid positions rather than liberating insights.
 
-As the Chinese Zen master Seng-ts'an wrote: "Do not seek the truth; only cease to cherish opinions."
+As the Chinese Zen master Seng-ts'an wrote: "Do not search for the truth; only cease to cherish opinions."[^1]
 
 ### Practical Reflection
 
@@ -64,3 +64,5 @@ Set an intention to bring one aspect of Right View into each day in the coming w
 ### Looking Ahead
 
 As we conclude our exploration of Right View, we prepare to move into Week 2, where we'll explore Right Intention. While Right View provides the framework for understanding, Right Intention connects this understanding with our motivation and purpose. Together, they form the wisdom aspect of the Eightfold Path.
+
+[^1]: Seng-ts'an, *Hsin Hsin Ming*, translated by Richard B. Clarke: [https://home.csulb.edu/~wweinste/HsinHsinMing.html](https://home.csulb.edu/~wweinste/HsinHsinMing.html).
