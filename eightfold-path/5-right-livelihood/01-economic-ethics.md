@@ -128,4 +128,4 @@ Take a moment to consider:
 
 Today, bring conscious awareness to your work (or other economic activity if you're not employed). Choose one routine task and approach it with full presence—noticing physical sensations, emotions, thoughts, and impacts as you engage. If you're not currently employed, bring this same awareness to how you use and manage resources.
 
-At day's end, reflect: How did bringing greater awareness affect your experience of work? What insights emerged about your relationship with livelihood? Where do you see opportunities to align your economic participation more fully with your values
+At day's end, reflect: How did bringing greater awareness affect your experience of work? What insights emerged about your relationship with livelihood? Where do you see opportunities to align your economic participation more fully with your values?

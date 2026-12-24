@@ -46,7 +46,7 @@ One of the most important insights from this week involves recognizing that form
 
 **Integration** happens when the boundaries between "practice time" and "regular life" begin to dissolve, creating a more seamless quality of awareness throughout the day.
 
-A key insight from Thich Nhat Hanh's teaching is that an everyday activity like washing dishes mindfully is spiritual practice, not preparation for it. The kitchen sink becomes as sacred as the meditation cushion—there's no separation between mindfullness practice and living life. Every activity offers an opportunity to develop awareness, presence, and compassion.
+A key insight from Thich Nhat Hanh's teaching is that an everyday activity like washing dishes mindfully is spiritual practice, not preparation for it. The kitchen sink becomes as sacred as the meditation cushion—there's no separation between mindfulness practice and living life. Every activity offers an opportunity to develop awareness, presence, and compassion.
 
 ### Mindfulness Supporting All Other Path Factors
 

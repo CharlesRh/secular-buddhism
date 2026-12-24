@@ -87,7 +87,7 @@ Then, consider these questions:
 - Which insights from this week most resonated with your experience?
 - What specific changes might you make to better align your livelihood with your values?
 - Where do you see opportunities to bring greater mindfulness to your work?
-- How might you continue developing Right Livelihood as the weeks ahead?
+- How might you continue developing Right Livelihood in the weeks ahead?
 
 Finally, set one concrete intention for applying Right Livelihood principles in the coming week. This might be something simple like beginning each workday with three mindful breaths, experimenting with email boundaries, or finding one way to express kindness in your workplace.
 

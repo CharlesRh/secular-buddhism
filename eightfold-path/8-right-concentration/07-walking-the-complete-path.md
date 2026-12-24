@@ -83,7 +83,7 @@ As this course ends, your practice begins in earnest. Several areas deserve part
 
 Your exploration of the Eightfold Path can continue through several avenues:
 
-**Classical texts** like the *Majjhima Nikaya* (Middle Length Discourses) contain the Buddha's core teachings on the path. Modern translations make these ancient wisdom accessible to contemporary readers.
+**Classical texts** like the *Majjhima Nikaya* (Middle Length Discourses) contain the Buddha's core teachings on the path. Modern translations make this ancient wisdom accessible to contemporary readers.
 
 **Contemporary teachers** like Jack Kornfield, Joseph Goldstein, Tara Brach, and others offer interpretations of Buddhist teachings for modern practitioners. Their books, podcasts, and online teachings provide ongoing guidance.
 
