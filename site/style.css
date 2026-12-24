@@ -1,0 +1,127 @@
+/* Helvetica Neue comes with Macs, iPhones and iPads; Inter is the free match everywhere else */
+@font-face{font-family:Inter;font-weight:300;font-style:normal;src:url(fonts/inter-latin-300-normal.woff2);font-display:swap}
+@font-face{font-family:Inter;font-weight:400;font-style:normal;src:url(fonts/inter-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Inter;font-weight:400;font-style:italic;src:url(fonts/inter-latin-400-italic.woff2);font-display:swap}
+@font-face{font-family:Inter;font-weight:700;font-style:normal;src:url(fonts/inter-latin-700-normal.woff2);font-display:swap}
+@font-face{font-family:Inter;font-weight:700;font-style:italic;src:url(fonts/inter-latin-700-italic.woff2);font-display:swap}
+
+:root{
+  color-scheme:light dark;
+  --c:#456b8c; /* the one color; everything else is mixed from it */
+  --bg:light-dark(#fff,#14181c);
+  --ink:light-dark(#23272a,#dfe3e5);
+  --soft:light-dark(#50575b,#a6aeb2);
+  --accent:light-dark(var(--c),color-mix(in srgb,var(--c) 45%,#fff));
+  --tint:light-dark(color-mix(in srgb,var(--c) 11%,#fff),color-mix(in srgb,var(--c) 28%,#14181c));
+  --line:light-dark(color-mix(in srgb,var(--c) 34%,#fff),color-mix(in srgb,var(--c) 60%,#14181c));
+  --deep:light-dark(var(--c),color-mix(in srgb,var(--c) 70%,#000));
+  --font:"Helvetica Neue",Inter,Arial,sans-serif;
+  --side:max(20px,5vw);
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--font);overflow-x:clip}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Top band */
+.top{background:var(--deep);color:#fff;position:relative}
+.bar a{text-decoration:none}
+.bar a:hover{text-decoration:underline}
+.top .bar>a,.bar>details>summary{color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px max(var(--side),50% - 510px);font:400 .875rem/1.3 var(--font)}
+.bar>details>summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:8px}
+.bar>details>summary::-webkit-details-marker{display:none}
+.bar>details>summary::after{content:"";width:7px;height:7px;border:solid;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.bar>[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.menu{position:absolute;z-index:4;right:max(var(--side),50% - 510px);top:52px;width:min(340px,calc(100% - 2*var(--side)));max-height:70vh;overflow-y:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:16px 20px;box-shadow:0 12px 32px #0003}
+
+/* Lesson list: in the side column on wide screens, in the menu on small ones */
+.tree{font:400 .9375rem/1.35 var(--font)}
+.tree p{margin:18px 0 2px;color:var(--soft);font-size:.875rem}
+.tree p:first-child{margin-top:0}
+.tree summary,.top .tree summary{color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:36px;font-size:.9375rem}
+.tree summary::-webkit-details-marker{display:none}
+.tree summary::after,.tree [open] summary::after{content:"";flex:none;width:6px;height:6px;margin-right:3px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
+.tree [open] summary::after{transform:translateY(-2px) rotate(45deg)}
+.tree .now summary{font-weight:700;color:var(--accent)}
+.tree ol{margin:0 0 10px;padding:0;list-style:none;border-left:1px solid var(--line)}
+.tree a{display:block;padding:6px 0 6px 14px;color:var(--soft);text-decoration:none}
+.tree a:hover{color:var(--accent);text-decoration:underline}
+.tree>a{padding-left:0}
+.tree li [aria-current]{color:var(--accent);font-weight:700;border-left:3px solid var(--accent);margin-left:-2px;padding-left:13px}
+
+.hero{padding:4px max(var(--side),50% - 510px) 24px;display:flex;align-items:center;gap:18px}
+.hero p{margin:0 0 4px;font:400 .875rem/1.3 var(--font);color:#ffffffd0}
+h1{margin:0;font:300 clamp(1.375rem,3vw,1.75rem)/1.2 var(--font);text-wrap:balance}
+.wheel{flex:none;width:64px;fill:none;stroke:#ffffffa0;stroke-width:10}
+.wheel .on{fill:#fff;stroke:var(--deep)}
+
+/* Lesson */
+.page{padding:clamp(28px,4vw,48px) max(var(--side),50% - 510px) 0}
+main{max-width:720px;margin:auto}
+.side{display:none}
+@media(min-width:1000px){
+  .page{display:grid;grid-template-columns:240px minmax(0,1fr);gap:60px}
+  main{margin:0}
+  .side{display:block;position:sticky;top:24px;align-self:start;max-height:calc(100vh - 90px);overflow-y:auto}
+  .bar details{display:none}
+  .bar{min-height:52px}
+}
+p{margin:0 0 1.05em;text-wrap:pretty}
+h2{margin:2.1em 0 .55em;color:var(--accent);font:300 1.375rem/1.3 var(--font);text-wrap:balance}
+main>h2:first-child{margin-top:0}
+main ul,main ol{padding-left:1.3em;margin-bottom:1.15em}
+main li{margin:0 0 .35em;padding-left:.2em}
+main li::marker{color:var(--accent)}
+p:has(+ul),p:has(+ol){margin-bottom:.4em}
+blockquote{margin:1.4em 0;padding:0 clamp(24px,6vw,48px);font-style:italic}
+blockquote em{font-style:normal}
+blockquote p{margin:0}
+sup{font:400 .7em/0 var(--font)}
+sup a{text-decoration:none;padding:.5em .1em}
+
+h3{margin:1.6em 0 .4em;font:700 1rem/1.4 var(--font)}
+main img{display:block;max-width:100%;height:auto;margin:1.6em auto}
+p:has(>img){margin:0}
+pre{overflow-x:auto;margin:1.4em 0;padding:18px 20px;background:var(--tint);font:400 .875rem/1.5 ui-monospace,Menlo,Consolas,monospace}
+table{display:block;overflow-x:auto;border-collapse:collapse}
+td,th{padding:6px 14px 6px 0;text-align:left;border-bottom:1px solid var(--line)}
+main a{overflow-wrap:anywhere}
+
+/* Reflection and practice */
+.reflect,.practice{padding:clamp(22px,4vw,36px) clamp(20px,4vw,40px)}
+.reflect{margin-top:3em;border:1px solid var(--line)}
+.practice{margin-top:20px;background:var(--tint)}
+.reflect h2,.practice h2{margin:0 0 .45em}
+.reflect>:last-child,.practice>:last-child{margin-bottom:0}
+
+/* Footnotes */
+.footnotes{margin-top:3em;color:var(--soft);font:400 .875rem/1.5 var(--font)}
+.footnotes h2{font-size:1rem;font-weight:400;margin:0 0 .5em}
+.footnotes ol{margin:0;padding-left:1.4em}
+.footnotes li{overflow-wrap:anywhere}
+.footnotes p{margin:0 0 .5em}
+.footnotes li:target{background:var(--tint)}
+.footnote-backref{text-decoration:none;padding:.3em}
+
+/* Next lesson and the week */
+.end{margin-top:clamp(48px,7vw,80px);background:var(--deep);color:#fff;padding:clamp(32px,5vw,56px) var(--side);font-family:var(--font)}
+.end>div{max-width:1020px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
+.end a{color:#fff;text-decoration:none}
+.end a:hover{text-decoration:underline}
+.end p{margin:0 0 6px;color:#ffffffd0;font-size:.9375rem;line-height:1.35}
+.end strong{display:block;font:300 clamp(1.375rem,2.6vw,1.625rem)/1.25 var(--font);text-wrap:balance}
+.end ol{margin:0;padding:0;list-style:none;font-size:.9375rem;line-height:1.35}
+.end li{display:grid;grid-template-columns:3.6em 1fr;padding:9px 0;border-top:1px solid #ffffff38}
+.end li span{color:#ffffffd0}
+.end .prev{display:inline-block;margin-top:24px;font-size:.9375rem;color:#ffffffd0}
+.end [aria-current]{font-weight:700}
+
+@media(min-width:1000px){.end ol{display:none}}
+@media(max-width:700px){
+  .hero{gap:14px;padding-bottom:18px}
+  .wheel{width:52px}
+  .end>div{grid-template-columns:minmax(0,1fr)}
+}
+@media print{.bar,.end,.wheel{display:none}.top{background:none;color:#000}.hero p{color:#000}}
