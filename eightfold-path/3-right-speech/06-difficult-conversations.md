@@ -5,9 +5,9 @@
 
 As we continue our exploration of Right Speech, today we focus on one of its most challenging applications: difficult conversations. Whether addressing conflict, giving feedback, discussing sensitive topics, or setting boundaries, these conversations test our ability to integrate all aspects of Right Speech—truthfulness, harmony, gentleness, and meaning.
 
-The Buddha recognized that easy conversations don't reveal the depth of our practice. It's in challenging moments that our commitment to wise speech is truly tested:
+Easy conversations don't reveal the depth of our practice. It's in challenging moments that our commitment to wise speech is truly tested. A verse attributed to the Buddha in the later Buddhist tradition describes this kind of testing:
 
->"Just as gold is burnt, cut, rubbed, and tested to verify its authenticity, so too should you examine my words. Do not accept them merely out of respect for me."
+>"Just as gold is burnt, cut, rubbed, and tested to verify its authenticity, so too should you examine my words. Do not accept them merely out of respect for me."[^1]
 
 This teaching invites us to apply the same discernment to our own speech, especially when the stakes are high and emotions are strong.
 
@@ -152,3 +152,5 @@ Identify a moderately challenging conversation you need to have. Before engaging
 4. Prepare for possible reactivity (yours or theirs)
 
 After the conversation, reflect on what went well and what you learned, regardless of the outcome. Remember that Right Speech is a practice, not a perfection—each conversation is an opportunity to deepen your skills and understanding.
+
+[^1]: The verse is preserved in Śāntarakṣita's *Tattvasaṃgraha*, chapter 30, which does not name the sutra it comes from: [https://www.lotsawahouse.org/words-of-the-buddha/just-as-gold](https://www.lotsawahouse.org/words-of-the-buddha/just-as-gold). The linked translation, by Adam Pearcey, words this differently.
