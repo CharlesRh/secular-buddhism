@@ -5,9 +5,9 @@
 
 Yesterday, we introduced the four aspects of Right Speech. Today, we'll explore the first aspect in more depth: truthfulness (*sacca-vācā*). The Buddha placed truthfulness at the foundation of ethical speech because without it, trust cannot be established, and meaningful communication becomes impossible.
 
-In the Abhaya Sutta, the Buddha compared his own approach to speaking to that of a skilled physician—using words judiciously to promote healing and well-being:
+In the Abhaya Sutta, the Buddha compared speaking hard truths to removing a stick or a piece of gravel from a baby's mouth, an act of sympathy for the child:
 
->"In the case of words that the Tathagata knows to be factual, true, beneficial, but unendearing and disagreeable to others, the Tathagata knows the right time to use them."
+>"In the case of words that the Tathagata knows to be factual, true, beneficial, but unendearing and disagreeable to others, the Tathagata knows the right time to use them."[^1]
 
 ### Beyond Simple Honesty
 
@@ -121,3 +121,5 @@ Take a moment to consider:
 ### Today's Practice
 
 Throughout today, bring awareness to even subtle forms of untruthfulness in your speech—exaggerations, minimizations, or selective sharing. When you notice yourself about to speak in a way that isn't fully truthful, pause and consider: What need am I trying to meet through this untruthfulness? Is there a more truthful way to meet this need?
+
+[^1]: Abhaya Sutta (Majjhima Nikaya 58): [https://accesstoinsight.org/tipitaka/mn/mn.058.than.html](https://accesstoinsight.org/tipitaka/mn/mn.058.than.html). The linked translation, by Thanissaro Bhikkhu, words this slightly differently.
