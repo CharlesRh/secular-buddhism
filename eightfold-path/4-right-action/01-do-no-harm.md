@@ -79,10 +79,24 @@ His version names mutual consent, long-term commitment, and protecting children 
 
 The precept connects to what we've already covered. Craving can make it easy to overlook how another person feels. Honesty and goodwill help us notice, and they matter as much in a relationship of thirty years as they do on a first date.
 
+### Alcohol and Drugs
+
+The fifth precept is about keeping a clear mind, because the other four are harder to keep without one. Buddhists read it in different ways. Theravada tradition generally treats any alcohol or recreational drug as breaking the precept, while some Zen teachers see no problem with a little beer or wine.[^5]
+
+Thich Nhat Hanh didn't drink, and he encouraged others to stop too. "One glass can bring about a second glass," he wrote.[^6] He was thinking of other people as much as himself, since children and friends learn from what we do:
+
+>"You are practicing not for yourself alone, but for everyone."[^6]
+
+He also looked at the reasons people drink. His version of the precept includes this commitment:
+
+>"I am determined not to try to cover up loneliness, anxiety, or other suffering by losing myself in consumption."[^7]
+
+That applies to a phone or a shopping cart as well as a bottle. Week 1 described craving as wanting things to be different from how they are, and a drink at the end of a hard day can be exactly that. For people who have become dependent, doctors and recovery groups can help.
+
 ### The Universal Test: Kant's Categorical Imperative
 
 When facing ethical dilemmas, philosopher Immanuel Kant offered a powerful test: 
-> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^5]
+> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^8]
 
 This complements Buddhist ethics beautifully. Before acting, ask:
 - "What if everyone in my situation acted this way?"
@@ -174,4 +188,10 @@ Notice how this reflection influences your experience of the action and what ins
 
 [^4]: Thich Nhat Hanh, "The Five Mindfulness Trainings," third training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
 
-[^5]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.
+[^5]: "Buddhist Views on Intoxicants," *Lion's Roar*: [https://lionsroar.com/yes-never-sometimes/](https://lionsroar.com/yes-never-sometimes/).
+
+[^6]: Thich Nhat Hanh, "The Fifth Precept: Diet for a Mindful Society," from *For a Future to Be Possible* (Parallax Press, 1993): [https://thubtenchodron.org/?p=90399](https://thubtenchodron.org/?p=90399).
+
+[^7]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
+
+[^8]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.
