@@ -67,10 +67,22 @@ The first precept covers animals as well as people. The Buddha described someone
 
 Keeping the precepts is also a gift to everyone around you. Someone who gives up killing, the Buddha said, "gives freedom from danger, freedom from animosity, freedom from oppression to limitless numbers of beings."[^3] Others can relax around you when they know you won't hurt them, steal from them, or lie to them.
 
+### Sex and Relationships
+
+The early texts explain the third precept with a list of people who are off limits, including anyone who is married, engaged, or still under their family's protection.[^2] The list reflects its time, and it was written with men in mind. The concern behind it is still familiar: sex can break trust and hurt people.
+
+Modern teachers often describe the precept in terms of care. Thich Nhat Hanh called his version "True Love," and it includes these words:
+
+>"Knowing that sexual desire is not love, and that sexual activity motivated by craving always harms myself as well as others..."[^4]
+
+His version names mutual consent, long-term commitment, and protecting children from abuse. It also includes a commitment "not to discriminate against any form of gender identity or sexual orientation."[^4]
+
+The precept connects to what we've already covered. Craving can make it easy to overlook how another person feels. Honesty and goodwill help us notice, and they matter as much in a relationship of thirty years as they do on a first date.
+
 ### The Universal Test: Kant's Categorical Imperative
 
 When facing ethical dilemmas, philosopher Immanuel Kant offered a powerful test: 
-> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^4]
+> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^5]
 
 This complements Buddhist ethics beautifully. Before acting, ask:
 - "What if everyone in my situation acted this way?"
@@ -160,4 +172,6 @@ Notice how this reflection influences your experience of the action and what ins
 
 [^3]: Abhisanda Sutta (Anguttara Nikaya 8.39): [https://dhammatalks.org/suttas/AN/AN8_39.html](https://dhammatalks.org/suttas/AN/AN8_39.html).
 
-[^4]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.
+[^4]: Thich Nhat Hanh, "The Five Mindfulness Trainings," third training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
+
+[^5]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.
