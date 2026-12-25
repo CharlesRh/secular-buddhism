@@ -56,6 +56,10 @@ Understanding karma isn't about assigning blame for suffering or generating guil
 - Make wiser choices that lead to greater well-being
 - Respond to difficulties with understanding rather than judgment
 
+Karma doesn't explain everything that happens to us. Sometimes we suffer because of our own actions, as when we lie to a friend and lose their trust. Often we suffer for other reasons. A wanderer named Sivaka once asked the Buddha about people who believed that everything we feel, pleasant or painful, comes from what we did in the past. The Buddha said they were wrong. Our own past actions are one cause, he said, but so are illness, the weather, and being treated harshly by others.[^6]
+
+So if you get sick, lose your job, or are treated badly, it may have nothing to do with anything you did. Remember this when you see other people suffering, too. What you can shape is how you respond.
+
 ### Karma in Daily Life
 
 Karma isn't just about big decisions but about the countless small choices we make daily:
@@ -90,3 +94,5 @@ Throughout today, pause before acting and briefly check your intention. Ask your
 [^4]: Walt Whitman, "Song of Myself," section 52: [https://poets.org/poem/song-myself-52](https://poets.org/poem/song-myself-52).
 
 [^5]: Thich Nhat Hanh, *Reincarnation* (London: Rider, 2025): [https://www.penguin.co.uk/books/477110/reincarnation-by-hanh-thich-nhat/9781846048982](https://www.penguin.co.uk/books/477110/reincarnation-by-hanh-thich-nhat/9781846048982).
+
+[^6]: Sivaka Sutta (Samyutta Nikaya 36.21): [https://dhammatalks.org/suttas/SN/SN36_21.html](https://dhammatalks.org/suttas/SN/SN36_21.html).
