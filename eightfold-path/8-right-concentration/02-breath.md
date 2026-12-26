@@ -3,7 +3,7 @@
 
 ### The Perfect Meditation Object
 
-Yesterday you began formal concentration practice using breath awareness. Today we explore why the breath serves as such an ideal foundation for developing sustained attention, and learn specific techniques for deepening your relationship with this most basic life process.
+You've been sitting with your breath since Week 1. Today we look at why the breath is such a good place to rest your attention, and try two other ways to practice with it.
 
 The Buddha said that he often practiced breath meditation (*ānāpānasati*) before his awakening.[^1] He praised it as "peaceful & exquisite, a refreshing & pleasant abiding."[^2] It naturally leads to both calm and insight. Unlike many meditation objects that require imagination or complex visualization, the breath is always present, readily available, and intimately connected to both body and mind.
 
