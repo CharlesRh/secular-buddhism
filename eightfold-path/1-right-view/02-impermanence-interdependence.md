@@ -82,7 +82,7 @@ This cartoon captures a profound philosophical difference that relates directly 
 
 The Greek maxim "Know thyself," which Socrates often discussed, was carved at the temple of Apollo at Delphi.[^6] It can sound as if there is a fixed, essential self to discover. The Buddha's teaching points instead to *anatta* (non-self) - the third mark of existence. This isn't nihilism but an invitation to investigate what we call "self" and discover that it lacks independent, permanent existence.
 
-When we look closely at what we consider to be "me" or "mine," we find only changing processes (physical sensations, emotions, perceptions, mental formations, and consciousness) none of which remain stable or independent. What we call "self" is more like a river than a rock, a flowing process rather than a fixed entity.
+When we look closely at what we consider to be "me" or "mine," we find only changing processes (form, feeling, perception, mental formations, and consciousness) none of which remain stable or independent. What we call "self" is more like a river than a rock, a flowing process rather than a fixed entity.
 
 Non-self can sound like a claim that our inner life is an illusion. Some people have come to that conclusion about consciousness itself, and the story often starts with René Descartes. In the seventeenth century, he argued that mind and body are two different kinds of thing. The mind thinks and takes up no space, while the body takes up space and doesn't think. This left a puzzle known as the mind-body problem: if the two are so different, how can a decision move an arm, or a cut on the hand cause pain?[^7]
 
