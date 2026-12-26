@@ -53,13 +53,13 @@ Establishing formal meditation practice requires attention to several practical 
 
 **Environment**: Choose a quiet space where you won't be interrupted. Turn off phones and other devices. If you live with others, let them know you're meditating.
 
-**Timing**: Start with sessions you can maintain consistently rather than ambitious lengths you'll abandon. Ten to fifteen minutes daily is more valuable than occasional hour-long sessions.
+**Timing**: Start with sessions you can maintain consistently rather than ambitious lengths you'll abandon. Twenty minutes daily is more valuable than occasional hour-long sessions.
 
 **The Breath as Your Anchor**: Among all possible meditation objects, the breath offers unique advantages. It's always available, neither exciting nor unpleasant, naturally calming, and anchors awareness in the present moment. Simply observe the natural rhythm of inhalation and exhalation without trying to control it.
 
 ### Today's Practice
 
-Set aside 10-15 minutes for your first formal concentration session:
+Sit for 20 minutes today, or for as long as you've worked up to:
 
 **Preparation**: Find a quiet space and comfortable posture. Set a timer so you don't need to check the time. Take three conscious breaths to settle into the practice.
 

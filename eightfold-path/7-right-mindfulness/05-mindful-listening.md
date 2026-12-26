@@ -61,7 +61,7 @@ How we speak also offers opportunities for practice:
 
 ### Today's Practice
 
-**Formal listening meditation** (10-15 minutes): Sit quietly and listen to sounds around you without labeling or analyzing them. Simply receive whatever sounds arise. Practice the same receptive attention you'll bring to human voices.
+**Formal listening meditation** (20 minutes): Sit quietly and listen to sounds around you without labeling or analyzing them. Simply receive whatever sounds arise. Practice the same receptive attention you'll bring to human voices.
 
 **Choose one important conversation** today to practice deep listening. Before it begins, take three conscious breaths and set the intention to listen with your whole being. During the conversation:
 - Notice when your mind starts planning responses

@@ -59,7 +59,7 @@ Sometimes strong emotions arise during meditation—sadness, anger, fear, or gri
 
 **Use the breath as an anchor**: When emotions feel overwhelming, return attention to breathing. The breath provides a stable reference point that can help you ride out emotional storms.
 
-**Practice self-compassion**: Treat yourself with the same kindness you'd offer a good friend experiencing difficulty. Emotional arising during meditation is normal and often indicates that the practice is working.
+**Practice self-compassion**: Treat yourself with the same kindness you'd offer a good friend experiencing difficulty. Strong feelings are common in meditation, and you can stop whenever they become too much.
 
 ### Mental Restlessness and Monkey Mind
 
@@ -89,7 +89,7 @@ Remember that adjusting your practice skillfully is part of developing wisdom, n
 
 ### Today's Practice
 
-Today, practice a longer meditation session (15-20 minutes) with special attention to how you work with distractions:
+Today, sit for 20 minutes with special attention to how you work with distractions:
 
 **Set your intention**: Before beginning, remind yourself that distractions are natural and each return to the breath is valuable practice.
 

@@ -115,7 +115,7 @@ For your final formal practice in this course, design an integrated session that
 
 **Preparation** (5 minutes): Sit quietly and reflect on your intentions for practice and life. Reconnect with your commitment to the path of wisdom and compassion.
 
-**Concentration practice** (15-20 minutes): Practice either breath meditation or lovingkindness meditation, using the skills you've developed to work skillfully with whatever arises.
+**Concentration practice** (20 minutes): Practice either breath meditation or lovingkindness meditation, using the skills you've developed to work skillfully with whatever arises.
 
 **Integration reflection** (10 minutes): Consider how your practice connects with your daily life, your relationships, and your participation in the world. How might you embody the eight factors of the path more fully?
 

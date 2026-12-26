@@ -60,6 +60,20 @@ Sadness often needs more time in the "Allow" phase than other emotions. Our cult
 **Working with Craving and Desire:**
 When investigating craving, look for the underlying need beneath the specific want. You might crave chocolate but actually need comfort, or crave a new purchase but actually need a sense of accomplishment. Understanding the deeper need often opens more skillful ways to respond.
 
+### When Someone You Love Dies
+
+Years of practice don't spare anyone from grief. When Thich Nhat Hanh's mother died, he wrote in his journal, "A serious misfortune of my life has arrived."[^1] He was a monk who had spent years studying impermanence, and he still grieved:
+
+>"I suffered for more than one year after the passing away of my mother."[^1]
+
+Then one night he dreamed that the two of them were sitting together and talking. He woke at about two in the morning, feeling that he had never lost her:
+
+>"The impression that my mother was still with me was very clear."[^1]
+
+He came to see her as alive in him, which is the same continuation we looked at in Week 1. That understanding came after a long time of missing her, and he didn't hurry it.
+
+Grief has no schedule. Some people feel it for years, and it can return on a birthday or with a song. You may find the person you lost in a phrase you use, a recipe you make, or the way you treat your own children. Talking about them with others who loved them can help. So can a grief counselor, especially if the loss makes it hard to get through the day.
+
 ### Transforming Emotional Energy
 
 One of the most powerful aspects of working with difficult emotions through Right Effort is learning to transform their energy rather than waste it in resistance or reactivity. Strong emotions contain tremendous energy that, when handled skillfully, can fuel beneficial action.
@@ -90,3 +104,5 @@ Start with milder emotions to build skill before working with more intense feeli
 Pay special attention to how emotions change when met with awareness rather than resistance. Often, the simple act of recognizing and allowing an emotion begins to transform it naturally, without any force on your part.
 
 Remember that every difficult emotion you meet with skillful awareness strengthens your capacity to respond rather than react, creating more freedom and peace in your daily life.
+
+[^1]: Thich Nhat Hanh, *No Death, No Fear* (Riverhead Books, 2002), excerpted by Beliefnet: [https://www.beliefnet.com/faiths/buddhism/2002/09/no-birth-no-death.aspx](https://www.beliefnet.com/faiths/buddhism/2002/09/no-birth-no-death.aspx).

@@ -38,9 +38,27 @@ Impermanence can initially seem like a source of anxiety. If everything is chang
 - Develop resilience in the face of difficulty
 - Recognize that painful states will also pass
 
+### Remembering That We Will Die
+
+The hardest change to accept is our own death. The Buddha named five facts that everyone should reflect on often, "whether one is a woman or a man, lay or ordained."[^3] Plum Village, the community Thich Nhat Hanh founded, recites them this way:
+
+>I am of the nature to grow old. There is no way to escape growing old.
+>
+>I am of the nature to have ill-health. There is no way to escape having ill-health.
+>
+>I am of the nature to die. There is no way to escape death.
+>
+>All that is dear to me and everyone I love are of the nature to change. There is no way to escape being separated from them.
+>
+>I inherit the results of my actions of body, speech, and mind. My actions are my continuation.[^4]
+
+These lines can be hard to read, and it's fine to take them slowly. Most of us live as if we have plenty of time. Remembering that we don't can make an ordinary dinner with a friend feel precious, and it can make an old argument feel less important.
+
+The last line looks ahead. What we do continues after us, and tomorrow's lesson on karma picks up from there.
+
 ### Interdependence
 
-The second aspect of Right View we explore today is interdependence—the understanding that nothing exists in isolation. Everything arises in dependence upon multiple causes and conditions. The Buddha expressed this as "dependent origination" (*paticca-samuppada*).[^3]
+The second aspect of Right View we explore today is interdependence—the understanding that nothing exists in isolation. Everything arises in dependence upon multiple causes and conditions. The Buddha expressed this as "dependent origination" (*paticca-samuppada*).[^5]
 
 Consider a simple cup of tea:
 - It exists because of the tea plant, water, and heat
@@ -62,7 +80,7 @@ This cartoon captures a profound philosophical difference that relates directly 
 
 ![Socrates and Buddha cartoon](../images/no-thyself.jpg)
 
-The Greek maxim "Know thyself," which Socrates often discussed, was carved at the temple of Apollo at Delphi.[^4] It can sound as if there is a fixed, essential self to discover. The Buddha's teaching points instead to *anatta* (non-self) - the third mark of existence. This isn't nihilism but an invitation to investigate what we call "self" and discover that it lacks independent, permanent existence.
+The Greek maxim "Know thyself," which Socrates often discussed, was carved at the temple of Apollo at Delphi.[^6] It can sound as if there is a fixed, essential self to discover. The Buddha's teaching points instead to *anatta* (non-self) - the third mark of existence. This isn't nihilism but an invitation to investigate what we call "self" and discover that it lacks independent, permanent existence.
 
 When we look closely at what we consider to be "me" or "mine," we find only changing processes (physical sensations, emotions, perceptions, mental formations, and consciousness) none of which remain stable or independent. What we call "self" is more like a river than a rock, a flowing process rather than a fixed entity.
 
@@ -100,6 +118,10 @@ Throughout today, notice moments of change—subtle shifts in your body, emotion
 
 [^2]: Plato reports the saying in his *Cratylus*. The surviving line closest to Heraclitus's own words says that other and still other waters flow over those who step into the same rivers. Stanford Encyclopedia of Philosophy, "Heraclitus": [https://plato.stanford.edu/entries/heraclitus/](https://plato.stanford.edu/entries/heraclitus/).
 
-[^3]: Paticca-samuppada-vibhanga Sutta (Samyutta Nikaya 12.2): [https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).
+[^3]: "Subjects for Contemplation" (Anguttara Nikaya 5.57): [https://dhammatalks.org/suttas/AN/AN5_57.html](https://dhammatalks.org/suttas/AN/AN5_57.html).
 
-[^4]: "Know thyself," Wikipedia: [https://en.wikipedia.org/wiki/Know_thyself](https://en.wikipedia.org/wiki/Know_thyself).
+[^4]: "Daily Contemplations on Impermanence & Interbeing," Plum Village: [https://plumvillage.org/daily-contemplations-on-impermanence-interbeing](https://plumvillage.org/daily-contemplations-on-impermanence-interbeing).
+
+[^5]: Paticca-samuppada-vibhanga Sutta (Samyutta Nikaya 12.2): [https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).
+
+[^6]: "Know thyself," Wikipedia: [https://en.wikipedia.org/wiki/Know_thyself](https://en.wikipedia.org/wiki/Know_thyself).

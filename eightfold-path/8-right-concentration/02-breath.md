@@ -3,7 +3,7 @@
 
 ### The Perfect Meditation Object
 
-Yesterday you began formal concentration practice using breath awareness. Today we explore why the breath serves as such an ideal foundation for developing sustained attention, and learn specific techniques for deepening your relationship with this most basic life process.
+You've been sitting with your breath since Week 1. Today we look at why the breath is such a good place to rest your attention, and try two other ways to practice with it.
 
 The Buddha said that he often practiced breath meditation (*ānāpānasati*) before his awakening.[^1] He praised it as "peaceful & exquisite, a refreshing & pleasant abiding."[^2] It naturally leads to both calm and insight. Unlike many meditation objects that require imagination or complex visualization, the breath is always present, readily available, and intimately connected to both body and mind.
 
@@ -13,7 +13,7 @@ The breath also serves as a bridge between voluntary and involuntary processes. 
 
 While all breath meditation involves attention to breathing, different techniques can help you find what works best for your temperament and circumstances:
 
-**Breath Counting** provides structure that helps gather scattered attention. Count each complete breath cycle from 1 to 10, then start over. If you lose count or reach higher numbers, simply return to 1 without self-judgment. Some people count on the exhale, others on the inhale—experiment to see what feels more natural.
+**Breath Counting** is the method you've used since Week 1. Count each in-breath and each out-breath from 1 to 10, then start over. If you get distracted or lose count, name what pulled you away and return to 1. Once this feels steady, you can try counting only the out-breaths, which leaves more of each breath uncounted and asks for closer attention.
 
 Counting serves as training wheels for concentration. The numbers give your mind something concrete to focus on while you develop the capacity for sustained attention. As your concentration stabilizes, you can eventually drop the counting and rest attention directly on breath sensations.
 

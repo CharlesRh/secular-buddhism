@@ -13,7 +13,7 @@ Many people sabotage their practice by setting unrealistic expectations. They co
 
 **The minimum effective dose** is the smallest amount of practice that maintains your connection to meditation. For most people beginning formal practice, this might be 5-10 minutes of daily sitting. This may seem modest, but daily engagement with meditation creates more benefit than sporadic longer sessions.
 
-**Building gradually over time** allows your capacity to develop naturally. You might start with 5 minutes daily for the first month, then increase to 10 minutes, then 15. This gradual approach creates a stable foundation that can support longer practice as your interest and capacity grow.
+**Building gradually over time** is what you've done since Week 1, from 5 minutes a day to 20. You can keep going the same way after the course, adding five minutes when your current sit feels settled, until you reach 30. If a longer sit starts to feel like a chore, go back to the last length that worked and stay there a while.
 
 **Consistency over perfection** means showing up even when you don't feel like it, even when the sessions feel scattered or difficult. The most important thing is maintaining the habit of sitting regularly, regardless of the quality of any individual session.
 

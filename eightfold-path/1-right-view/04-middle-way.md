@@ -13,7 +13,7 @@ The Buddha identified several opposing philosophical views that humans tend to g
 
 **Eternalism vs. Nihilism**
 - Eternalism is the belief that some unchanging essence or soul continues forever
-- Nihilism is the belief that nothing continues after death and nothing ultimately matters
+- Nihilism is the belief that what we do has no effect after we die, so nothing ultimately matters
 - The Middle Way sees that life involves continuity without permanence—like a river that flows continuously while never being the same water
 
 **Self-Existence vs. Non-Existence**
