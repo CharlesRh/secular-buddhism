@@ -138,6 +138,16 @@ Add time as you go:
 
 Thirty minutes is about what people average in the eight-week mindfulness courses that researchers study, and those who practice more tend to benefit somewhat more.[^6] Sitting most days matters more than sitting long, so on a hard day, five minutes is plenty.[^7]
 
+**When Sitting Feels Bad**
+
+Sitting quietly can bring up anxiety or painful memories. In a survey of 434 American adults who had meditated, about one in ten said it had led to some trouble functioning in daily life. For about one in a hundred, that trouble lasted a month or more. Most of the people who had bad effects were still glad they had meditated.[^8]
+
+David Treleaven, the author of *Trauma-Sensitive Mindfulness*, offers a question to ask yourself:
+
+> "Do you feel more regulated after practice or really spun out?"[^9]
+
+If the answer is "spun out," it can help to open your eyes, or to rest your attention on your feet or the sounds in the room instead of your breath.[^10] You can also sit for less time, or stop and take a walk. If it keeps happening, a therapist or an experienced teacher can help you decide whether to go on.
+
 The [Meditation Cheat Sheet](../../meditation.md) has these steps on one page, and Weeks 7 and 8 go deeper.
 
 ### Practical Reflection
@@ -164,3 +174,9 @@ Throughout today, notice moments of dissatisfaction or stress. Rather than immed
 [^6]: Christine E. Parsons and others, "Home Practice in Mindfulness-Based Cognitive Therapy and Mindfulness-Based Stress Reduction: A Systematic Review and Meta-Analysis of Participants' Mindfulness Practice and Its Association with Outcomes," *Behaviour Research and Therapy* 95 (2017): [https://pmc.ncbi.nlm.nih.gov/articles/PMC5501725](https://pmc.ncbi.nlm.nih.gov/articles/PMC5501725).
 
 [^7]: Eli Susman, "For How Long Do You Need to Meditate?" *Greater Good Magazine*, which describes a study of 10,409 people using a meditation app: [https://greatergood.berkeley.edu/article/item/for_how_long_do_you_need_to_meditate](https://greatergood.berkeley.edu/article/item/for_how_long_do_you_need_to_meditate).
+
+[^8]: Simon B. Goldberg and others, "Prevalence of Meditation-Related Adverse Effects in a Population-Based Sample in the United States," *Psychotherapy Research* 32, no. 3 (2022): [https://pmc.ncbi.nlm.nih.gov/articles/PMC8636531](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636531).
+
+[^9]: David Treleaven, interviewed in "Making a Case for Trauma-Sensitive Mindfulness," Omega Institute: [https://www.eomega.org/article/making-a-case-for-trauma-sensitive-mindfulness](https://www.eomega.org/article/making-a-case-for-trauma-sensitive-mindfulness).
+
+[^10]: David Treleaven suggests the feet and hearing as other places to rest attention in a Psychwire Q&A, "Trauma-Sensitive Mindfulness": [https://psychwire.com/free-resources/q-and-a/wxyhcd/trauma-sensitive-mindfulness](https://psychwire.com/free-resources/q-and-a/wxyhcd/trauma-sensitive-mindfulness).
