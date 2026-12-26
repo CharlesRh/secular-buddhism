@@ -19,10 +19,10 @@ You can know that everything changes and still cling. Meditation lets you watch 
 
 ## How to Meditate
 
-1. Sit upright and comfortably. Set a timer for 5 to 10 minutes.
+1. Sit upright and relaxed. Set a timer for 5 minutes, and add time as the weeks go by.
 2. Feel your breath where it's clearest: nose, chest, or belly. Let it move on its own.
-3. If it helps, count breaths from 1 to 10, then start over.
-4. When your mind wanders, note it and gently return to the breath.
+3. Count each in-breath and each out-breath, from 1 to 10. Then begin again at 1.
+4. When you get distracted, name it quietly ("planning," "worrying") and return to 1.
 5. Begin again as often as you need to. Coming back is the practice.
 
 ## How to Note

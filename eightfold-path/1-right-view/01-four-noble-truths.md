@@ -102,9 +102,43 @@ The Buddha sometimes described Right View as having two aspects:
 
 **Transcendent Right View**: Direct insight into the Four Noble Truths, not as concepts but as lived understanding.
 
-Meditation is how that direct insight develops. You can understand that craving causes suffering and still get caught in it ten minutes later. When you sit quietly and watch your own mind, you see the craving as it happens, and over time it gets easier to let go. Week 7 explains [why we meditate](../7-right-mindfulness/01-the-foundation.md#why-we-meditate). If you'd like to start sitting now, the [Meditation Cheat Sheet](../../meditation.md) has the basics.
+Meditation is how that direct insight develops. You can understand that craving causes suffering and still get caught in it ten minutes later. When you sit quietly and watch your own mind, you see the craving as it happens, and over time it gets easier to let go. Week 7 explains [why we meditate](../7-right-mindfulness/01-the-foundation.md#why-we-meditate).
 
 This first week focuses on establishing the conceptual foundation. The weeks ahead will deepen this understanding through direct practice and experience.
+
+### Start Sitting This Week
+
+Most of us react before we think. Someone criticizes us and we snap back, and only later do we realize we were hurt. Sitting for a few minutes each day helps us notice what we're feeling sooner, so we have a chance to respond instead. This is easier to learn in a quiet room than in the middle of an argument, so we'll start there.
+
+You'll use that practice every week. When we talk about impermanence, you'll have watched an itch or a worry come and go. When we reach Right Speech, you'll know the feeling of an urge you didn't act on. Without that experience, the lessons are mostly ideas to agree with.
+
+Here is how to begin:
+
+1. Sit somewhere quiet, in a chair or on a cushion, with your back upright and relaxed.
+2. Set a timer for five minutes.
+3. Notice your breath wherever you feel it most, such as your nose, chest, or belly.
+4. Count each in-breath and each out-breath: one as you breathe in, two as you breathe out, and on up to ten. Then begin again at one.
+5. When you get distracted, notice where your mind went and give it a quiet name, such as "planning" or "worrying." Then return to one.
+
+You may go a whole sit without reaching ten. That's fine. The numbers are there to give your mind a place to come back to.
+
+Your mind will wander a lot. The meditation teacher Jack Kornfield compares it to training a puppy that keeps running off:
+
+> "You simply pick up the puppy again and return to reconnect with the here and now."[^5]
+
+Coming back is the skill you're practicing, so a sit full of wandering still counts.
+
+Add time as you go:
+
+- **Weeks 1 and 2:** 5 minutes a day
+- **Weeks 3 and 4:** 10 minutes
+- **Weeks 5 and 6:** 15 minutes
+- **Weeks 7 and 8:** 20 minutes
+- **After the course:** work toward 30 minutes
+
+Thirty minutes is about what people average in the eight-week mindfulness courses that researchers study, and those who practice more tend to benefit somewhat more.[^6] Sitting most days matters more than sitting long, so on a hard day, five minutes is plenty.[^7]
+
+The [Meditation Cheat Sheet](../../meditation.md) has these steps on one page, and Weeks 7 and 8 go deeper.
 
 ### Practical Reflection
 
@@ -124,3 +158,9 @@ Throughout today, notice moments of dissatisfaction or stress. Rather than immed
 [^3]: George Saunders, "The Incredible Buddha Boy," in *The Braindead Megaphone* (Riverhead, 2007).
 
 [^4]: Amy Krouse Rosenthal, quoted by John Green in *The Anthropocene Reviewed: Essays on a Human-Centered Planet* (Dutton, 2021).
+
+[^5]: Jack Kornfield, *A Path with Heart* (Bantam, 1993), chapter 5, "Training the Puppy," as quoted by Reed College: [https://blogs.reed.edu/meditation/?p=111](https://blogs.reed.edu/meditation/?p=111).
+
+[^6]: Christine E. Parsons and others, "Home Practice in Mindfulness-Based Cognitive Therapy and Mindfulness-Based Stress Reduction: A Systematic Review and Meta-Analysis of Participants' Mindfulness Practice and Its Association with Outcomes," *Behaviour Research and Therapy* 95 (2017): [https://pmc.ncbi.nlm.nih.gov/articles/PMC5501725](https://pmc.ncbi.nlm.nih.gov/articles/PMC5501725).
+
+[^7]: Eli Susman, "For How Long Do You Need to Meditate?" *Greater Good Magazine*, which describes a study of 10,409 people using a meditation app: [https://greatergood.berkeley.edu/article/item/for_how_long_do_you_need_to_meditate](https://greatergood.berkeley.edu/article/item/for_how_long_do_you_need_to_meditate).
