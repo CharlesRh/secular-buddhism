@@ -89,7 +89,7 @@ Remember that adjusting your practice skillfully is part of developing wisdom, n
 
 ### Today's Practice
 
-Today, practice a longer meditation session (15-20 minutes) with special attention to how you work with distractions:
+Today, sit for 20 minutes with special attention to how you work with distractions:
 
 **Set your intention**: Before beginning, remind yourself that distractions are natural and each return to the breath is valuable practice.
 

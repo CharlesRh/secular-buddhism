@@ -59,7 +59,7 @@ This doesn't mean developing a masochistic relationship with pain or ignoring si
 
 Today, establish a foundation of body-based mindfulness by working with breath awareness and simple body scanning.
 
-**Formal practice** (10-15 minutes): Sit comfortably and spend a few minutes observing your natural breath. Notice where you feel the breathing most clearly and rest your attention gently there. When your mind wanders, simply return to the breath without self-judgment.
+**Formal practice** (20 minutes): Sit comfortably and spend a few minutes observing your natural breath. Notice where you feel the breathing most clearly and rest your attention gently there. When your mind wanders, simply return to the breath without self-judgment.
 
 After working with the breath, spend a few minutes doing a simple body scan. Starting from the top of your head, slowly move your attention through your body, noticing whatever sensations are present in each area. Don't try to change anything—simply observe what's there.
 

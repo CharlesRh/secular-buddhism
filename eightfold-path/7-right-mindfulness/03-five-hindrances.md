@@ -96,7 +96,7 @@ When you can remain present with a hindrance without being completely overtaken 
 
 During your meditation today, work consciously with whatever hindrances arise using these approaches:
 
-**Formal sitting practice** (15-20 minutes): Begin with a few minutes of breath awareness to establish some stability. When you notice a hindrance arising, first try Thich Nhat Hanh's breathing approach—acknowledge the hindrance while maintaining connection to your breath.
+**Formal sitting practice** (20 minutes): Begin with a few minutes of breath awareness to establish some stability. When you notice a hindrance arising, first try Thich Nhat Hanh's breathing approach—acknowledge the hindrance while maintaining connection to your breath.
 
 If the hindrance persists, experiment with gentle noting—simply labeling what's present and returning to your meditation object. If needed, apply specific antidotes while maintaining overall kindness toward your experience.
 
