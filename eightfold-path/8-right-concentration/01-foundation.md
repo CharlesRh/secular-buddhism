@@ -59,7 +59,7 @@ Establishing formal meditation practice requires attention to several practical 
 
 ### Today's Practice
 
-Set aside 10-15 minutes for your first formal concentration session:
+Sit for 20 minutes today, or for as long as you've worked up to:
 
 **Preparation**: Find a quiet space and comfortable posture. Set a timer so you don't need to check the time. Take three conscious breaths to settle into the practice.
 
