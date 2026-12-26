@@ -84,6 +84,14 @@ The Greek maxim "Know thyself," which Socrates often discussed, was carved at th
 
 When we look closely at what we consider to be "me" or "mine," we find only changing processes (physical sensations, emotions, perceptions, mental formations, and consciousness) none of which remain stable or independent. What we call "self" is more like a river than a rock, a flowing process rather than a fixed entity.
 
+Non-self can sound like a claim that our inner life is an illusion. Some people have come to that conclusion about consciousness itself, and the story often starts with René Descartes. In the seventeenth century, he argued that mind and body are two different kinds of thing. The mind thinks and takes up no space, while the body takes up space and doesn't think. This left a puzzle known as the mind-body problem: if the two are so different, how can a decision move an arm, or a cut on the hand cause pain?[^7]
+
+In *God, Human, Animal, Machine*, Meghan O'Gieblyn writes that Descartes's division helped make modern science possible, because nature could now be described with our minds left out. She also describes what it cost:
+
+> Science put a bracket around consciousness because it was too difficult to study objectively, but this methodological avoidance eventually led to metaphysical denial, to the conclusion that because consciousness cannot be studied scientifically, it does not exist.[^8]
+
+The Buddha's teaching on non-self leaves experience in place and questions the separate mind that is supposed to own it. In his discourse on the subject, he goes through the same five processes one at a time, ending with consciousness. He calls consciousness "not-self" and says to regard it this way: "This is not mine, this I am not, this is not my self."[^9] Seeing, hearing, and thinking still happen. When we pay attention to them, we can look for an owner who stays the same underneath, and see what we find.
+
 This understanding of *anatta* completes the picture of the Three Marks of Existence: impermanence (*anicca*), suffering or unsatisfactoriness (*dukkha*), and non-self (*anatta*). Together, they form the foundation of Right View.
 
 The irony in this cartoon contains deep wisdom: by loosening our grip on a fixed sense of self, we actually come to understand our nature more accurately—as dynamic, interdependent processes rather than isolated entities. This insight naturally leads to greater compassion, as the artificial boundary between "self" and "other" becomes more permeable.
@@ -125,3 +133,9 @@ Throughout today, notice moments of change—subtle shifts in your body, emotion
 [^5]: Paticca-samuppada-vibhanga Sutta (Samyutta Nikaya 12.2): [https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html](https://accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).
 
 [^6]: "Know thyself," Wikipedia: [https://en.wikipedia.org/wiki/Know_thyself](https://en.wikipedia.org/wiki/Know_thyself).
+
+[^7]: Justin Skirry, "René Descartes: The Mind-Body Distinction," Internet Encyclopedia of Philosophy: [https://iep.utm.edu/rene-descartes-mind-body-distinction-dualism/](https://iep.utm.edu/rene-descartes-mind-body-distinction-dualism/).
+
+[^8]: Meghan O'Gieblyn, *God, Human, Animal, Machine: Technology, Metaphor, and the Search for Meaning* (Vintage, 2022), 39.
+
+[^9]: Anattalakkhana Sutta (Samyutta Nikaya 22.59), translated by N.K.G. Mendis: [https://accesstoinsight.org/tipitaka/sn/sn22/sn22.059.mend.html](https://accesstoinsight.org/tipitaka/sn/sn22/sn22.059.mend.html).
