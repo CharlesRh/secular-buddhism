@@ -49,12 +49,54 @@ Traditionally, the Buddha outlined Right Action through several key restraints, 
 - Abstaining from taking what is not freely given (*adinnādānā veramaṇī*)
 - Abstaining from harmful sensual behavior that causes suffering to ourselves or others
 
-Each restraint addresses actions that violate trust, cause pain, or damage relationships. Yet these aren't merely prohibitions—they point toward positive virtues like compassion, generosity, and respect for boundaries.
+Each restraint addresses actions that violate trust, cause pain, or damage relationships. Each one also has a positive side: compassion, generosity, and respect for boundaries.
+
+### The Five Precepts
+
+Those three restraints are also the first three of the Five Precepts, the basic commitments that lay Buddhists make:
+
+1. Not killing
+2. Not taking what isn't given
+3. Not causing harm through sex
+4. Not lying
+5. Not using alcohol or drugs that cloud the mind
+
+The precepts are where an ethical life begins. They ask for the basic decency we hope to find in our neighbors, and the rest of this week builds on them.
+
+The first precept covers animals as well as people. The Buddha described someone who has given up killing as "merciful, compassionate for the welfare of all living beings."[^2] A cow or a fish wants to live, just as we do. Tomorrow's lesson looks at what that means for the food we eat.
+
+Keeping the precepts is also a gift to everyone around you. Someone who gives up killing, the Buddha said, "gives freedom from danger, freedom from animosity, freedom from oppression to limitless numbers of beings."[^3] Others can relax around you when they know you won't hurt them, steal from them, or lie to them.
+
+### Sex and Relationships
+
+The early texts explain the third precept with a list of people who are off limits, including anyone who is married, engaged, or still under their family's protection.[^2] The list reflects its time, and it was written with men in mind. The concern behind it is still familiar: sex can break trust and hurt people.
+
+Modern teachers often describe the precept in terms of care. Thich Nhat Hanh called his version "True Love," and it includes these words:
+
+>"Knowing that sexual desire is not love, and that sexual activity motivated by craving always harms myself as well as others..."[^4]
+
+His version names mutual consent, long-term commitment, and protecting children from abuse. It also includes a commitment "not to discriminate against any form of gender identity or sexual orientation."[^4]
+
+The precept connects to what we've already covered. Craving can make it easy to overlook how another person feels. Honesty and goodwill help us notice, and they matter as much in a relationship of thirty years as they do on a first date.
+
+### Alcohol and Drugs
+
+The fifth precept is about keeping a clear mind, because the other four are harder to keep without one. Buddhists read it in different ways. Theravada tradition generally treats any alcohol or recreational drug as breaking the precept, while some Zen teachers see no problem with a little beer or wine.[^5]
+
+Thich Nhat Hanh didn't drink, and he encouraged others to stop too. "One glass can bring about a second glass," he wrote.[^6] He was thinking of other people as much as himself, since children and friends learn from what we do:
+
+>"You are practicing not for yourself alone, but for everyone."[^6]
+
+He also looked at the reasons people drink. His version of the precept includes this commitment:
+
+>"I am determined not to try to cover up loneliness, anxiety, or other suffering by losing myself in consumption."[^7]
+
+That applies to a phone or a shopping cart as well as a bottle. Week 1 described craving as wanting things to be different from how they are, and a drink at the end of a hard day can be exactly that. For people who have become dependent, doctors and recovery groups can help.
 
 ### The Universal Test: Kant's Categorical Imperative
 
 When facing ethical dilemmas, philosopher Immanuel Kant offered a powerful test: 
-> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^2]
+> *Act only according to that maxim whereby you can at the same time will that it should become a universal law.*[^8]
 
 This complements Buddhist ethics beautifully. Before acting, ask:
 - "What if everyone in my situation acted this way?"
@@ -140,4 +182,16 @@ Notice how this reflection influences your experience of the action and what ins
 
 [^1]: Dhammapada, verse 183, translated by Acharya Buddharakkhita: [https://accesstoinsight.org/tipitaka/kn/dhp/dhp.14.budd.html](https://accesstoinsight.org/tipitaka/kn/dhp/dhp.14.budd.html).
 
-[^2]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.
+[^2]: Cunda Sutta (Anguttara Nikaya 10.176), translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html](https://accesstoinsight.org/tipitaka/an/an10/an10.176.than.html).
+
+[^3]: Abhisanda Sutta (Anguttara Nikaya 8.39): [https://dhammatalks.org/suttas/AN/AN8_39.html](https://dhammatalks.org/suttas/AN/AN8_39.html).
+
+[^4]: Thich Nhat Hanh, "The Five Mindfulness Trainings," third training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
+
+[^5]: "Buddhist Views on Intoxicants," *Lion's Roar*: [https://lionsroar.com/yes-never-sometimes/](https://lionsroar.com/yes-never-sometimes/).
+
+[^6]: Thich Nhat Hanh, "The Fifth Precept: Diet for a Mindful Society," from *For a Future to Be Possible* (Parallax Press, 1993): [https://thubtenchodron.org/?p=90399](https://thubtenchodron.org/?p=90399).
+
+[^7]: Thich Nhat Hanh, "The Five Mindfulness Trainings," fifth training, Plum Village: [https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/).
+
+[^8]: Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), translated by James W. Ellington (Hackett, 1993), p. 30.
