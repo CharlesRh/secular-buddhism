@@ -49,14 +49,7 @@ Keeping the mind steady on one thing, such as the breath. A steady mind is calm 
 
 ## When Things Are Hard
 
-Use **RAIN**:[^2]
-
-- **Recognize** what is happening. Name it: "This is anger."
-- **Allow** it to be there without fixing it right away.
-- **Investigate** with kindness. Where do you feel it in your body?
-- **Nurture** yourself. This feeling is not who you are.
-
-Then ask, "What is actually happening, and what am I adding to it?"
+Ask, "What is actually happening, and what am I adding to it?"
 
 Some feelings call for something more specific:
 
@@ -79,5 +72,3 @@ Some feelings call for something more specific:
 - **Begin again.** When you notice you've drifted, come back to this breath.
 
 [^1]: Goldstein calls this "one famous teaching of the Buddha" in "Interview with Joseph Goldstein: One Dharma, The Emerging Western Buddhism," *Inquiring Mind* 18, no. 2 (Spring 2002): [https://inquiringmind.com/article/1802_37_goldstein_one-dharma/](https://inquiringmind.com/article/1802_37_goldstein_one-dharma/). The Buddha's shorter version, "All things are unworthy of attachment," is in Samyutta Nikaya 35.80, translated by Thanissaro Bhikkhu: [https://accesstoinsight.org/tipitaka/sn/sn35/sn35.080.than.html](https://accesstoinsight.org/tipitaka/sn/sn35/sn35.080.than.html).
-
-[^2]: Created by Michele McDonald. This version, ending in "Nurture," is Tara Brach's: [https://www.tarabrach.com/blog-two-versions-of-acronym-rain/](https://www.tarabrach.com/blog-two-versions-of-acronym-rain/).
